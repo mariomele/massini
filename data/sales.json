@@ -1,0 +1,267 @@
+{
+ "at": "2026-11-22",
+ "n": "Scritto da un agente (valutazione) nel ruolo di direttore commerciale export di macchine per insacco e fine linea. Basato su data.json, impianti.json (375 macchine MF TECNO vendute 2023-2026, file interno anonimo), aree.json, commercio.json (Eurostat), incentivi.json, mkt.json, geo.json, ads.json. Mancano dati interni chiave: margini per famiglia di macchina, gare vinte e perse con il nome del concorrente, prezzi praticati, portafoglio ordini. Senza questi il confronto prezzo/qualità con Payper e Technipes resta un'ipotesi. Aggiornato il 22/11/2026 con tech.json (tecnologia comunicata da post e annunci). Integrato il 22/11/2026 con sito.json («Sito web · home intera», aggiornato il 23/11/2026) e feed.json («LinkedIn · classifica»).",
+ "s": "val",
+ "sintesi": "Massini fattura 21,96 M€ (2025) con margine netto del 4,2%, contro il 17,2% di Technipes che ne fa 30,4 con 57 persone: il problema non è vendere di più ma vendere meglio. Le 375 macchine MF TECNO 2023-2026 si concentrano in Italia (85), Polonia (37) e Romania (30): l'Est Europa funziona, il resto è sparso. Il 59% delle vendite passa da agenti (223 su 375), quindi la forza commerciale vera è la rete, non il marchio. L'alimentare (111 macchine) e il pet food (59) sono i settori più forti, più dei mangimi (44): l'argomento «dal silo al pallet» con MIAL è poco sfruttato. I concorrenti diretti sono più grandi (Haver 598 M€, Statec 55,2 M€ in crescita del 32%) e Statec ha 40 annunci Google attivi contro i 4 di Massini. L'iperammortamento italiano (+180% fino a 2,5 M€) è un argomento di vendita immediato sul mercato interno. Priorità: difendere l'Italia con l'incentivo, raddoppiare in Polonia/Romania, aprire Stati Uniti e Messico dove l'Italia esporta già molto.",
+ "swot": {
+  "forza": [
+   "Unico tra i diretti a offrire impianto e trasporto (MIAL) più insacco e fine linea (MF TECNO) dallo stesso fornitore",
+   "Base installata reale e varia: 375 macchine in 2023-2026 su 8 settori clienti",
+   "Presenza consolidata in Polonia (37) e Romania (30), mercati dove Haver e Premier Tech sono meno vicini",
+   "Filiali in USA e Brasile già aperte, più 18 agenti e 3 rivenditori",
+   "MF TECNO ha la seconda home fra 17 siti letti (3,68, dopo IMA), con la foto vera della linea e il pulsante «Preventivo gratuito» più visibile (Sito web · home intera)"
+  ],
+  "debolezza": [
+   "Margine netto 4,2% e 129 mila € di ricavi per dipendente: si vende a prezzo basso o si costruisce troppo in casa",
+   "Mercato dipendente dall'Italia (85 macchine su 375)",
+   "Nessun dato pubblico su gare perse e prezzi: non si sa perché si perde",
+   "Poche macchine negli USA (16) nonostante la filiale in California",
+   "Tecnologia poco raccontata: solo il 19% dei messaggi Massini parla di tecnologia, quasi solo di automazione, e nessuno di AI, robotica o software; Famsun, Premier Tech, Bühler e Payper sono al 50% o più",
+   "Il buyer che apre mialtecno.com non trova un pulsante di contatto né prove (impianti, anni, paesi); anche mftecno.com non mostra numeri (Sito web · home intera)"
+  ],
+  "opportunita": [
+   "Iperammortamento 4.0 italiano fino al 2028: +180% fino a 2,5 M€",
+   "Mangimi: in Europa la domanda viene da sostituzioni e retrofit, nel mondo cresce il pollame in Asia e America Latina",
+   "Stati Uniti e Messico tra le prime destinazioni dell'export italiano di insaccatrici (Eurostat)",
+   "Pet food in crescita e già secondo settore per Massini"
+  ],
+  "minaccia": [
+   "Statec cresce del 32% e investe in pubblicità Google (40 annunci attivi)",
+   "Umbra Packaging a Petrignano cresce dell'84% nello stesso bacino di tecnici",
+   "Technipes vince con modello snello e margini alti, può scendere di prezzo",
+   "Concetti (62,9 M€, +20%) a Bastia Umbra è citata più di Massini dalle AI (10 contro 6)"
+  ]
+ },
+ "punti": [
+  {
+   "t": "Il margine è il primo problema commerciale",
+   "x": "Massini ha ricavi simili a Technipes ma un margine netto quattro volte più basso. Prima di inseguire volumi va capito su quali macchine e paesi si regala il prezzo.",
+   "dati": "data.json: Massini 21,96 M€, margine 4,2%; Technipes 30,4 M€, margine 17,2%, 57 dipendenti",
+   "sez": "economia",
+   "az": "Analisi margine per commessa sul file commesse 2023-2026; listino minimo per famiglia; sconti oltre soglia approvati dalla direzione.",
+   "imp": 5,
+   "sf": 2,
+   "pr": 1
+  },
+  {
+   "t": "Est Europa: il mercato che funziona va presidiato",
+   "x": "Polonia e Romania insieme fanno 67 macchine, quasi quanto l'Italia. È il segnale che lì il rapporto prezzo/servizio convince.",
+   "dati": "impianti.json: Polonia 37, Romania 30, Ungheria 13, Repubblica Ceca 12",
+   "sez": "impianti",
+   "az": "Tecnico di assistenza residente o centro ricambi in Polonia; estendere l'agente a Slovacchia e Paesi baltici.",
+   "imp": 4,
+   "sf": 3,
+   "pr": 1
+  },
+  {
+   "t": "Usare l'iperammortamento per chiudere in Italia",
+   "x": "Il cliente italiano può dedurre il 280% del costo fino a 2,5 M€. È un argomento concreto, con scadenza 2028, che i concorrenti esteri usano meno.",
+   "dati": "incentivi.json: iperammortamento +180% fino a 2,5 M€, completamento entro 30/09/2028",
+   "sez": "incentivi",
+   "az": "Scheda di calcolo del risparmio fiscale nell'offerta; campagna ai clienti con macchine più vecchie di 10 anni.",
+   "imp": 4,
+   "sf": 1,
+   "pr": 1
+  },
+  {
+   "t": "Vendere la linea completa, non la singola macchina",
+   "x": "Nessuno dei diretti fa insieme impianto mangimi, trasporto e fine linea. Oggi però le vendite restano quasi tutte su singole macchine e i mangimi sono solo il quarto settore.",
+   "dati": "impianti.json: mangimi 44 macchine su 375; data.json: MIAL + MF TECNO, 15 famiglie",
+   "sez": "gamma",
+   "az": "Offerta unica MIAL+MF TECNO per mangimifici e pet food con un solo referente e un solo collaudo.",
+   "imp": 5,
+   "sf": 3,
+   "pr": 1
+  },
+  {
+   "t": "Stati Uniti: filiale aperta, risultati piccoli",
+   "x": "Gli USA sono tra le prime destinazioni dell'export italiano di insaccatrici, ma Massini vi ha venduto 16 macchine in quattro anni.",
+   "dati": "impianti.json: USA 16; commercio.json: mercati di destinazione dell'Italia, codice 842230",
+   "sez": "export",
+   "az": "Obiettivi annui per MF TECNO USA, focus pet food e sementi; partecipazione a una fiera USA del settore.",
+   "imp": 4,
+   "sf": 4,
+   "pr": 2
+  },
+  {
+   "t": "Rete di agenti: misurarla",
+   "x": "Il 59% delle macchine passa da agenti. Senza numeri per area non si sa quale agente rende e quale occupa solo un territorio.",
+   "dati": "impianti.json: indiretta 223, diretta 152; aree.json: 6 aree commerciali; data.json: 18 agenti e 3 rivenditori",
+   "sez": "aree",
+   "az": "Cruscotto trimestrale per agente (offerte, ordini, margine); sostituire gli agenti senza ordini in 18 mesi.",
+   "imp": 4,
+   "sf": 2,
+   "pr": 2
+  },
+  {
+   "t": "Statec avanza dove non ci sono polveri",
+   "x": "Statec cresce del 32% ed è forte nelle macchine veloci per prodotti che scorrono. Massini deve spostare la sfida su polveri e prodotti difficili.",
+   "dati": "data.json: Statec 55,2 M€ 2024, +31,7%, 2.000 macchine in 85 paesi; giudizio Massini 'non lavorano polveri' confermato",
+   "sez": "profilo",
+   "az": "Referenze e video su insacco di farine, premiscele e polveri; prove di insacco con il prodotto del cliente.",
+   "imp": 3,
+   "sf": 2,
+   "pr": 2
+  },
+  {
+   "t": "Concorrenza locale sui tecnici",
+   "x": "Concetti e Umbra Packaging crescono a pochi chilometri e cercano le stesse persone. Senza tecnici non si consegna e non si assiste all'estero.",
+   "dati": "data.json: Concetti 62,9 M€ +20%, Umbra 18,0 M€ +84%",
+   "sez": "segnali",
+   "az": "Piano assunzioni e trattenimento tecnici di montaggio; contratti di assistenza a pagamento per finanziare la squadra.",
+   "imp": 3,
+   "sf": 3,
+   "pr": 3
+  },
+  {
+   "t": "Registrare gare vinte e perse",
+   "x": "Il giudizio su Payper 'ottima qualità/prezzo' non si può verificare da fonti pubbliche. Serve il dato interno.",
+   "dati": "data.json: Payper, giudizio 'non misurabile', ricavi 30-60 M€",
+   "sez": "radar",
+   "az": "Campo obbligatorio nel CRM: concorrente, prezzo del concorrente, motivo della perdita.",
+   "imp": 3,
+   "sf": 1,
+   "pr": 1
+  },
+  {
+   "t": "La tecnologia è un argomento che i concorrenti usano e Massini no",
+   "x": "Famsun, Premier Tech, Bühler, Payper e IMA citano automazione, visione, software o AI in almeno un messaggio su tre. Massini lo fa in uno su cinque e solo come automazione: in trattativa il cliente può percepire macchine meno evolute anche quando non lo sono.",
+   "dati": "tech.json: messaggi con temi tecnologici, Massini 19% (26 messaggi), Famsun 73%, Premier Tech 67%, Bühler 50%, Payper 50%, IMA 33%",
+   "sez": "tecnologia",
+   "az": "Elencare le funzioni tecnologiche già presenti sulle macchine (controllo remoto, visione, software di linea) e metterle in offerte, schede tecniche e demo.",
+   "imp": 4,
+   "sf": 2,
+   "pr": 2
+  },
+  {
+   "t": "Il primo contatto del buyer passa dal sito e da LinkedIn",
+   "x": "Prima della telefonata il buyer guarda la home e la pagina LinkedIn. Su MF TECNO, seconda su 17 siti, trova la foto vera della linea e il preventivo subito; su MIAL nessun pulsante in alto, ma scorrendo prodotti, un numero sul risparmio di energia e un caso con Monge; su Massini Industries la foto vera della linea ma un titolo generico, un pulsante piccolo e sezioni sotto con frasi generiche. Su nessuno dei due trova numeri o referenze. Ottevanger, terza, ha la home più ordinata sotto il primo schermo ma una veste di qualche anno fa; Fragola spiega bene il mestiere con una veste vecchia; Ottevanger inoltre pubblica cantieri e persone quasi ogni giorno.",
+   "dati": "sito.json (Sito web · home intera): IMA 3,85 (1ª su 17), MF TECNO 3,68 (2ª; Azione 5, Prove 3, Percorso 4), Ottevanger 3,65 (3ª), MIAL 3,41 (7ª; Azione 1, Prove 1, Contenuti 4), Massini Industries 3,38 (9ª; Contenuti 2), Fragola 3,32; feed.json (LinkedIn · classifica): MF TECNO 3,75 (1° su 8), Ottevanger 3,68, Bühler 3,54, Massini Industries 3,07 con 1,7 post al mese",
+   "sez": "sito",
+   "az": "Mandare con ogni offerta 2-3 referenze di impianti installati (paese, prodotto, capacità) e il link a un video di macchina in funzione; chiedere al marketing il pulsante preventivo su MIAL e una riga di numeri su entrambi i siti.",
+   "imp": 3,
+   "sf": 1,
+   "pr": 1
+  }
+ ],
+ "batt": [
+  {
+   "id": "premiertech",
+   "loro": "Gruppo da circa 705 M€, marketing forte, sito in 8 lingue, portale clienti",
+   "noi": "Azienda di famiglia, decisioni rapide, linea completa dal silo al pallet",
+   "risposta": "Il fatturato di Premier Tech comprende acqua e orticoltura: chiedete chi seguirà il vostro impianto. Da noi un referente unico dall'impianto al fine linea."
+  },
+  {
+   "id": "haver",
+   "loro": "598 M€, 87% di export, qualità alta, nuova ROTO-PACKER",
+   "noi": "Prezzo più accessibile, tempi di risposta brevi, presenza forte nell'Est Europa",
+   "risposta": "Haver è una scelta per volumi molto alti nel cemento e negli inerti; per mangimi, alimentare e pet food offriamo la stessa affidabilità con un costo totale più basso. Da dimostrare con referenze del cliente. Sul sito Haver ha una home Solida (3,32) con marca molto forte, ma pochi impianti fotografati e il contatto solo in fondo, contro il 3,68 di MF TECNO (Sito web · home intera)."
+  },
+  {
+   "id": "statec",
+   "loro": "Specialisti delle macchine veloci, 2.000 installate, crescita del 32%",
+   "noi": "Insacco di polveri e prodotti difficili, più trasporto e impianto",
+   "risposta": "Se il prodotto è una polvere o una farina, proviamo l'insacco con il vostro materiale prima dell'ordine."
+  },
+  {
+   "id": "payper",
+   "loro": "Buon rapporto qualità/prezzo, linee di fine linea complete",
+   "noi": "Più ampiezza di gamma (MIAL + MF TECNO, 97 modelli a catalogo)",
+   "risposta": "Confrontiamo l'offerta riga per riga, compresi trasporto e assistenza. Manca il dato interno su dove Payper ci batte sul prezzo."
+  },
+  {
+   "id": "technipes",
+   "loro": "Struttura snella, margini alti, prezzi aggressivi",
+   "noi": "Produzione interna, controllo della componentistica, assistenza diretta",
+   "risposta": "Chi assembla dipende dai fornitori per ricambi e tempi; noi costruiamo i pezzi chiave. Va provato con tempi di consegna ricambi misurati."
+  },
+  {
+   "id": "ottevanger",
+   "loro": "Mangimifici chiavi in mano, sito terzo su 17 (3,65), la home più ordinata del confronto ma con una veste di qualche anno fa e feed LinkedIn Solido (3,68, secondo su 8 dopo MF TECNO): persone con nome, fiere e cantieri",
+   "noi": "Dal silo al pallet: impianto e trasporto MIAL più insacco e fine linea MF TECNO dallo stesso fornitore",
+   "risposta": "Ottevanger fa il mulino; chiedete chi vi fa insacco e pallettizzazione. Noi copriamo anche il fine linea con un solo collaudo, e vi mostriamo un impianto installato. (Sito web · home intera, LinkedIn · classifica)"
+  },
+  {
+   "id": "fragola",
+   "loro": "Impianti chiavi in mano dal 1961 per zootecnica, chimica e alimentare; home che spiega bene il mestiere ma con una veste vecchia (3,32) e un modulo di contatto",
+   "noi": "Fine linea propria (MF TECNO) oltre all'impianto MIAL, rete in Est Europa",
+   "risposta": "Il loro sito dice bene il mestiere, ma l'insacco e la pallettizzazione li costruiamo noi: confrontiamo l'offerta fino al pallet. (Sito web · home intera)"
+  },
+  {
+   "id": "concetti",
+   "loro": "Vicini (Bastia Umbra), 62,9 M€, più citati dalle AI; sito Solido (3,47, sesto, percorso completo ma veste datata) e feed Nella norma (2,82, settimo su 8)",
+   "noi": "MF TECNO ha sito (3,68, secondo su 17) e feed (3,75, primo su 8) migliori del gruppo",
+   "risposta": "Guardate le macchine in funzione sul nostro LinkedIn e chiedete una prova con il vostro prodotto. (Sito web · home intera, LinkedIn · classifica)"
+  }
+ ],
+ "piano": [
+  [
+   "0-3 mesi",
+   [
+    "Analisi margine per commessa e listino minimo",
+    "Scheda iperammortamento nelle offerte italiane",
+    "Campo gare perse nel CRM"
+   ]
+  ],
+  [
+   "3-6 mesi",
+   [
+    "Offerta unica MIAL + MF TECNO per mangimi e pet food",
+    "Cruscotto agenti trimestrale",
+    "Referenze video su insacco di polveri"
+   ]
+  ],
+  [
+   "6-12 mesi",
+   [
+    "Assistenza residente in Polonia",
+    "Obiettivi e fiera per MF TECNO USA",
+    "Revisione della rete agenti"
+   ]
+  ]
+ ],
+ "kpi": [
+  [
+   "Margine netto",
+   "4,2%",
+   "8%",
+   "economia"
+  ],
+  [
+   "Macchine vendute fuori Italia (quota)",
+   "77% (290 su 375, 2023-26)",
+   "80%",
+   "impianti"
+  ],
+  [
+   "Macchine in Polonia + Romania",
+   "67 (2023-26)",
+   "+20% l'anno",
+   "impianti"
+  ],
+  [
+   "Macchine negli USA",
+   "16 (2023-26)",
+   "15 l'anno",
+   "export"
+  ],
+  [
+   "Gare perse con motivo registrato",
+   "—",
+   "100%",
+   "radar"
+  ],
+  [
+   "Offerte con linea completa MIAL + MF TECNO",
+   "—",
+   "20% delle offerte",
+   "gamma"
+  ],
+  [
+   "Offerte con referenze di impianti installati allegate",
+   "—",
+   "100%",
+   "sito"
+  ]
+ ]
+}

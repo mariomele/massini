@@ -1,0 +1,246 @@
+{
+ "at": "2026-11-22",
+ "n": "Scritto da un agente (valutazione) nel ruolo di direttore marketing B2B industriale. Basato su data.json, rep.json, socx.json, msg.json, seo_cmp.json, geo.json (8 domande su 4 assistenti AI), ads.json (Google Ads Transparency, solo numero di annunci, nessuna stima di spesa), voci.json. Mancano: traffico del sito, contatti generati per canale, costo per contatto, risultati delle fiere. Le cifre social sono quelle mostrate sulle pagine pubbliche a novembre 2026. Aggiornato il 22/11/2026 con tech.json (tecnologia comunicata da post e annunci). Integrato il 22/11/2026 con sito.json («Sito web · home intera», 13 criteri su tutta la home, panel simulato, valutazione indicativa) e feed.json («LinkedIn · classifica», ultimi 6 post per 8 marchi).",
+ "s": "val",
+ "sintesi": "Massini ha un pubblico LinkedIn grande (35.419 follower in tre pagine, 27.296 solo MF TECNO) ma lo disperde su tre marchi e tre siti. Instagram e Facebook sono quasi fermi: 125 follower e nessun post da fine settembre. Il sito mftecno.com ha 359 domini che lo citano contro i 1.711 di Haver e i 969 di Premier Tech, e porta visite soprattutto con articoli di guida, non con le pagine prodotto. Nelle risposte delle AI Massini compare 6 volte, ma mai nelle domande in inglese o tedesco su insaccatrici e pallettizzatori, dove Statec e Premier Tech sono presenti. Su Google ha 4 annunci attivi contro i 40 di Statec. I messaggi parlano di efficienza e su misura, quasi mai di clienti e impianti installati, che sono il primo argomento di chi compra una macchina. Servono un'architettura di marca chiara, contenuti con casi reali e pagine pensate per Google e le AI in inglese. Nel «Sito web · home intera» MF TECNO è seconda su 17 siti dopo IMA (Solido, 3,68, con la foto vera della linea, la più bella del gruppo, e un percorso chiaro fino al preventivo), MIAL è settima, Solida (3,41, impostazione moderna con una resa 3D, ma sotto il primo schermo prodotti, processo e un caso con Monge) e Massini Industries è nona, Solida (3,38, foto vera della linea e impostazione moderna, ma titolo generico, pulsante piccolo, sezioni con frasi generiche e nessun caso cliente): a MIAL mancano pulsante di contatto e prove in alto, a MF TECNO numeri e una frase fissa sul mestiere. Nel «LinkedIn · classifica» (panel simulato di 3 esperti) MF TECNO è primo su 8, Solido (3,75), con le reazioni medie più alte e macchine vere in funzione, MIAL è Nella norma (3,18), Massini Industries Nella norma (3,07) con 1,7 post al mese ma la risposta più alta per follower; dietro MF TECNO vengono Ottevanger (3,68) e Bühler (3,54).",
+ "swot": {
+  "forza": [
+   "MF TECNO ha 27.296 follower LinkedIn, più di Haver (9.132) e Premier Tech Systems (18.116)",
+   "Articoli di guida che portano traffico (pallettizzatore, flow pack, nocciolino)",
+   "Storia dal 1976 e base installata in decine di paesi",
+   "Sito MF TECNO in 8 lingue",
+   "MF TECNO ha la seconda home fra 17 siti letti (Solido, 3,68, dopo IMA), con la foto vera della linea e il pulsante «Preventivo gratuito» più visibile del confronto (Sito web · home intera)",
+   "LinkedIn · classifica MF TECNO Solido (3,75, primo su 8) con le reazioni medie più alte: mediana 187,8 per post, 0,69 ogni 100 follower, fino a 427 (LinkedIn · classifica)"
+  ],
+  "debolezza": [
+   "Tre marchi e tre siti (mftecno.com, mialtecno.com, massiniindustries.com) dividono forza e link",
+   "Instagram fermo: 125 follower, ultimo post 25/09/2026",
+   "Pochi domini che citano il sito (359) rispetto a Haver e Premier Tech",
+   "Nessun premio trovato e solo 9 recensioni Google sulla sede storica",
+   "Tecnologia poco raccontata: solo il 19% dei messaggi Massini parla di tecnologia, quasi solo di automazione, e nessuno di AI, robotica o software; Famsun, Premier Tech, Bühler e Payper sono al 50% o più",
+   "MIAL Solida (3,41, settima): nessun pulsante di contatto né prove nel primo schermo, immagine resa 3D, ma buone sezioni sotto; Massini Industries nona (3,38) con contenuti deboli; MF TECNO ha come titolo il nome di un prodotto e uno slider datato (Sito web · home intera)",
+   "Pagina Massini Industries 3,07 (Nella norma): 1,7 post al mese, 2.400 follower ma la risposta più alta per follower (2 reazioni ogni 100), post che ripetono quelli di MIAL e MF TECNO; nei feed del gruppo quasi niente persone (LinkedIn · classifica)"
+  ],
+  "opportunita": [
+   "Domande alle AI su insacco in inglese e tedesco dove oggi Massini non compare",
+   "Casi cliente pet food e alimentare, i settori più venduti",
+   "Lanci dei concorrenti (es. nuova ROTO-PACKER di Haver) da usare come termine di confronto",
+   "Fiere di settore per raccogliere contatti misurabili",
+   "Tra i diretti dell'insacco (Haver, Statec, Concetti, Payper) nessuno parla di intelligenza artificiale e pochi di software: c'è spazio per raccontare la parte digitale delle macchine",
+   "Correzioni a basso costo sui due siti: frase sul mestiere e numeri su MF TECNO, pulsante «Chiedi un preventivo» e foto di un impianto installato su MIAL al posto della resa 3D, come già fa MF TECNO (Sito web · home intera)"
+  ],
+  "minaccia": [
+   "Statec con 300 annunci Google, 40 attivi",
+   "Concetti più citata delle AI (10 contro 6) nello stesso territorio",
+   "Haver comunica con continuità (12 post Instagram in 90 giorni, podcast)",
+   "Premier Tech con portale clienti, blog e newsletter",
+   "Ottevanger, costruttore di mangimifici come MIAL, è secondo nel feed dopo MF TECNO (3,68, 18,8 post al mese con persone con nome e cantieri); sul sito è terzo su 17 (3,65), con la home più ordinata del confronto ma una veste di qualche anno fa (Sito web · home intera, LinkedIn · classifica)"
+  ]
+ },
+ "punti": [
+  {
+   "t": "Un solo marchio guida, gli altri come linee",
+   "x": "Il pubblico c'è ma è diviso tra Massini Industries, MIAL e MF TECNO. Chi compra non capisce che è la stessa azienda che fa tutta la linea.",
+   "dati": "data.json: LinkedIn 35.419 = MF TECNO 27.296 + MIAL 5.754 + Massini Industries 2.369; rep.json: architettura 'endorsed'",
+   "sez": "logo",
+   "az": "Decidere la gerarchia (Massini come garante, MIAL e MF TECNO come linee) e applicarla a siti, firme e fiere.",
+   "imp": 5,
+   "sf": 3,
+   "pr": 1
+  },
+  {
+   "t": "LinkedIn: parlare di impianti installati",
+   "x": "Massini pubblica molto su efficienza e su misura, quasi nulla su clienti e impianti. È l'argomento che convince di più chi compra macchine.",
+   "dati": "msg.json: Massini 26 testi, 'Clienti e impianti installati' al 15%, 'Esperienza e storia' al 4%, 'Efficienza e costi' al 35%",
+   "sez": "messaggi",
+   "az": "Un caso cliente al mese (paese, prodotto, capacità, foto), anche anonimo se il cliente non vuole il nome.",
+   "imp": 4,
+   "sf": 2,
+   "pr": 1
+  },
+  {
+   "t": "Comparire nelle risposte delle AI in inglese",
+   "x": "Nelle versioni API degli assistenti Massini non è mai citata alle domande in inglese e tedesco su insaccatrici, pallettizzatori e big bag; Statec e Premier Tech sì. Nel ChatGPT dal vivo con la ricerca web (28/11) MF TECNO compare invece in 2 risposte in inglese su 8, come settima tra i produttori di insaccatrici: il sito mftecno.com viene letto, ma non basta ancora per stare tra i primi.",
+   "dati": "geo.json: Massini citata 6 volte su 8 domande × 4 assistenti, solo nelle domande 4, 6, 8; Statec 8, Premier Tech 7, Concetti 10. geolive.json: marchi Massini in 4 risposte dal vivo su 16 (MF TECNO 3, MIAL 1)",
+   "sez": "geo",
+   "az": "Pagine prodotto in inglese con dati tecnici chiari (sacchi/ora, prodotti, settori), confronti e domande frequenti; presenza su elenchi e riviste di settore.",
+   "imp": 5,
+   "sf": 3,
+   "pr": 1
+  },
+  {
+   "t": "Più siti che parlano di Massini",
+   "x": "Google e le AI si fidano dei siti citati da altri. MF TECNO ha un quinto dei domini di Haver.",
+   "dati": "seo_cmp.json: mftecno.com 359 domini, haverboecker.com 1.711, premiertech.com 969, statec-binder.com 398",
+   "sez": "seo",
+   "az": "Articoli su riviste di settore, schede su associazioni e fiere, link dai rivenditori; unire i link dei tre siti.",
+   "imp": 4,
+   "sf": 3,
+   "pr": 2
+  },
+  {
+   "t": "Pagine prodotto che prendono ricerche",
+   "x": "Oggi le visite arrivano da guide generiche (nocciolino, flow pack). Vanno portate verso pagine che vendono: insaccatrice, big bag, pallettizzatore.",
+   "dati": "seo_cmp.json: mftecno.com prima per 'mf tecno', 5ª per 'nocciolino', 10ª per 'pallettizzatore'",
+   "sez": "parole",
+   "az": "Link dalle guide alle pagine prodotto, con richiesta di offerta in ogni guida.",
+   "imp": 3,
+   "sf": 1,
+   "pr": 1
+  },
+  {
+   "t": "Google Ads: pochi annunci, nessun test",
+   "x": "Statec ha decine di annunci attivi, Massini 4. Non si stima la spesa dei concorrenti, ma si vede che provano più messaggi.",
+   "dati": "ads.json: Massini 37 annunci totali, 4 attivi; Statec 300/40; Haver 64/5; Premier Tech 1/0",
+   "sez": "digitale",
+   "az": "Campagne per paese prioritario (Polonia, Romania, USA) su 'bagging machine' e 'big bag filling', misurate a contatto.",
+   "imp": 3,
+   "sf": 2,
+   "pr": 2
+  },
+  {
+   "t": "Instagram e Facebook: chiudere o fare bene",
+   "x": "Account fermi da due mesi con 125 follower fanno più danno che bene. Nel B2B industriale non sono il canale principale.",
+   "dati": "socx.json: Instagram @massini_industries 125 follower, 0,3 post al mese, ultimo 25/09/2026; Facebook 62",
+   "sez": "social",
+   "az": "Pubblicare solo video brevi di macchine in funzione riusati da LinkedIn, oppure ridurre a vetrina.",
+   "imp": 2,
+   "sf": 1,
+   "pr": 3
+  },
+  {
+   "t": "Reputazione: recensioni e premi",
+   "x": "Nessun premio trovato e poche recensioni pubbliche. Anche per chi assume conta.",
+   "dati": "rep.json: Google 4,3 con 9 recensioni (MIAL), MF TECNO 4,7 con 6; premi 2022-26: nessuno",
+   "sez": "reputazione",
+   "az": "Chiedere recensioni ai clienti dopo il collaudo; candidarsi a un premio di settore per innovazione o export.",
+   "imp": 2,
+   "sf": 1,
+   "pr": 2
+  },
+  {
+   "t": "Fiere misurate a contatto",
+   "x": "Non ci sono dati interni su costo e resa delle fiere. Senza, il budget si decide a sensazione.",
+   "dati": "nessun dato interno nei file",
+   "sez": "fiere",
+   "az": "Per ogni fiera: contatti raccolti, offerte, ordini entro 12 mesi.",
+   "imp": 3,
+   "sf": 1,
+   "pr": 2
+  },
+  {
+   "t": "Raccontare la tecnologia delle macchine",
+   "x": "I post e gli annunci Massini parlano di efficienza e su misura, quasi mai di visione, software o controllo remoto. I concorrenti più grandi ne fanno un tema fisso. E rende: i 3 post tecnologici di Massini fanno 19,2 interazioni per 1000 follower contro 5,8 degli altri; anche per i concorrenti i post tecnologici rendono il doppio (4,3 contro 2,0).",
+   "dati": "tech.json: Massini 19% dei messaggi con temi tecnologici (automazione 15%, visione 4%), media dei concorrenti più alta; nessun diretto dell'insacco cita l'AI; tech.json com: mediane interazioni per 1000 follower",
+   "sez": "tecom",
+   "az": "Una serie di post e video brevi sulle funzioni digitali delle macchine (HMI, teleassistenza, controllo peso e visione), con dati veri di impianti installati.",
+   "imp": 4,
+   "sf": 2,
+   "pr": 2
+  },
+  {
+   "t": "Home dei siti: dire il mestiere, dare un'azione, guidare chi compra",
+   "x": "Giudicando tutta la home, IMA è prima su 17: guida per settori, tecnologie, linee e macchine fino al contatto. MF TECNO è seconda, con la foto vera della linea, la più bella del gruppo, ma il titolo è il nome di un prodotto e non ci sono numeri; MIAL, settima, ha un'impostazione moderna ma non ha pulsante di contatto né prove in alto e usa una resa 3D; Massini Industries, nona, ha sezioni con frasi generiche e nessun caso cliente. Ottevanger, terza, ha il percorso più ordinato ma una veste di qualche anno fa; Fragola spiega bene il mestiere con una veste vecchia.",
+   "dati": "sito.json (Sito web · home intera): IMA 3,85 (Solido, 1ª), MF TECNO 3,68 (Solido, 2ª), Ottevanger 3,65 (3ª), Tavil 3,56, Coperion 3,56, Concetti 3,47, MIAL 3,41 (Solido, 7ª), Payper 3,39, Massini Industries 3,38 (Solido, 9ª), Fragola 3,32; MF TECNO Immagini 4, Prove 3, Azione 5, Percorso 4; MIAL Prove 1, Azione 1, Immagini 3, Contenuti 4; Massini Industries Contenuti 2",
+   "sez": "sito",
+   "az": "MF TECNO: frase fissa «Insacco, pallettizzazione e fine linea per mangimi, pet food e chimica» con due numeri, immagine fissa al posto dello slider. MIAL: pulsante «Chiedi un preventivo» sotto il titolo e riga di prove. Su MIAL una foto di impianto installato al posto della resa 3D.",
+   "imp": 4,
+   "sf": 1,
+   "pr": 1
+  },
+  {
+   "t": "LinkedIn · classifica: ritmo per Massini Industries, persone in tutti i marchi",
+   "x": "MF TECNO ha il feed migliore del confronto (primo su 8) e le reazioni medie più alte, ma quasi solo video, poche persone e nessun dato sui clienti. MIAL è Nella norma: prodotto vero, ma copertine video deboli. La pagina Massini Industries pubblica meno di 2 volte al mese e ripete i marchi: sembra ferma.",
+   "dati": "feed.json (LinkedIn · classifica, panel simulato di 3 esperti): MF TECNO 3,75 (1°, mediana 187,8 reazioni), Ottevanger 3,68 (18,8 post/mese), Bühler 3,54 (259.628 follower), MIAL 3,18, Massini Industries 3,07 (1,7 post/mese ma 2,03 reazioni ogni 100 follower, il valore più alto)",
+   "sez": "feed",
+   "az": "Massini Industries 1 post a settimana con contenuti di gruppo propri; copertina scelta a mano per ogni video MIAL e MF TECNO; una persona (tecnico, cliente) in almeno un post su tre.",
+   "imp": 3,
+   "sf": 1,
+   "pr": 1
+  }
+ ],
+ "piano": [
+  [
+   "0-3 mesi",
+   [
+    "Decisione sull'architettura di marca",
+    "Un caso cliente al mese su LinkedIn",
+    "Link dalle guide alle pagine prodotto",
+    "Frase sul mestiere su MF TECNO e pulsante preventivo su MIAL",
+    "Un post a settimana sulla pagina Massini Industries"
+   ]
+  ],
+  [
+   "3-6 mesi",
+   [
+    "Pagine prodotto inglesi pensate per Google e le AI",
+    "Campagne Google in Polonia, Romania e USA",
+    "Raccolta recensioni dopo il collaudo"
+   ]
+  ],
+  [
+   "6-12 mesi",
+   [
+    "Unificazione dei link dei tre siti",
+    "Articoli su riviste di settore",
+    "Misura costo per contatto di fiere e campagne"
+   ]
+  ]
+ ],
+ "kpi": [
+  [
+   "Citazioni nelle risposte AI (8 domande × 4)",
+   "6",
+   "15",
+   "geo"
+  ],
+  [
+   "Domini che citano mftecno.com",
+   "359",
+   "500",
+   "seo"
+  ],
+  [
+   "Annunci Google attivi",
+   "4",
+   "15",
+   "digitale"
+  ],
+  [
+   "Follower LinkedIn (3 pagine)",
+   "35.419",
+   "42.000",
+   "linkedin"
+  ],
+  [
+   "Post su clienti e impianti",
+   "15% dei testi",
+   "40%",
+   "messaggi"
+  ],
+  [
+   "Recensioni Google (MIAL + MF TECNO)",
+   "15",
+   "40",
+   "reputazione"
+  ],
+  [
+   "Messaggi con temi tecnologici",
+   "19%",
+   "35%",
+   "tecnologia"
+  ],
+  [
+   "Sito web · home intera (media 13 criteri): MF TECNO / MIAL",
+   "3,68 / 3,41",
+   "4 / 3,5",
+   "sito"
+  ],
+  [
+   "LinkedIn · classifica Massini Industries: voto e post al mese",
+   "3,07 · 1,7",
+   "3,5 · 4",
+   "feed"
+  ]
+ ]
+}

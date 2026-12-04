@@ -1,0 +1,900 @@
+{
+ "borsa": {
+  "at": "2026-11-22",
+  "q": {
+   "boshi": {
+    "sym": "SZ002698",
+    "p": 9.39,
+    "pct": -5.72,
+    "t": "2026-11-20",
+    "u": "https://xueqiu.com/S/SZ002698",
+    "s": "dic",
+    "n": "prezzo di chiusura e variazione del giorno, letti da Xueqiu (aggregatore di borsa)"
+   }
+  }
+ },
+ "snap": {
+  "2026-11-20": {
+   "massini": {
+    "li": [
+     35419,
+     "dic"
+    ],
+    "ig": [
+     1420,
+     "dic"
+    ],
+    "yt": [
+     3654,
+     "dic"
+    ],
+    "prd": [
+     15,
+     "dic"
+    ],
+    "cty": [
+     70,
+     "dic"
+    ]
+   },
+   "buhler": {
+    "li": [
+     258507,
+     "dic"
+    ],
+    "ig": [
+     17649,
+     "dic"
+    ],
+    "prd": [
+     6,
+     "dic"
+    ],
+    "cty": [
+     140,
+     "ver"
+    ]
+   },
+   "andritz": {
+    "yt": [
+     36700,
+     "dic"
+    ],
+    "prd": [
+     16,
+     "dic"
+    ],
+    "cty": [
+     80,
+     "dic"
+    ]
+   },
+   "wenger": {
+    "li": [
+     9285,
+     "dic"
+    ],
+    "prd": [
+     3,
+     "dic"
+    ]
+   },
+   "clextral": {
+    "ig": [
+     23,
+     "dic"
+    ],
+    "yt": [
+     202,
+     "dic"
+    ],
+    "prd": [
+     7,
+     "dic"
+    ],
+    "cty": [
+     88,
+     "dic"
+    ]
+   },
+   "ottevanger": {
+    "li": [
+     7992,
+     "dic"
+    ],
+    "ig": [
+     822,
+     "dic"
+    ],
+    "yt": [
+     712,
+     "dic"
+    ],
+    "prd": [
+     65,
+     "dic"
+    ],
+    "cty": [
+     60,
+     "dic"
+    ]
+   },
+   "coperion": {
+    "li": [
+     59071,
+     "dic"
+    ],
+    "ig": [
+     413,
+     "dic"
+    ],
+    "prd": [
+     6,
+     "dic"
+    ]
+   },
+   "vanaarsen": {
+    "li": [
+     7393,
+     "dic"
+    ],
+    "yt": [
+     3450,
+     "dic"
+    ],
+    "prd": [
+     12,
+     "dic"
+    ]
+   },
+   "famsun": {
+    "li": [
+     29981,
+     "dic"
+    ],
+    "prd": [
+     6,
+     "dic"
+    ],
+    "cty": [
+     100,
+     "dic"
+    ]
+   },
+   "cablevey": {
+    "li": [
+     2127,
+     "dic"
+    ],
+    "ig": [
+     243,
+     "dic"
+    ],
+    "prd": [
+     1,
+     "dic"
+    ],
+    "cty": [
+     65,
+     "dic"
+    ]
+   },
+   "concetti": {
+    "li": [
+     10646,
+     "dic"
+    ],
+    "prd": [
+     7,
+     "dic"
+    ],
+    "cty": [
+     60,
+     "dic"
+    ]
+   },
+   "statec": {
+    "prd": [
+     4,
+     "dic"
+    ],
+    "cty": [
+     85,
+     "dic"
+    ]
+   },
+   "premiertech": {
+    "li": [
+     18116,
+     "dic"
+    ],
+    "ig": [
+     4839,
+     "dic"
+    ],
+    "prd": [
+     6,
+     "dic"
+    ],
+    "cty": [
+     27,
+     "dic"
+    ]
+   },
+   "payper": {
+    "ig": [
+     677,
+     "dic"
+    ],
+    "prd": [
+     4,
+     "dic"
+    ]
+   },
+   "fragola": {
+    "li": [
+     3288,
+     "dic"
+    ],
+    "ig": [
+     1002,
+     "dic"
+    ],
+    "yt": [
+     95,
+     "dic"
+    ]
+   },
+   "paglierani": {
+    "li": [
+     1634,
+     "dic"
+    ],
+    "yt": [
+     461,
+     "dic"
+    ],
+    "prd": [
+     11,
+     "dic"
+    ]
+   },
+   "duravant": {
+    "li": [
+     21295,
+     "dic"
+    ],
+    "yt": [
+     249,
+     "dic"
+    ],
+    "prd": [
+     4,
+     "dic"
+    ],
+    "cty": [
+     190,
+     "dic"
+    ]
+   },
+   "coesia": {
+    "li": [
+     97456,
+     "dic"
+    ],
+    "cty": [
+     34,
+     "ver"
+    ]
+   },
+   "ima": {
+    "li": [
+     187803,
+     "dic"
+    ],
+    "ig": [
+     7730,
+     "dic"
+    ],
+    "cty": [
+     80,
+     "ver"
+    ]
+   },
+   "marchesini": {
+    "li": [
+     93252,
+     "dic"
+    ],
+    "ig": [
+     4715,
+     "dic"
+    ],
+    "cty": [
+     116,
+     "dic"
+    ]
+   },
+   "umbra": {
+    "li": [
+     4880,
+     "dic"
+    ],
+    "ig": [
+     170,
+     "dic"
+    ],
+    "prd": [
+     4,
+     "dic"
+    ],
+    "cty": [
+     20,
+     "dic"
+    ]
+   },
+   "haver": {
+    "li": [
+     9132,
+     "dic"
+    ],
+    "ig": [
+     3297,
+     "dic"
+    ]
+   },
+   "technipes": {
+    "li": [
+     2159,
+     "dic"
+    ]
+   },
+   "tavil": {
+    "prd": [
+     6,
+     "dic"
+    ]
+   },
+   "ulma": {
+    "li": [
+     45125,
+     "dic"
+    ],
+    "prd": [
+     6,
+     "dic"
+    ],
+    "cty": [
+     130,
+     "dic"
+    ]
+   },
+   "bpa": {
+    "prd": [
+     4,
+     "dic"
+    ],
+    "cty": [
+     60,
+     "dic"
+    ]
+   },
+   "schrage": {
+    "prd": [
+     4,
+     "dic"
+    ]
+   },
+   "cama": {
+    "prd": [
+     7,
+     "dic"
+    ]
+   },
+   "mad": {
+    "prd": [
+     6,
+     "dic"
+    ]
+   },
+   "mespack": {
+    "prd": [
+     4,
+     "dic"
+    ],
+    "cty": [
+     90,
+     "dic"
+    ]
+   },
+   "meurer": {
+    "prd": [
+     4,
+     "dic"
+    ]
+   },
+   "pfm": {
+    "prd": [
+     9,
+     "dic"
+    ]
+   },
+   "ricciarelli": {
+    "prd": [
+     6,
+     "dic"
+    ],
+    "cty": [
+     70,
+     "dic"
+    ]
+   },
+   "tecnopack": {
+    "prd": [
+     5,
+     "dic"
+    ]
+   },
+   "tmg": {
+    "prd": [
+     7,
+     "dic"
+    ]
+   }
+  },
+  "2026-11-21": {
+   "massini": {
+    "li": [
+     35419,
+     "dic"
+    ],
+    "ig": [
+     1420,
+     "dic"
+    ],
+    "yt": [
+     3654,
+     "dic"
+    ],
+    "prd": [
+     15,
+     "dic"
+    ],
+    "cty": [
+     70,
+     "dic"
+    ]
+   },
+   "buhler": {
+    "li": [
+     258507,
+     "dic"
+    ],
+    "ig": [
+     17649,
+     "dic"
+    ],
+    "prd": [
+     6,
+     "dic"
+    ],
+    "cty": [
+     140,
+     "ver"
+    ]
+   },
+   "andritz": {
+    "yt": [
+     36700,
+     "dic"
+    ],
+    "prd": [
+     16,
+     "dic"
+    ],
+    "cty": [
+     80,
+     "dic"
+    ]
+   },
+   "wenger": {
+    "li": [
+     9285,
+     "dic"
+    ],
+    "prd": [
+     3,
+     "dic"
+    ]
+   },
+   "clextral": {
+    "ig": [
+     23,
+     "dic"
+    ],
+    "yt": [
+     202,
+     "dic"
+    ],
+    "prd": [
+     7,
+     "dic"
+    ],
+    "cty": [
+     88,
+     "dic"
+    ]
+   },
+   "ottevanger": {
+    "li": [
+     7992,
+     "dic"
+    ],
+    "ig": [
+     822,
+     "dic"
+    ],
+    "yt": [
+     712,
+     "dic"
+    ],
+    "prd": [
+     65,
+     "dic"
+    ],
+    "cty": [
+     60,
+     "dic"
+    ]
+   },
+   "coperion": {
+    "li": [
+     59071,
+     "dic"
+    ],
+    "ig": [
+     413,
+     "dic"
+    ],
+    "prd": [
+     6,
+     "dic"
+    ]
+   },
+   "vanaarsen": {
+    "li": [
+     7393,
+     "dic"
+    ],
+    "yt": [
+     3450,
+     "dic"
+    ],
+    "prd": [
+     12,
+     "dic"
+    ]
+   },
+   "famsun": {
+    "li": [
+     29981,
+     "dic"
+    ],
+    "prd": [
+     6,
+     "dic"
+    ],
+    "cty": [
+     100,
+     "dic"
+    ]
+   },
+   "cablevey": {
+    "li": [
+     2127,
+     "dic"
+    ],
+    "ig": [
+     243,
+     "dic"
+    ],
+    "prd": [
+     1,
+     "dic"
+    ],
+    "cty": [
+     65,
+     "dic"
+    ]
+   },
+   "concetti": {
+    "li": [
+     10646,
+     "dic"
+    ],
+    "prd": [
+     7,
+     "dic"
+    ],
+    "cty": [
+     60,
+     "dic"
+    ]
+   },
+   "statec": {
+    "prd": [
+     4,
+     "dic"
+    ],
+    "cty": [
+     85,
+     "dic"
+    ]
+   },
+   "premiertech": {
+    "li": [
+     18116,
+     "dic"
+    ],
+    "ig": [
+     4839,
+     "dic"
+    ],
+    "prd": [
+     6,
+     "dic"
+    ],
+    "cty": [
+     27,
+     "dic"
+    ]
+   },
+   "payper": {
+    "ig": [
+     677,
+     "dic"
+    ],
+    "prd": [
+     4,
+     "dic"
+    ]
+   },
+   "fragola": {
+    "li": [
+     3288,
+     "dic"
+    ],
+    "ig": [
+     1002,
+     "dic"
+    ],
+    "yt": [
+     95,
+     "dic"
+    ]
+   },
+   "paglierani": {
+    "li": [
+     1634,
+     "dic"
+    ],
+    "yt": [
+     461,
+     "dic"
+    ],
+    "prd": [
+     11,
+     "dic"
+    ]
+   },
+   "duravant": {
+    "li": [
+     21295,
+     "dic"
+    ],
+    "yt": [
+     249,
+     "dic"
+    ],
+    "prd": [
+     4,
+     "dic"
+    ],
+    "cty": [
+     190,
+     "dic"
+    ]
+   },
+   "coesia": {
+    "li": [
+     97456,
+     "dic"
+    ],
+    "cty": [
+     34,
+     "ver"
+    ]
+   },
+   "ima": {
+    "li": [
+     187803,
+     "dic"
+    ],
+    "ig": [
+     7730,
+     "dic"
+    ],
+    "cty": [
+     80,
+     "ver"
+    ]
+   },
+   "marchesini": {
+    "li": [
+     93252,
+     "dic"
+    ],
+    "ig": [
+     4715,
+     "dic"
+    ],
+    "cty": [
+     116,
+     "dic"
+    ]
+   },
+   "umbra": {
+    "li": [
+     4880,
+     "dic"
+    ],
+    "ig": [
+     170,
+     "dic"
+    ],
+    "prd": [
+     4,
+     "dic"
+    ],
+    "cty": [
+     20,
+     "dic"
+    ]
+   },
+   "haver": {
+    "li": [
+     9132,
+     "dic"
+    ],
+    "ig": [
+     3297,
+     "dic"
+    ]
+   },
+   "technipes": {
+    "li": [
+     2159,
+     "dic"
+    ]
+   },
+   "tavil": {
+    "prd": [
+     6,
+     "dic"
+    ]
+   },
+   "ulma": {
+    "li": [
+     45125,
+     "dic"
+    ],
+    "prd": [
+     6,
+     "dic"
+    ],
+    "cty": [
+     130,
+     "dic"
+    ]
+   },
+   "bpa": {
+    "prd": [
+     4,
+     "dic"
+    ],
+    "cty": [
+     60,
+     "dic"
+    ]
+   },
+   "schrage": {
+    "prd": [
+     4,
+     "dic"
+    ]
+   },
+   "cama": {
+    "prd": [
+     7,
+     "dic"
+    ]
+   },
+   "mad": {
+    "prd": [
+     6,
+     "dic"
+    ]
+   },
+   "mespack": {
+    "prd": [
+     4,
+     "dic"
+    ],
+    "cty": [
+     90,
+     "dic"
+    ]
+   },
+   "meurer": {
+    "prd": [
+     4,
+     "dic"
+    ]
+   },
+   "pfm": {
+    "prd": [
+     9,
+     "dic"
+    ]
+   },
+   "ricciarelli": {
+    "prd": [
+     6,
+     "dic"
+    ],
+    "cty": [
+     70,
+     "dic"
+    ]
+   },
+   "tecnopack": {
+    "prd": [
+     5,
+     "dic"
+    ]
+   },
+   "tmg": {
+    "prd": [
+     7,
+     "dic"
+    ]
+   },
+   "zhengchang": {
+    "prd": [
+     4,
+     "dic"
+    ],
+    "cty": [
+     120,
+     "dic"
+    ]
+   },
+   "boshi": {
+    "prd": [
+     9,
+     "dic"
+    ]
+   },
+   "huida": {
+    "prd": [
+     11,
+     "dic"
+    ],
+    "cty": [
+     80,
+     "dic"
+    ]
+   }
+  }
+ }
+}

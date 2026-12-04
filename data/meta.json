@@ -1,0 +1,174 @@
+{
+ "nome": "Massini Intelligence",
+ "sottotitolo": "radar concorrenti · MIAL e MF TECNO",
+ "azienda": "massini",
+ "colore": "#ee7319",
+ "url": "https://mariomele.github.io/massini/",
+ "descrizione": "Radar dei concorrenti di Massini Industries (MIAL e MF TECNO): bilanci, gamma, impianti, mercato, OSINT, marchio, social, Google e risposte AI.",
+ "aggiornato": "2026-11-29",
+ "nota": "Dati portati dalla dashboard v1 il 2026-11-29 (scripts/migra.js). Le date di raccolta originali sono nelle note e nel CLAUDE.md.",
+ "metriche": [
+  {
+   "k": "rev",
+   "l": "Ricavi",
+   "u": "M€",
+   "dec": 1
+  },
+  {
+   "k": "emp",
+   "l": "Dipendenti",
+   "u": ""
+  },
+  {
+   "k": "gro",
+   "l": "Crescita ricavi",
+   "u": "%",
+   "dec": 1
+  },
+  {
+   "k": "prof",
+   "l": "Utile netto",
+   "u": "M€",
+   "dec": 2
+  },
+  {
+   "k": "mrg",
+   "l": "Margine netto",
+   "u": "%",
+   "dec": 1
+  },
+  {
+   "k": "cty",
+   "l": "Paesi serviti",
+   "u": ""
+  },
+  {
+   "k": "agt",
+   "l": "Agenti e agenzie",
+   "u": ""
+  },
+  {
+   "k": "net",
+   "l": "Sedi, siti e filiali",
+   "u": ""
+  },
+  {
+   "k": "exp",
+   "l": "Export su ricavi",
+   "u": "%"
+  },
+  {
+   "k": "inst",
+   "l": "Macchine installate",
+   "u": ""
+  },
+  {
+   "k": "prd",
+   "l": "Famiglie a catalogo",
+   "u": ""
+  },
+  {
+   "k": "tk",
+   "l": "Linee complete (1 = sì)",
+   "u": ""
+  },
+  {
+   "k": "rnd",
+   "l": "R&D su ricavi",
+   "u": "%",
+   "dec": 1
+  },
+  {
+   "k": "svc",
+   "l": "Servizi su fatturato",
+   "u": "%",
+   "dec": 1
+  },
+  {
+   "k": "pat",
+   "l": "Brevetti (famiglie)",
+   "u": ""
+  },
+  {
+   "k": "bph",
+   "l": "Sacchi all'ora (massimo dichiarato)",
+   "u": ""
+  },
+  {
+   "k": "li",
+   "l": "Follower LinkedIn",
+   "u": ""
+  },
+  {
+   "k": "lip",
+   "l": "LinkedIn persone chiave",
+   "u": ""
+  },
+  {
+   "k": "ig",
+   "l": "Follower Instagram",
+   "u": ""
+  },
+  {
+   "k": "igp",
+   "l": "Post Instagram ultimi 90 giorni",
+   "u": ""
+  },
+  {
+   "k": "iglk",
+   "l": "Like mediani Instagram",
+   "u": "",
+   "dec": 1
+  },
+  {
+   "k": "iger",
+   "l": "Coinvolgimento Instagram",
+   "u": "%",
+   "dec": 1
+  },
+  {
+   "k": "fb",
+   "l": "Follower Facebook",
+   "u": ""
+  },
+  {
+   "k": "yt",
+   "l": "Iscritti YouTube",
+   "u": ""
+  },
+  {
+   "k": "lng",
+   "l": "Lingue del sito",
+   "u": ""
+  },
+  {
+   "k": "cs",
+   "l": "Case history sul sito (1 = sì)",
+   "u": ""
+  },
+  {
+   "k": "nws",
+   "l": "Blog o magazine attivo (1 = sì)",
+   "u": ""
+  },
+  {
+   "k": "ptl",
+   "l": "Portale clienti online (1 = sì)",
+   "u": ""
+  },
+  {
+   "k": "fair",
+   "l": "Fiere elencate sul sito",
+   "u": ""
+  },
+  {
+   "k": "xx",
+   "l": "Dato da classificare (v1)",
+   "u": ""
+  }
+ ],
+ "date": {
+  "aziende": "2026-11-21",
+  "sedi": "2026-11-21"
+ }
+}

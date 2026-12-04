@@ -1,0 +1,1171 @@
+{
+ "at": "2026-11-22",
+ "s": "val",
+ "n": "Metodo: per 8 marchi (Massini, MIAL, MF TECNO, i diretti Bühler, Ottevanger, FAMSUN e poi IMA e Concetti) letti gli ultimi 6 post (5 per IMA e Concetti) con immagine o anteprima video tramite ScrapeCreators (LinkedIn, endpoint post singolo; URL dei post presi da social.json, per Massini 1 chiamata all'elenco post). Copertine scaricate dal CDN LinkedIn, ritagliate 300x300, giudicate guardandole. Crediti usati: 47 in tutto (37 per i primi 6 marchi, 24919 → 24882; 10 per IMA e Concetti, 1 a post, 24882 → 24872). Limiti: 6 post per marchio invece di 9 per stare nel budget (1 credito a post); Coperion, Andritz, Premier Tech, Duravant e Payper non analizzati; post al mese di IMA calcolati sui 5 post in social.json (9-19/11), perché IMA non è in socli.json; la copertina del video Concetti del 17/11 è davvero tutta bianca; il post FAMSUN del 5/11 non ha immagine (img null). Follower dal post più recente; post al mese da socli.json; reazioni = like al 22/11/2026. Per Massini Industries escluso l'annuncio di lavoro solo testo del 18/11. I voti 1-5 vengono da un panel simulato di 3 esperti: uno strategist social B2B (linee di LinkedIn Marketing Solutions e B2B Institute: ritmo, formati, storie e persone, risposta rispetto ai follower), un art director (coerenza visiva, qualità di immagini e copertine, aspetto moderno o datato) e un buyer industriale che compra impianti (fiducia: macchine vere, clienti, numeri, competenza). Ognuno lascia una frase nel campo panel. Rispetto alla prima versione la Risposta del pubblico è calcolata sulle reazioni per mille follower (MF TECNO sale a 5, MIAL a 3, Massini Industries a 3, IMA scende a 1), Qualità immagini FAMSUN scende a 2 e Coerenza Concetti a 2. Valutazione indicativa, non un test con utenti. ULMA Packaging aggiunta il 23/11/2026 su richiesta dell'utente: 7 crediti (1 elenco post, 1 pagina aziendale, 5 post singoli; 24872 → 24865). ULMA pubblica ogni post due volte (inglese e spagnolo): letti solo i 5 in inglese dal 5 al 19/11, post al mese = contenuti nuovi (circa 10, contando le versioni spagnole sarebbero 20). Le copertine dei due video sono davvero bianche. Voti panel assegnati con la stessa scala e le stesse regole degli altri marchi, senza vedere la classifica.",
+ "crit": [
+  {
+   "k": "coer",
+   "t": "Coerenza visiva"
+  },
+  {
+   "k": "img",
+   "t": "Qualità immagini"
+  },
+  {
+   "k": "var",
+   "t": "Varietà formati"
+  },
+  {
+   "k": "vero",
+   "t": "Persone e prodotto vero"
+  },
+  {
+   "k": "msg",
+   "t": "Chiarezza messaggio"
+  },
+  {
+   "k": "val",
+   "t": "Valore del contenuto"
+  },
+  {
+   "k": "tono",
+   "t": "Tono di voce per LinkedIn"
+  },
+  {
+   "k": "fol",
+   "t": "Follower",
+   "d": "Calcolato dai numeri: 1 sotto 3.000 · 2 da 3.000 · 3 da 10.000 · 4 da 30.000 · 5 da 100.000"
+  },
+  {
+   "k": "eng",
+   "t": "Reazioni medie a post",
+   "d": "Calcolato dai numeri: 1 sotto 30 · 2 da 30 · 3 da 50 · 4 da 100 · 5 da 200"
+  },
+  {
+   "k": "freq",
+   "t": "Post al mese",
+   "d": "Calcolato dai numeri: 1 sotto 2 · 2 da 2 · 3 da 4 · 4 da 8 · 5 da 15"
+  },
+  {
+   "k": "r100",
+   "t": "Reazioni ogni 100 follower",
+   "d": "Calcolato dai numeri: 1 sotto 0,1 · 2 da 0,1 · 3 da 0,3 · 4 da 0,6 · 5 da 1,5"
+  }
+ ],
+ "items": [
+  {
+   "id": "ottevanger",
+   "nome": "Ottevanger",
+   "u": "https://www.linkedin.com/company/ottevanger-milling-engineers/",
+   "f": 8404,
+   "pm": 18.8,
+   "mix": {
+    "immagine": 1,
+    "video": 2,
+    "carosello": 3,
+    "testo": 0
+   },
+   "rmed": 48.8,
+   "post": [
+    {
+     "img": "logos/feed/ottevanger-1.jpg",
+     "u": "https://www.linkedin.com/posts/ottevanger-milling-engineers_ottevanger-feedmilling-modularfeedmills-activity-7528735904937680897-UpIb",
+     "d": "2026-11-18",
+     "ty": "carosello",
+     "r": 60,
+     "t": "Modular feed mills: When does modular make sense? Every feed mill project starts"
+    },
+    {
+     "img": "logos/feed/ottevanger-2.jpg",
+     "u": "https://www.linkedin.com/posts/ottevanger-milling-engineers_eurotier2026-ottevanger-feedproduction-activity-7528450264408899584-xu0o",
+     "d": "2026-11-17",
+     "ty": "video",
+     "r": 42,
+     "t": "Looking back on a week at EuroTier 2026. Our colleagues are back on the road, vi"
+    },
+    {
+     "img": "logos/feed/ottevanger-3.jpg",
+     "u": "https://www.linkedin.com/posts/ottevanger-milling-engineers_ottevanger-livestockphilippines-eurotier2026-activity-7526575444553277440-X8XL",
+     "d": "2026-11-12",
+     "ty": "video",
+     "r": 48,
+     "t": "Yesterday, our exhibition day started in the Philippines with Uncas Roukema and "
+    },
+    {
+     "img": "logos/feed/ottevanger-4.jpg",
+     "u": "https://www.linkedin.com/posts/ottevanger-milling-engineers_livestockphilippines-ottevanger-feedproduction-activity-7526241315357917184-4ku4",
+     "d": "2026-11-11",
+     "ty": "carosello",
+     "r": 40,
+     "t": "Talking about Efficient Feed Production at Livestock Philippines Expo 2026! How "
+    },
+    {
+     "img": "logos/feed/ottevanger-5.jpg",
+     "u": "https://es.linkedin.com/posts/ottevanger-milling-engineers_ovum2026-ottevanger-avicultura-activity-7526309078193672192-PWcQ",
+     "d": "2026-11-11",
+     "ty": "immagine",
+     "r": 52,
+     "t": "¡Saludos desde Guatemala! Doeke Oosterbaan y José Lobo ya están en OVUM 2026 y l"
+    },
+    {
+     "img": "logos/feed/ottevanger-6.jpg",
+     "u": "https://www.linkedin.com/posts/ottevanger-milling-engineers_ottevanger-sano-feedmill-activity-7523746095231860737-z0vX",
+     "d": "2026-11-04",
+     "ty": "carosello",
+     "r": 51,
+     "t": "A lot happens before the first piece of equipment arrives on site. Engineering, "
+    }
+   ],
+   "v": {
+    "coer": 4,
+    "img": 4,
+    "var": 4,
+    "vero": 4,
+    "msg": 4,
+    "fol": 2,
+    "eng": 2,
+    "freq": 5,
+    "r100": 3,
+    "val": 4,
+    "tono": 4
+   },
+   "media": 3.68,
+   "verd": "Secondo nel confronto (3,68), Solido con 4 in tutti i voti del panel: tecnici chiamati per nome agli stand, il carosello sui mangimifici modulari («When does modular make sense?») e post nella lingua del paese, come lo spagnolo per OVUM in Guatemala. Quasi 19 post al mese; i numeri però restano piccoli: 8.400 follower e circa 49 reazioni a post.",
+   "pro": [
+    "Persone con nome e ruolo agli stand e nei cantieri",
+    "Guide pratiche come il carosello sul modulare",
+    "Ritmo alto e post nella lingua del paese"
+   ],
+   "contro": [
+    "Molti post di fiera simili fra loro",
+    "Follower e reazioni ancora nell'ordine delle migliaia e delle decine",
+    "Alcuni post solo in spagnolo, senza versione inglese"
+   ],
+   "fix": "Trasformare i post di fiera in contenuti utili: cosa ha chiesto il cliente e cosa ha risolto l'impianto, con un dato.",
+   "cls": "Solido",
+   "panel": {
+    "ss": "Quasi 19 post al mese con caroselli, video e foto: ritmo da pagina di livello. Con 8.400 follower e 49 reazioni medie (0,58 ogni 100 follower) la risposta resta nella media.",
+    "ad": "Feed ordinato: persone vere con nome agli stand, schemi d'impianto numerati e colori costanti. Niente di spettacolare, ma tutto curato allo stesso livello.",
+    "buyer": "La guida sul mangimificio modulare e il cantiere raccontato prima dell'arrivo delle macchine mi insegnano qualcosa, e so con chi parlerei."
+   },
+   "w": 4,
+   "wv": "Persone con nome e guide utili, ma 8.400 follower e circa 49 reazioni a post: una buona pagina di settore, non oltre.",
+   "k": "Solido",
+   "e": "Persone con nome e guide utili, numeri ancora piccoli",
+   "x": [
+    [
+     "Ritmo alto, pubblico piccolo",
+     "Quasi 19 post al mese tra caroselli, video e foto, ma 49 reazioni medie su 8.400 follower: il ritmo c'è, il pubblico è ancora piccolo."
+    ],
+    [
+     "Ordinato e umano",
+     "Tecnici con nome agli stand, schemi d'impianto numerati e colori sempre uguali: tutto allo stesso livello di cura."
+    ],
+    [
+     "Mi insegna qualcosa",
+     "Il carosello sul modulare spiega quando conviene, e i post parlano la lingua del paese: tono giusto per LinkedIn e utile a chi compra."
+    ]
+   ],
+   "lez": "Una guida pratica sul problema del cliente, firmata da persone con nome, vale più di dieci post di fiera: Massini può spiegare allo stesso modo il percorso «dal silo al pallet».",
+   "r100": 0.58
+  },
+  {
+   "id": "buhler",
+   "nome": "Bühler Group",
+   "u": "https://www.linkedin.com/company/buhler/",
+   "f": 259628,
+   "pm": 21.4,
+   "mix": {
+    "immagine": 1,
+    "video": 3,
+    "carosello": 2,
+    "testo": 0
+   },
+   "rmed": 104.3,
+   "post": [
+    {
+     "img": "logos/feed/buhler-1.jpg",
+     "u": "https://www.linkedin.com/posts/buhler_foodsafety-pasteurization-lowmoisturefoods-activity-7529111270428528641-xUcd",
+     "d": "2026-11-19",
+     "ty": "video",
+     "r": 85,
+     "t": "Low moisture, high stakes. Nuts, seeds, spices and grains may be dry, but that d"
+    },
+    {
+     "img": "logos/feed/buhler-2.jpg",
+     "u": "https://www.linkedin.com/posts/buhler_braubeviale-maltomativ-brewing-activity-7528840174634541056-RksB",
+     "d": "2026-11-18",
+     "ty": "video",
+     "r": 102,
+     "t": "From malt grinding to fermentation: what we introduced at BrauBeviale 2026. At B"
+    },
+    {
+     "img": "logos/feed/buhler-3.jpg",
+     "u": "https://www.linkedin.com/posts/buhler_foodsecurity-foodloss-foodprocessing-activity-7528404562987114496-WmGI",
+     "d": "2026-11-17",
+     "ty": "immagine",
+     "r": 176,
+     "t": "A stronger food system starts with making more of what we have. How can food pro"
+    },
+    {
+     "img": "logos/feed/buhler-4.jpg",
+     "u": "https://www.linkedin.com/posts/buhler_oats-foodinnovation-foodprocessing-activity-7528032636674629633-HlxT",
+     "d": "2026-11-16",
+     "ty": "video",
+     "r": 93,
+     "t": "Got an oat-processing challenge or an idea you would like to explore? Tino Boehm"
+    },
+    {
+     "img": "logos/feed/buhler-5.jpg",
+     "u": "https://www.linkedin.com/posts/buhler_nutrition-metabolichealth-foodinnovation-activity-7526947214280036354-kr3T",
+     "d": "2026-11-13",
+     "ty": "carosello",
+     "r": 71,
+     "t": "From nutrient density to everyday food choices. At the Nutrition4MetabolicHealth"
+    },
+    {
+     "img": "logos/feed/buhler-6.jpg",
+     "u": "https://www.linkedin.com/posts/buhler_wearebuhler-globallearningfestival-lifelonglearning-activity-7526304568821940224-R18J",
+     "d": "2026-11-11",
+     "ty": "carosello",
+     "r": 99,
+     "t": "Global Learning Festival 2026: Curiosity sparked. Confidence built. Impact made!"
+    }
+   ],
+   "v": {
+    "coer": 3,
+    "img": 4,
+    "var": 4,
+    "vero": 4,
+    "msg": 3,
+    "fol": 5,
+    "eng": 4,
+    "freq": 5,
+    "r100": 1,
+    "val": 3,
+    "tono": 4
+   },
+   "media": 3.54,
+   "verd": "Terzo nel confronto (3,54), Solido: foto e video curati, persone vere con nome e ruolo, una voce misurata che invita al dialogo. Ma i temi saltano da birra e avena a nutrizione e formazione, quasi niente sui mangimi, e 104 reazioni medie su 260 mila follower sono poche (0,04 ogni 100).",
+   "pro": [
+    "Qualità fotografica alta",
+    "Persone ovunque: esperti, clienti, eventi",
+    "Ritmo alto, oltre 20 post al mese"
+   ],
+   "contro": [
+    "Temi che saltano da un settore all'altro",
+    "Quasi niente sui mangimi",
+    "Reazioni basse rispetto ai follower"
+   ],
+   "fix": "Per chi cerca mangimi serve un filo più stretto: un caso di impianto reale al mese, con il problema risolto.",
+   "cls": "Solido",
+   "panel": {
+    "ss": "Oltre 21 post al mese e tanti formati, ma 104 reazioni su 260 mila follower: il pubblico è enorme e poco coinvolto.",
+    "ad": "Fotografia e video di livello alto, ritratti con citazione ben composti; ma da un post all'altro cambiano soggetto e ambiente, e il feed non ha un filo.",
+    "buyer": "Il post sull'avena mi invita a portare un problema, e questo è utile; il resto è birra, nutrizione e formazione, lontano dal mio mangimificio."
+   },
+   "w": 5,
+   "wv": "Foto e tono da grande gruppo, buoni per il settore, ma temi dispersi e reazioni basse per la taglia la tengono lontana da Siemens o ABB.",
+   "k": "Solido",
+   "e": "Foto da multinazionale, temi che saltano",
+   "x": [
+    [
+     "Pubblico grande, poca risposta",
+     "Più di 21 post al mese e 260 mila follower, ma 0,04 reazioni ogni 100 follower: tanti vedono, pochi reagiscono."
+    ],
+    [
+     "Belle foto, nessun filo",
+     "Ritratti con citazione, aule e prodotti ben illuminati; ma i soggetti saltano da un settore all'altro e il feed non si tiene insieme."
+    ],
+    [
+     "Tono giusto, poco sui mangimi",
+     "La voce è misurata e chiede le sfide del cliente, giusta per LinkedIn; ma tra birra, nutrizione e corsi trovo poco che mi serva per i mangimi."
+    ]
+   ],
+   "lez": "Una foto curata di una persona vera con la sua frase dà autorevolezza; funziona ancora meglio se il feed resta su un tema, il problema del cliente.",
+   "r100": 0.04
+  },
+  {
+   "id": "mftecno",
+   "nome": "MF TECNO Packaging Systems",
+   "u": "https://www.linkedin.com/company/mf-tecno/",
+   "f": 27361,
+   "pm": 7.1,
+   "mix": {
+    "immagine": 0,
+    "video": 5,
+    "carosello": 1,
+    "testo": 0
+   },
+   "rmed": 187.8,
+   "post": [
+    {
+     "img": "logos/feed/mftecno-1.jpg",
+     "u": "https://www.linkedin.com/posts/mf-tecno_%F0%9D%97%97%F0%9D%97%B6%F0%9D%97%B3%F0%9D%97%B3%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%81-%F0%9D%97%B3%F0%9D%97%B2%F0%9D%97%B2%F0%9D%97%B1%F0%9D%98%80-%F0%9D%97%B1%F0%9D%97%B6%F0%9D%97%B3%F0%9D%97%B3%F0%9D%97%B2-activity-7528746260778950656-PQcZ",
+     "d": "2026-11-18",
+     "ty": "video",
+     "r": 118,
+     "t": "Different feeds, different bag formats. One versatile bagging system. At MF TECN"
+    },
+    {
+     "img": "logos/feed/mftecno-2.jpg",
+     "u": "https://www.linkedin.com/posts/mf-tecno_take-a-tour-of-%F0%9D%97%BC%F0%9D%98%82%F0%9D%97%BF-%F0%9D%98%80%F0%9D%97%B5%F0%9D%97%BC%F0%9D%98%84%F0%9D%97%BF%F0%9D%97%BC%F0%9D%97%BC%F0%9D%97%BA-where-activity-7526954842477649921--TH6",
+     "d": "2026-11-13",
+     "ty": "video",
+     "r": 64,
+     "t": "Take a tour of our showroom, where you can explore packaging, conveying and proc"
+    },
+    {
+     "img": "logos/feed/mftecno-3.jpg",
+     "u": "https://www.linkedin.com/posts/mf-tecno_%F0%9D%97%A3%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%BA%F0%9D%97%B6%F0%9D%98%82%F0%9D%97%BA-%F0%9D%97%BD%F0%9D%97%AE%F0%9D%97%B0%F0%9D%97%B8%F0%9D%97%AE%F0%9D%97%B4%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-%F0%9D%97%A6%F0%9D%97%BA%F0%9D%97%AE-activity-7525473077460234240-8iwn",
+     "d": "2026-11-09",
+     "ty": "video",
+     "r": 189,
+     "t": "Premium packaging. Smarter logistics. Our VFFS solution brings the benefits of l"
+    },
+    {
+     "img": "logos/feed/mftecno-4.jpg",
+     "u": "https://www.linkedin.com/posts/mf-tecno_%F0%9D%97%A6%F0%9D%98%84%F0%9D%97%B2%F0%9D%97%B2%F0%9D%98%81-%F0%9D%97%BD%F0%9D%97%BF%F0%9D%97%BC%F0%9D%97%B1%F0%9D%98%82%F0%9D%97%B0%F0%9D%98%81-%F0%9D%97%A6%F0%9D%97%BC%F0%9D%97%B9%F0%9D%97%B6%F0%9D%97%B1-%F0%9D%97%BD%F0%9D%97%AE%F0%9D%97%B0%F0%9D%97%B8%F0%9D%97%AE%F0%9D%97%B4%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-activity-7523781577277870081-b4H8",
+     "d": "2026-11-04",
+     "ty": "carosello",
+     "r": 92,
+     "t": "Sweet product. Solid packaging. A closer look at this MF TECNO system for packag"
+    },
+    {
+     "img": "logos/feed/mftecno-5.jpg",
+     "u": "https://www.linkedin.com/posts/mf-tecno_still-dealing-with-fragmented-solutions-activity-7522982219813027840-st_z",
+     "d": "2026-11-02",
+     "ty": "video",
+     "r": 237,
+     "t": "Still dealing with fragmented solutions? Discover the benefits of a fully integr"
+    },
+    {
+     "img": "logos/feed/mftecno-6.jpg",
+     "u": "https://www.linkedin.com/posts/mf-tecno_%F0%9D%97%95%F0%9D%97%AE%F0%9D%97%B4%F0%9D%98%80-%F0%9D%97%AF%F0%9D%97%BC%F0%9D%98%85%F0%9D%97%B2%F0%9D%98%80-%F0%9D%97%AE%F0%9D%97%BB%F0%9D%97%B1-%F0%9D%97%AF%F0%9D%98%82%F0%9D%97%BB%F0%9D%97%B1%F0%9D%97%B9%F0%9D%97%B2-activity-7521508125120671745-VPgS",
+     "d": "2026-10-29",
+     "ty": "video",
+     "r": 427,
+     "t": "Bags, boxes, and bundles. One SMART palletizer. In this video, the MF PCA SMART "
+    }
+   ],
+   "v": {
+    "coer": 4,
+    "img": 4,
+    "var": 3,
+    "vero": 5,
+    "msg": 4,
+    "fol": 3,
+    "eng": 4,
+    "freq": 3,
+    "r100": 4,
+    "val": 3,
+    "tono": 3
+   },
+   "media": 3.75,
+   "verd": "Primo nel confronto (3,75), Solido. Macchine vere in funzione, riprese bene, con titoli brevi: il voto più alto del panel su persone e prodotto vero (5). Il pubblico risponde più che altrove (188 reazioni medie, 0,69 ogni 100 follower). Limiti: quasi solo video, poche persone e nessun dato sui clienti.",
+   "pro": [
+    "Macchine vere in funzione, riprese chiare e brevi",
+    "Stile coerente, si riconosce il marchio",
+    "Reazioni medie più alte del confronto (188, fino a 427)"
+   ],
+   "contro": [
+    "Quasi solo video: poca varietà",
+    "Poche persone in scena",
+    "Nessun cliente né numero di resa"
+   ],
+   "fix": "Aprire ogni video con il problema del cliente e chiudere con un dato o una domanda; alternare un carosello con un caso cliente.",
+   "cls": "Solido",
+   "panel": {
+    "ss": "Circa 7 post al mese, quasi solo video, ma 188 reazioni medie e fino a 427 su un post: la risposta più alta del confronto.",
+    "ad": "Macchine grigie e arancio ben illuminate, riprese vere e pulite; poche persone e quasi nessun formato diverso dal video.",
+    "buyer": "Vedo sacchi, scatole e fardelli sulla stessa pallettizzatrice: capisco se fa per la mia linea, ma non vedo clienti né numeri di resa."
+   },
+   "w": 5,
+   "wv": "La migliore del settore per macchine vere in movimento e risposta del pubblico, ma quasi solo prodotto, senza persone né casi cliente.",
+   "k": "Solido",
+   "e": "Primo: macchine vere in movimento, il pubblico risponde",
+   "x": [
+    [
+     "Il formato che funziona",
+     "Video di macchine al lavoro con titoli brevi raccolgono 188 reazioni medie, il valore più alto del confronto, fino a 427 su un post."
+    ],
+    [
+     "Coerente ma ripetitivo",
+     "Grigio e arancio, luce buona, riprese vere: si riconosce, ma un video dopo l'altro il feed diventa tutto uguale."
+    ],
+    [
+     "Vero ma senza numeri",
+     "Le macchine sono vere e in funzione, e questo mi convince; ma non vedo un cliente né un dato di resa, e la voce resta da catalogo."
+    ]
+   ],
+   "lez": "I video veri di macchine in funzione sono ciò che il pubblico premia di più; con un cliente e un numero diventano anche utili a chi compra.",
+   "r100": 0.69
+  },
+  {
+   "id": "mial",
+   "nome": "MIAL",
+   "u": "https://www.linkedin.com/company/mial-massini/",
+   "f": 5776,
+   "pm": 8.3,
+   "mix": {
+    "immagine": 0,
+    "video": 4,
+    "carosello": 2,
+    "testo": 0
+   },
+   "rmed": 46.8,
+   "post": [
+    {
+     "img": "logos/feed/mial-1.jpg",
+     "u": "https://www.linkedin.com/posts/mial-massini_a-close-up-look-inside-our-customers-facility-activity-7529209077432954881-4kx4",
+     "d": "2026-11-19",
+     "ty": "video",
+     "r": 51,
+     "t": "A close-up look inside our customer's facility, where we installed our Tubular C"
+    },
+    {
+     "img": "logos/feed/mial-2.jpg",
+     "u": "https://www.linkedin.com/posts/mial-massini_pendulumbucketelevator-activity-7528042101616361473-LSHE",
+     "d": "2026-11-16",
+     "ty": "video",
+     "r": 57,
+     "t": "The MIAL Pendulum Bucket Elevator provides continuous, controlled handling of gr"
+    },
+    {
+     "img": "logos/feed/mial-3.jpg",
+     "u": "https://www.linkedin.com/posts/mial-massini_mial-carousel-from-silo-to-pallet-activity-7525598597946425344-RtWW",
+     "d": "2026-11-09",
+     "ty": "carosello",
+     "r": 33,
+     "t": "From silo to pallet, we take care of every step. Producing animal feed and pet f"
+    },
+    {
+     "img": "logos/feed/mial-4.jpg",
+     "u": "https://www.linkedin.com/posts/mial-massini_did-you-know-our-new-%F0%9D%97%96%F0%9D%97%9F%F0%9D%97%98%F0%9D%97%94%F0%9D%97%A1-%F0%9D%97%A7%F0%9D%98%82%F0%9D%97%AF%F0%9D%98%82%F0%9D%97%B9%F0%9D%97%AE%F0%9D%97%BF-activity-7523340658103771136-CV1y",
+     "d": "2026-11-03",
+     "ty": "video",
+     "r": 34,
+     "t": "Did you know our new CLEAN Tubular Chain Conveyor can be an alternative to the B"
+    },
+    {
+     "img": "logos/feed/mial-5.jpg",
+     "u": "https://www.linkedin.com/posts/mial-massini_animal-feed-production-1tonh-activity-7521893512154615808-KgPu",
+     "d": "2026-10-30",
+     "ty": "carosello",
+     "r": 28,
+     "t": "With our 1 Ton/h Animal Feed Production Plant, even small and medium farms can b"
+    },
+    {
+     "img": "logos/feed/mial-6.jpg",
+     "u": "https://www.linkedin.com/posts/mial-massini_industrialautomation-activity-7518679405968322560-dp4a",
+     "d": "2026-10-21",
+     "ty": "video",
+     "r": 78,
+     "t": "From Big Bag discharge, to product screening, to conveying. This system combines"
+    }
+   ],
+   "v": {
+    "coer": 3,
+    "img": 3,
+    "var": 3,
+    "vero": 4,
+    "msg": 3,
+    "fol": 2,
+    "eng": 2,
+    "freq": 4,
+    "r100": 4,
+    "val": 3,
+    "tono": 3
+   },
+   "media": 3.18,
+   "verd": "Quarta nel confronto (3,18), Nella norma. Macchine riprese in officina o negli impianti dei clienti, con qualche dato come la linea da 1 t/h, e buona risposta per la taglia (0,81 reazioni ogni 100 follower). Ma il messaggio non è sempre chiaro, le copertine video sono deboli (una griglia vuota, una inquadrata male) e un carosello è identico a quello di Massini Industries.",
+   "pro": [
+    "Prodotto vero, in impianto del cliente",
+    "Qualche dato utile, come la linea da 1 t/h",
+    "Buone reazioni rispetto ai follower (circa 8 ogni mille)"
+   ],
+   "contro": [
+    "Copertine video deboli: una griglia vuota, una inquadrata male",
+    "Messaggio non sempre chiaro, quasi niente persone",
+    "Un carosello identico a quello di Massini Industries"
+   ],
+   "fix": "Scegliere a mano la copertina di ogni video e mettere in 1 post su 3 una persona o un cliente con il risultato ottenuto.",
+   "cls": "Nella norma",
+   "panel": {
+    "ss": "Circa 8 post al mese e 47 reazioni medie su 5.800 follower: rapporto buono, ma quasi nessun commento e solo macchine.",
+    "ad": "Copertine video deboli: una è una griglia vuota, un'altra è inquadrata male; il carosello «From silo to pallet» è lo stesso di Massini Industries.",
+    "buyer": "Elevatori e trasportatori ripresi in impianti veri, e un dato come 1 t/h; ma non sempre capisco cosa mi vogliono dire, né chi mi segue."
+   },
+   "w": 3,
+   "wv": "Contenuti concreti, ma riprese poco curate, nessun volto e tono da scheda tecnica: debole in più punti.",
+   "k": "Nella norma",
+   "e": "Concreta, ma tutta uguale e con copertine deboli",
+   "x": [
+    [
+     "Pochi post, buona risposta",
+     "Circa 8 post al mese e 47 reazioni medie con meno di 6 mila follower: il pubblico c'è, ma non commenta."
+    ],
+    [
+     "Copertine da rifare",
+     "Una copertina video è una griglia vuota, un'altra è inquadrata male, e un carosello è copiato da Massini: il prodotto c'è, la cura no."
+    ],
+    [
+     "Utile ma confusa",
+     "Qualche dato utile, ma il messaggio di molti post non arriva subito e la voce resta tecnica e impersonale."
+    ]
+   ],
+   "lez": "Lo stesso carosello su due pagine del gruppo spreca un'uscita: ogni pagina deve avere contenuti e voce propri.",
+   "r100": 0.81
+  },
+  {
+   "id": "famsun",
+   "nome": "FAMSUN",
+   "u": "https://www.linkedin.com/company/famsun-group/",
+   "f": 33879,
+   "pm": 8.7,
+   "mix": {
+    "immagine": 3,
+    "video": 0,
+    "carosello": 2,
+    "testo": 1
+   },
+   "rmed": 43.8,
+   "post": [
+    {
+     "img": "logos/feed/famsun-1.jpg",
+     "u": "https://www.linkedin.com/posts/famsun-group_famsun-innofood2026-foodsecurity-activity-7526941923643850752-bDic",
+     "d": "2026-11-13",
+     "ty": "carosello",
+     "r": 63,
+     "t": "FAMSUN at INNOFOOD Expo & Forum 2026 | Connecting for a Better Food Future. FAMS"
+    },
+    {
+     "img": "logos/feed/famsun-2.jpg",
+     "u": "https://www.linkedin.com/posts/famsun-group_famsun-eurotier2026-feedindustry-activity-7526922333458980864-kBYD",
+     "d": "2026-11-13",
+     "ty": "carosello",
+     "r": 67,
+     "t": "EuroTier 2026 | Innovation, Connections, and New Opportunities in Hanover. Four "
+    },
+    {
+     "img": "logos/feed/famsun-3.jpg",
+     "u": "https://www.linkedin.com/posts/famsun-group_famsun-smartgrainstorage-digitaltransformation-activity-7526837487126806528-teSN",
+     "d": "2026-11-13",
+     "ty": "immagine",
+     "r": 37,
+     "t": "International Recognition for FAMSUN's Smart Grain Storage Project in Egypt! We "
+    },
+    {
+     "img": null,
+     "u": "https://www.linkedin.com/posts/famsun-group_across-2000-km-in-vietnam-famsun-service-activity-7523947634005495809-owG-",
+     "d": "2026-11-05",
+     "ty": "testo",
+     "r": 30,
+     "t": "2,000 kilometers. 9 customer plants. 20+ service needs identified. Across Vietna"
+    },
+    {
+     "img": "logos/feed/famsun-5.jpg",
+     "u": "https://www.linkedin.com/posts/famsun-group_famsun-strahl-graindrying-activity-7518586884344680449-6J1o",
+     "d": "2026-10-21",
+     "ty": "immagine",
+     "r": 42,
+     "t": "FAMSUN x Strahl: Smarter Grain Drying with Italian Technology. FAMSUN collaborat"
+    },
+    {
+     "img": "logos/feed/famsun-6.jpg",
+     "u": "https://es.linkedin.com/posts/famsun-group_famsun-figap2026-agroindustria-activity-7518246301499793408-qgFI",
+     "d": "2026-10-20",
+     "ty": "immagine",
+     "r": 24,
+     "t": "Meet FAMSUN at FIGAP 2026 in Mexico! As the global agricultural industry evolves"
+    }
+   ],
+   "v": {
+    "coer": 3,
+    "img": 3,
+    "var": 3,
+    "vero": 3,
+    "msg": 3,
+    "fol": 4,
+    "eng": 2,
+    "freq": 4,
+    "r100": 2,
+    "val": 3,
+    "tono": 3
+   },
+   "media": 2.96,
+   "verd": "Sesto nel confronto (2,96), Nella norma. Grafiche arancioni riconoscibili, testi lunghi e una grafica dell'essiccatoio che sembra generata. Quasi tutto annunci di fiere, premi e accordi con voce da comunicato stampa; il post più utile è quello del service, con 2.000 km percorsi e 9 impianti clienti visitati. Con 34 mila follower raccoglie 44 reazioni a post (0,13 ogni 100).",
+   "pro": [
+    "Colore del marchio costante e forte",
+    "Un post con dati veri: 2.000 km e 9 impianti clienti",
+    "Annunci di progetti grandi (Egitto, 1 milione di t)"
+   ],
+   "contro": [
+    "Voce da comunicato stampa",
+    "La grafica dell'essiccatoio sembra generata",
+    "Un post senza nessuna immagine e reazioni basse"
+   ],
+   "fix": "Meno grafiche da volantino e comunicati, più foto vere di impianti e casi cliente con numeri, come il post del service.",
+   "cls": "Nella norma",
+   "panel": {
+    "ss": "Quasi 9 post al mese ma 44 reazioni medie su 34 mila follower: comunica come un ufficio stampa e il pubblico non risponde.",
+    "ad": "Arancio forte e costante e foto di stand discrete, ma grafiche piene di testo e un essiccatoio che sembra generato.",
+    "buyer": "Il post del service, 2.000 km e 9 impianti clienti, mi dice qualcosa di vero; il resto sono premi e accordi, e l'immagine generata mi fa dubitare."
+   },
+   "w": 3,
+   "wv": "Marchio riconoscibile, ma comunicati, slogan e immagini generate: debole in più punti.",
+   "k": "Nella norma",
+   "e": "Riconoscibile, ma parla come un comunicato",
+   "x": [
+    [
+     "Annunci, non contenuti",
+     "Fiere, premi e accordi raccontati come comunicati: solo il post del service dà al buyer qualcosa di utile."
+    ],
+    [
+     "Grafica da volantino",
+     "Arancione forte e testi lunghi; la grafica dell'essiccatoio sembra generata e toglie credibilità."
+    ],
+    [
+     "Voce da ufficio stampa",
+     "Il tono è istituzionale, con slogan come «a more connected agricultural future» che potrebbero firmare tutti; i numeri del service sono l'eccezione."
+    ]
+   ],
+   "lez": "Un colore forte aiuta a farsi riconoscere, ma la fiducia arriva da numeri veri come «2.000 km, 9 impianti», non da immagini generate.",
+   "r100": 0.13
+  },
+  {
+   "id": "massini",
+   "nome": "Massini Industries",
+   "u": "https://www.linkedin.com/company/massini-industries/",
+   "f": 2400,
+   "pm": 1.7,
+   "mix": {
+    "immagine": 1,
+    "video": 3,
+    "carosello": 2,
+    "testo": 0
+   },
+   "rmed": 48.7,
+   "post": [
+    {
+     "img": "logos/feed/massini-1.jpg",
+     "u": "https://www.linkedin.com/posts/massini-industries_massini-industries-carousel-from-silo-to-pallet-activity-7524503391603933184-RKix",
+     "d": "2026-11-06",
+     "ty": "carosello",
+     "r": 35,
+     "t": "One partner, from silo to pallet. Producing animal feed or pet food means coordi"
+    },
+    {
+     "img": "logos/feed/massini-2.jpg",
+     "u": "https://www.linkedin.com/posts/massini-industries_%F0%9D%97%A2%F0%9D%98%82%F0%9D%97%BF-%F0%9D%97%BF%F0%9D%97%BC%F0%9D%97%BC%F0%9D%98%81%F0%9D%98%80-%F0%9D%97%A2%F0%9D%98%82%F0%9D%97%BF-%F0%9D%97%B5%F0%9D%97%BC%F0%9D%97%BA%F0%9D%97%B2-%F0%9D%97%A2%F0%9D%98%82%F0%9D%97%BF-activity-7516419780644487168-85Su",
+     "d": "2026-10-15",
+     "ty": "immagine",
+     "r": 46,
+     "t": "Our roots. Our home. Our future. The Massini Industries headquarters is home to "
+    },
+    {
+     "img": "logos/feed/massini-3.jpg",
+     "u": "https://www.linkedin.com/posts/massini-industries_take-a-virtual-tour-of-the-%F0%9D%97%A0%F0%9D%97%AE%F0%9D%98%80%F0%9D%98%80%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B6-activity-7508826412691230720-8qmG",
+     "d": "2026-09-24",
+     "ty": "video",
+     "r": 39,
+     "t": "Take a virtual tour of the Massini Industries showroom, where you can explore ma"
+    },
+    {
+     "img": "logos/feed/massini-4.jpg",
+     "u": "https://www.linkedin.com/posts/massini-industries_%F0%9D%97%9C%F0%9D%97%BB%F0%9D%97%BB%F0%9D%97%BC%F0%9D%98%83%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB-%F0%9D%97%AF%F0%9D%97%B2%F0%9D%97%B4%F0%9D%97%B6%F0%9D%97%BB%F0%9D%98%80-%F0%9D%98%84%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%B5-activity-7501595742407606273-QG0f",
+     "d": "2026-09-04",
+     "ty": "video",
+     "r": 37,
+     "t": "Innovation begins with continuous investment in R&D. At Massini Industries, tech"
+    },
+    {
+     "img": "logos/feed/massini-5.jpg",
+     "u": "https://www.linkedin.com/posts/massini-industries_reliable-performance-starts-with-reliable-activity-7490691965345366016-0UN2",
+     "d": "2026-08-05",
+     "ty": "carosello",
+     "r": 32,
+     "t": "Reliable performance starts with reliable support. At Massini Industries, after-"
+    },
+    {
+     "img": "logos/feed/massini-6.jpg",
+     "u": "https://www.linkedin.com/posts/massini-industries_massiniindustries-mial-tubularchainconveyor-activity-7488982792387641346-esc9",
+     "d": "2026-07-31",
+     "ty": "video",
+     "r": 103,
+     "t": "Move more. Break less. Not every conveying system is designed to protect your pr"
+    }
+   ],
+   "v": {
+    "coer": 3,
+    "img": 4,
+    "var": 4,
+    "vero": 4,
+    "msg": 3,
+    "fol": 1,
+    "eng": 2,
+    "freq": 1,
+    "r100": 5,
+    "val": 2,
+    "tono": 3
+   },
+   "media": 3.07,
+   "verd": "Quinto nel confronto (3,07), Nella norma. Le singole immagini sono belle (impianto, sede dall'alto, video della catena) e le reazioni per follower sono le migliori del confronto (2,03 ogni 100). Ma la pagina ha 2.400 follower, pubblica meno di 2 post al mese e parla soprattutto di sé (sede, ricerca, assistenza) con voce corporate, senza dati né casi cliente.",
+   "pro": [
+    "Foto vere e curate: sede, impianto, squadra in campo",
+    "Reazioni buone rispetto ai pochi follower",
+    "Il carosello «From silo to pallet» spiega l'offerta di gruppo"
+   ],
+   "contro": [
+    "Ritmo molto basso, 1,7 post al mese",
+    "Parla di sé: nessun dato né caso cliente",
+    "Ripete contenuti già usciti su MIAL e MF TECNO"
+   ],
+   "fix": "Passare ad almeno un post a settimana con contenuti propri: un problema del cliente, un cantiere, un tecnico con nome.",
+   "cls": "Nella norma",
+   "panel": {
+    "ss": "Con 1,7 post al mese e 2.400 follower la pagina è quasi ferma, anche se chi la segue reagisce: 49 reazioni medie, fino a 103 sul video della catena.",
+    "ad": "Foto curate e moderne, ma colori e impaginazione cambiano da post a post e il carosello copia quello di MIAL.",
+    "buyer": "Il carosello «dal silo al pallet» mi spiega la linea; il resto parla di sede e reparti, senza un cliente né un numero."
+   },
+   "w": 2,
+   "wv": "Immagini belle, ma meno di 2 post al mese e contenuti di presentazione: la pagina appare trascurata.",
+   "k": "Nella norma",
+   "e": "Belle immagini, ma parla di sé e pubblica poco",
+   "x": [
+    [
+     "Pochi post, pubblico attento",
+     "Meno di 2 post al mese e 2.400 follower, ma 2,03 reazioni ogni 100 follower: chi la segue risponde, mancano le uscite."
+    ],
+    [
+     "Materiale di qualità",
+     "Impianto, sede dall'alto e video della catena hanno un livello visivo da gruppo serio, ma lo stile cambia ogni volta."
+    ],
+    [
+     "Parla di sé, non di me",
+     "La voce è corporate e parte sempre dall'azienda, senza dati né casi cliente. Mi serve il mio problema, non la sede."
+    ]
+   ],
+   "lez": "Il materiale c'è già: serve pubblicarlo con un calendario fisso, partendo dal problema del cliente.",
+   "r100": 2.03
+  },
+  {
+   "id": "ima",
+   "nome": "IMA",
+   "u": "https://www.linkedin.com/company/imagroup/",
+   "f": 188616,
+   "pm": 10.7,
+   "mix": {
+    "immagine": 4,
+    "video": 1,
+    "carosello": 0,
+    "testo": 0
+   },
+   "rmed": 48,
+   "post": [
+    {
+     "img": "logos/feed/ima-1.jpg",
+     "u": "https://www.linkedin.com/posts/imagroup_imagroup-cognitivemanufacturing-activity-7529107674052075520-RbH7",
+     "d": "2026-11-19",
+     "ty": "video",
+     "r": 48,
+     "t": "The next step in manufacturing is not just about automation. It's about intellig"
+    },
+    {
+     "img": "logos/feed/ima-2.jpg",
+     "u": "https://www.linkedin.com/posts/imagroup_imagroup-imaservice-machineupgrades-activity-7526925416301981696-LYFw",
+     "d": "2026-11-13",
+     "ty": "immagine",
+     "r": 50,
+     "t": "Your production requirements change over time. Your machine can evolve with them"
+    },
+    {
+     "img": "logos/feed/ima-3.jpg",
+     "u": "https://www.linkedin.com/posts/imagroup_imagroup-imatissuenonwoven-activity-7526207459120820224-w_PZ",
+     "d": "2026-11-11",
+     "ty": "immagine",
+     "r": 48,
+     "t": "IMA TMC and IMA Teknoweb are joining Tissue World Istanbul 2026, bringing togeth"
+    },
+    {
+     "img": "logos/feed/ima-4.jpg",
+     "u": "https://www.linkedin.com/posts/imagroup_imagroup-imatissuenonwoven-activity-7525551946993414145-Q0CK",
+     "d": "2026-11-09",
+     "ty": "immagine",
+     "r": 32,
+     "t": "The IMA Tissue&Nonwoven Hub is joining Hygienix 2026, where IMA TMC and IMA Tekn"
+    },
+    {
+     "img": "logos/feed/ima-5.jpg",
+     "u": "https://www.linkedin.com/posts/imagroup_imagroup-activity-7525483158805299200--XRk",
+     "d": "2026-11-09",
+     "ty": "immagine",
+     "r": 31,
+     "t": "Looking for a specific pack style? We've made it easier."
+    }
+   ],
+   "v": {
+    "coer": 4,
+    "img": 3,
+    "var": 2,
+    "vero": 2,
+    "msg": 3,
+    "fol": 5,
+    "eng": 2,
+    "freq": 4,
+    "r100": 1,
+    "val": 2,
+    "tono": 3
+   },
+   "media": 2.71,
+   "verd": "Ultima nel confronto (2,71), Debole. Feed ordinato, in rosso e bianco con titoli grandi, ma fatto di annunci di fiere, servizi e link al sito con tono formale. Nessuna persona, immagini deboli (un paesaggio di sabbia come copertina video, un portatile finto) e con 188 mila follower 48 reazioni a post (0,03 ogni 100).",
+   "pro": [
+    "Colori e titoli sempre uguali, il marchio si riconosce",
+    "Un post, un tema, un invito",
+    "Ritmo regolare, quasi 11 post al mese"
+   ],
+   "contro": [
+    "Nessuna persona nei 5 post",
+    "Immagini deboli: un paesaggio di sabbia, un portatile finto",
+    "Reazioni bassissime: meno di 0,3 ogni mille follower"
+   ],
+   "fix": "Mettere persone e clienti nei post, raccontare un impianto installato e scegliere copertine dei video che mostrano la macchina.",
+   "cls": "Debole",
+   "panel": {
+    "ss": "Quasi 11 post al mese ma 48 reazioni medie su 188 mila follower: la risposta più bassa per follower del confronto.",
+    "ad": "Rosso e bianco con titoli grandi, ordinato; ma la copertina del video è un paesaggio di sabbia e un'altra immagine è un portatile finto.",
+    "buyer": "Grafiche, link al sito e nessuna persona né impianto installato: sembra una brochure, non un'azienda al lavoro."
+   },
+   "w": 2,
+   "wv": "Ordinata, ma annunci da catalogo senza persone e la risposta più bassa per follower: fredda e trascurata nel racconto.",
+   "k": "Debole",
+   "e": "Ordinata, ma fredda e senza persone",
+   "x": [
+    [
+     "Follower che non rispondono",
+     "Con 188 mila follower raccoglie 48 reazioni a post: 0,03 ogni 100 follower, il valore più basso del confronto."
+    ],
+    [
+     "Ordinata ma vuota",
+     "Rosso e bianco, titoli grandi, ma un paesaggio di sabbia e un portatile finto al posto di macchine e persone."
+    ],
+    [
+     "Catalogo con link",
+     "Il tono è formale e ogni post finisce in un link: annunci e servizi senza un caso o un dato utile."
+    ]
+   ],
+   "lez": "Un feed ordinato non basta: senza persone, casi veri e una voce che inviti a rispondere anche un grande nome ottiene poca risposta.",
+   "r100": 0.03
+  },
+  {
+   "id": "concetti",
+   "nome": "Concetti",
+   "u": "https://www.linkedin.com/company/concetti-s-p-a/",
+   "f": 10676,
+   "pm": 8.7,
+   "mix": {
+    "immagine": 1,
+    "video": 2,
+    "carosello": 2,
+    "testo": 0
+   },
+   "rmed": 36,
+   "post": [
+    {
+     "img": "logos/feed/concetti-1.jpg",
+     "u": "https://www.linkedin.com/posts/concetti-s-p-a_embracingyouridea-activity-7528414976538091520-EUfu",
+     "d": "2026-11-17",
+     "ty": "video",
+     "r": 36,
+     "t": "From bags to boxes, bundles, drums and pails: different containers, one reliable"
+    },
+    {
+     "img": "logos/feed/concetti-2.jpg",
+     "u": "https://www.linkedin.com/posts/concetti-s-p-a_scope-1-2-3-in-2025-concetti-sustainability-activity-7523369046264766464-Rmpi",
+     "d": "2026-11-03",
+     "ty": "carosello",
+     "r": 13,
+     "t": "For us, sustainability starts with measuring."
+    },
+    {
+     "img": "logos/feed/concetti-3.jpg",
+     "u": "https://www.linkedin.com/posts/concetti-s-p-a_embracingyouridea-activity-7520810558959407104-tMYT",
+     "d": "2026-10-27",
+     "ty": "immagine",
+     "r": 28,
+     "t": "Clean energy, made where we build our machines."
+    },
+    {
+     "img": "logos/feed/concetti-4.jpg",
+     "u": "https://www.linkedin.com/posts/concetti-s-p-a_packexpo-concetti-partnership-activity-7518763098636349441-pgV1",
+     "d": "2026-10-21",
+     "ty": "video",
+     "r": 42,
+     "t": "PACK EXPO is about technology. But in the end, it's the people who make it speci"
+    },
+    {
+     "img": "logos/feed/concetti-5.jpg",
+     "u": "https://www.linkedin.com/posts/concetti-s-p-a_packexpo-fanuc-concetti-activity-7518355474929491968-8DPV",
+     "d": "2026-10-20",
+     "ty": "carosello",
+     "r": 46,
+     "t": "Great technology starts with great collaboration."
+    }
+   ],
+   "v": {
+    "coer": 3,
+    "img": 2,
+    "var": 3,
+    "vero": 3,
+    "msg": 2,
+    "fol": 3,
+    "eng": 2,
+    "freq": 4,
+    "r100": 3,
+    "val": 3,
+    "tono": 3
+   },
+   "media": 2.82,
+   "verd": "Settimo nel confronto (2,82), Nella norma. È il concorrente più vicino a Massini nei sacchi e nella pallettizzazione. Porta dati veri di sostenibilità (emissioni -3%, +28% di energia prodotta in casa, 471.126 kWh), ma il messaggio è vago, i temi saltano e le copertine sono bianche o mosse.",
+   "pro": [
+    "Dati veri: emissioni -3%, +28% di energia propria, 471.126 kWh",
+    "Mostra il robot pallettizzatore vero in fiera",
+    "Reazioni nella media rispetto ai follower"
+   ],
+   "contro": [
+    "Copertine bianche o mosse (video del 17/11 tutto bianco)",
+    "Messaggio vago, temi che saltano",
+    "Persone solo di sfuggita"
+   ],
+   "fix": "Prima un solo stile grafico e copertine scelte a mano; poi più impianti installati e il problema del cliente al posto dei temi generici.",
+   "cls": "Nella norma",
+   "panel": {
+    "ss": "Quasi 9 post al mese e 36 reazioni medie su 10.700 follower (0,34 ogni 100): nella media, senza un filo comune.",
+    "ad": "Copertine bianche o mosse e grafiche verdi della sostenibilità staccate dal marchio: il feed sembra trascurato.",
+    "buyer": "I numeri sull'energia sono precisi, ma non mi dicono cosa risolve la macchina; i sacchi sulla linea mi interessano, il resto è vago."
+   },
+   "w": 2,
+   "wv": "Dati veri di sostenibilità, ma presentazione trascurata e contenuti poco utili al buyer.",
+   "k": "Nella norma",
+   "e": "Il concorrente diretto, con dati veri ma un feed trascurato",
+   "x": [
+    [
+     "Formati vari, filo debole",
+     "Video, caroselli e foto si alternano, ma i temi saltano dalla sostenibilità alle fiere senza un racconto."
+    ],
+    [
+     "Copertine da rifare",
+     "Una copertina tutta bianca, fermi immagine mossi e grafiche verdi che non c'entrano con il marchio."
+    ],
+    [
+     "Dati sì, messaggio no",
+     "Emissioni -3% e 471.126 kWh sono numeri veri, ma il post non dice al buyer cosa ci guadagna: il messaggio resta vago."
+    ]
+   ],
+   "lez": "Anche il concorrente più vicino parla poco di macchine e trascura le copertine: contenuti utili e ben curati sono un vantaggio facile per Massini.",
+   "r100": 0.34
+  },
+  {
+   "id": "ulma",
+   "nome": "ULMA Packaging",
+   "u": "https://www.linkedin.com/company/ulma-packaging/",
+   "f": 45130,
+   "pm": 10,
+   "mix": {
+    "immagine": 1,
+    "video": 2,
+    "carosello": 0,
+    "testo": 2
+   },
+   "rmed": 32.6,
+   "r100": 0.072,
+   "post": [
+    {
+     "img": "logos/feed/ulma-1.jpg",
+     "u": "https://www.linkedin.com/posts/ulma-packaging_ulmapackaging-packagingtechnology-globalpresence-activity-7529198769201102848-VOuN",
+     "d": "2026-11-19",
+     "ty": "immagine",
+     "r": 40,
+     "t": "Different countries. Different markets. One shared commitment. From Dubai to Ital"
+    },
+    {
+     "img": "logos/feed/ulma-2.jpg",
+     "u": "https://www.linkedin.com/posts/ulma-packaging_ulmapackaging-medicalpackaging-flowpack-activity-7528460830779019264-NFMb",
+     "d": "2026-11-17",
+     "ty": "video",
+     "r": 29,
+     "t": "Blister, leaflet and desiccant: three components, one packaging solution."
+    },
+    {
+     "img": null,
+     "u": "https://www.linkedin.com/posts/ulma-packaging_people-activity-7526676851751305216-jDkj",
+     "d": "2026-11-12",
+     "ty": "testo",
+     "r": 22,
+     "t": "Behind every packaging solution, there's much more than technology."
+    },
+    {
+     "img": null,
+     "u": "https://www.linkedin.com/posts/ulma-packaging_ulma-packaging-presents-flex-set-the-system-activity-7525882292339236864-8vfq",
+     "d": "2026-11-10",
+     "ty": "testo",
+     "r": 11,
+     "t": "Changing packaging films is not as simple as it seems."
+    },
+    {
+     "img": "logos/feed/ulma-5.jpg",
+     "u": "https://www.linkedin.com/posts/ulma-packaging_ulmapackaging-flowpack-highspeedpackaging-activity-7524108383986192384-fG79",
+     "d": "2026-11-05",
+     "ty": "video",
+     "r": 61,
+     "t": "High-speed packaging. Maximum productivity in minimum space. FR 400 TWIN"
+    }
+   ],
+   "v": {
+    "coer": 3,
+    "img": 2,
+    "var": 4,
+    "vero": 4,
+    "msg": 4,
+    "val": 4,
+    "tono": 3,
+    "fol": 4,
+    "eng": 2,
+    "freq": 4,
+    "r100": 1
+   },
+   "media": 3.14,
+   "cls": "Nella norma",
+   "k": "Nella norma",
+   "w": 3,
+   "e": "Ritmo e contenuti utili, ma il pubblico grande risponde poco",
+   "verd": "Quinta nel confronto (3,14), Nella norma. ULMA ha il pubblico più grande dopo Bühler (45 mila follower) e un ritmo alto (circa 10 post nuovi al mese, ognuno doppio in inglese e spagnolo). I post spiegano problemi veri (cambio di film riciclabile, Flex Set) e danno numeri (1.400 confezioni al minuto, -50% di spazio). Ma le reazioni sono poche per la taglia (33 di media, 0,07 ogni 100 follower), due post su cinque sono solo testo e le copertine dei video escono bianche.",
+   "pro": [
+    "Post che spiegano un problema del cliente e la soluzione",
+    "Numeri concreti sulle macchine (1.400 confezioni/min)",
+    "Ritmo alto e costante, in due lingue"
+   ],
+   "contro": [
+    "Risposta bassissima per 45 mila follower",
+    "Copertine video bianche, due post senza immagine",
+    "Tono da comunicato, con molte emoji e frasi fatte"
+   ],
+   "fix": "Mettere una copertina vera a ogni video e un'immagine a ogni post, e far parlare tecnici e clienti invece della voce aziendale.",
+   "panel": {
+    "ss": "Circa 10 post nuovi al mese su 45 mila follower ma 33 reazioni medie: il pubblico c'è ed è grande, però guarda e non reagisce.",
+    "ad": "Copertine dei video bianche e due post solo testo; l'unica foto (lo stand in fiera) è viva ma generica.",
+    "buyer": "Il post su Flex Set e i numeri della FR 400 TWIN mi servono davvero: è la pagina che mi insegna di più, anche se la voce è da ufficio marketing."
+   },
+   "wv": "Contenuti di sostanza e ritmo da grande azienda, ma resa visiva e risposta del pubblico da pagina ordinaria.",
+   "x": [
+    [
+     "Pubblico grande, poca risposta",
+     "45 mila follower e 33 reazioni medie: 0,07 ogni 100 follower, il valore più basso del confronto."
+    ],
+    [
+     "Contenuti utili",
+     "Flex Set e FR 400 TWIN spiegano un problema e danno numeri: è il valore che manca a molte pagine del settore."
+    ],
+    [
+     "Resa visiva debole",
+     "Video con copertina bianca e post senza immagine: nel feed si perdono."
+    ]
+   ],
+   "lez": "Per Massini: spiegare un problema del cliente con un numero preciso vale più del volume; ma senza immagini curate anche un grande pubblico non reagisce."
+  }
+ ],
+ "cliente": {
+  "testo": "Con numeri, contenuti e tono nel voto, in testa c'è MF TECNO (3,75, Solido): video di macchine vere in funzione e le reazioni medie più alte del confronto, ma poche persone e nessun dato sui clienti. Seguono Ottevanger (3,68), che fa lo stesso mestiere di MIAL e vince con persone con nome, guide utili e voce locale, e Bühler (3,54), con foto curate e un pubblico enorme ma temi che saltano e pochissime reazioni per follower. MIAL (3,18) è nella norma: concreta ma con copertine deboli. Subito dopo ULMA Packaging (3,14): il pubblico più grande dopo Bühler e post che spiegano problemi veri con numeri, ma solo 0,07 reazioni ogni 100 follower e copertine video bianche. La pagina Massini Industries (3,07) ha la risposta più alta per follower (2 reazioni ogni 100) e belle immagini, ma pubblica meno di 2 post al mese e parla di sé, senza dati né casi. Poi FAMSUN (2,96) e Concetti (2,82); ultima IMA (2,71, Debole).",
+  "copia": [
+   "Mettere persone vere (tecnici, clienti, squadra in fiera) in almeno un post su tre",
+   "Raccontare i cantieri in corso a puntate, dalla posa al primo sacco",
+   "Chiudere il post con una domanda al lettore e usare sempre gli stessi colori e la stessa impaginazione del marchio"
+  ],
+  "mosse": [
+   {
+    "t": "Calendario fisso per Massini Industries: 1 post a settimana",
+    "perche": "Oggi 1,7 post al mese: la pagina sembra ferma a chi arriva",
+    "costo": "basso"
+   },
+   {
+    "t": "Scegliere a mano la copertina di ogni video MIAL e MF TECNO, con un modello grafico per marchio",
+    "perche": "Una copertina quasi bianca o confusa fa sembrare il feed trascurato",
+    "costo": "basso"
+   },
+   {
+    "t": "Serie «cantiere cliente» con foto di persone in impianto",
+    "perche": "È ciò che rende Ottevanger credibile e manca nei feed del gruppo, anche in MF TECNO",
+    "costo": "medio"
+   }
+  ]
+ },
+ "pesi": {
+  "coer": 1.5,
+  "img": 1.5,
+  "var": 1,
+  "vero": 2,
+  "msg": 1,
+  "fol": 1,
+  "eng": 1,
+  "freq": 1,
+  "r100": 1.5,
+  "val": 1.5,
+  "tono": 1
+ },
+ "regola": "Media pesata di 11 voti. Sette li dà il panel guardando i post: Persone e prodotto vero 2, Coerenza visiva 1,5, Qualità immagini 1,5, Valore del contenuto 1,5 (il post è utile a chi compra: insegna, dà dati, mostra un caso cliente), Varietà formati 1, Chiarezza messaggio 1, Tono di voce per LinkedIn 1 (voce umana e adatta al canale, coerente con quella del sito). Quattro sono calcolati dai numeri, con fasce fisse: Follower 1, Reazioni medie a post 1, Post al mese 1, Reazioni ogni 100 follower 1,5. Classi: ≥4 Riferimento, ≥3,3 Solido, ≥2,8 Nella norma, ≥2,1 Debole, altrimenti Da rifare.",
+ "mondo": {
+  "n": "Scala mondiale 1-10 ancorata e severa. 10: le pagine LinkedIn migliori al mondo (Microsoft, HubSpot); 9: gli altri riferimenti a destra. 8: i migliori industriali del mondo al loro meglio (livello Festo, Krones, Siemens, ABB). 7: ottimo marchio B2B globale, nettamente sopra ogni azienda di questo settore. 6: eccellente per un costruttore di macchine, come la pagina media di una grande multinazionale. 5: buona pagina di settore, professionale, con pochi punti deboli. 4: corretta ma ordinaria; 3: datata o debole in più punti; 2: chiaramente trascurata; 1: da rifare. Nel settore delle macchine per mangimi, pet food e confezionamento la pagina tipica sta a 3-4 e nessuna supera 6. Valutazione solo indicativa.",
+  "top": [
+   {
+    "nome": "Microsoft",
+    "perche": "Ritmo quotidiano, persone e casi reali, formato sempre riconoscibile",
+    "lg": "microsoft"
+   },
+   {
+    "nome": "HubSpot",
+    "perche": "Contenuti utili prima che promozionali, voce coerente",
+    "lg": "hubspot"
+   },
+   {
+    "nome": "Siemens",
+    "perche": "Tecnologia spiegata con storie di clienti e video brevi",
+    "lg": "siemens"
+   },
+   {
+    "nome": "Maersk",
+    "perche": "Logistica raccontata con persone e numeri",
+    "lg": "maersk"
+   },
+   {
+    "nome": "Schneider Electric",
+    "perche": "Serie fisse e dati chiari",
+    "lg": "schneider"
+   },
+   {
+    "nome": "ABB",
+    "perche": "Macchine in azione e ingegneri in primo piano",
+    "lg": "abb"
+   },
+   {
+    "nome": "Caterpillar",
+    "perche": "Cantieri veri, foto forti, community di clienti",
+    "lg": "caterpillar"
+   },
+   {
+    "nome": "John Deere",
+    "perche": "Prodotto e territorio, immagini di grande qualità",
+    "lg": "johndeere"
+   },
+   {
+    "nome": "Bosch",
+    "perche": "Varietà di formati con un unico stile",
+    "lg": "bosch"
+   },
+   {
+    "nome": "GE Vernova",
+    "perche": "Grandi impianti mostrati con chiarezza",
+    "lg": "gevernova"
+   }
+  ]
+ }
+}

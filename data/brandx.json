@@ -1,0 +1,2637 @@
+{
+ "at": "2026-11-21",
+ "by": "Lettura da progettista di identità per costruttori di macchine: il logo si giudica dove vive davvero (targa sulla macchina, favicon, ricamo sulla tuta, firma email), non sullo schermo grande della homepage.",
+ "logos": {
+  "massini": {
+   "c": {
+    "rid": 2,
+    "mono": 2,
+    "dist": 2,
+    "tipo": 3,
+    "sist": 3,
+    "sett": 3,
+    "dur": 2,
+    "prem": 2,
+    "ess": 3
+   },
+   "v": "Un wordmark corretto ma tutto affidato al gradiente arancio-blu: tolto il colore resta un sans geometrico come tanti.",
+   "pro": [
+    "Il gradiente unisce in modo leggibile l'arancio di MIAL e il blu di MF TECNO: l'idea di gruppo si capisce.",
+    "Lettere geometriche pulite, spessore uniforme, buona tenuta di MASSINI a dimensione media.",
+    "INDUSTRIES spaziato largo e leggero sotto: gerarchia chiara tra nome e descrittore."
+   ],
+   "contro": [
+    "Senza gradiente perde l'unica idea che ha: su targa incisa, ricamo o fax diventa anonimo.",
+    "Nessun segno compatto: a 16 px (favicon) o su un bottone non c'è niente da usare.",
+    "Lo stesso file viene usato sia come logo per fondo chiaro sia per fondo scuro: manca una versione negativa pensata."
+   ],
+   "fix": "Disegnare una versione piena a un colore (blu di gruppo) come logo principale e tenere il gradiente solo per il digitale; ricavare dalla M spezzata un segno compatto per favicon, targhe e ricami.",
+   "u": [
+    "https://www.massiniindustries.com/brands/"
+   ]
+  },
+  "massini_mial": {
+   "c": {
+    "rid": 3,
+    "mono": 4,
+    "dist": 3,
+    "tipo": 3,
+    "sist": 4,
+    "sett": 4,
+    "dur": 4,
+    "prem": 3,
+    "ess": 2
+   },
+   "v": "Il marchio più solido del gruppo: quattro lettere pesanti in arancio pieno che reggono su macchina e in piccolo.",
+   "pro": [
+    "MIAL è corto e molto pesante: si legge da lontano su un impianto e regge a un colore.",
+    "L'arancio pieno lo stacca dal mare di blu del settore mangimi.",
+    "La riga e la firma 'A Massini Industries brand' collegano il marchio al gruppo in modo semplice e chiaro."
+   ],
+   "contro": [
+    "Il descrittore su tre righe in nero grassetto compete con il nome e sparisce sotto i 150 px.",
+    "I tagli diagonali nelle lettere sono un dettaglio comune, non un segno proprietario.",
+    "Tre registri tipografici diversi (MIAL, descrittore, firma) nello stesso blocco."
+   ],
+   "fix": "Fissare una versione corta (solo MIAL) per targa, favicon e usi piccoli, e alleggerire il descrittore nello stesso carattere della firma di gruppo.",
+   "u": []
+  },
+  "massini_mftecno": {
+   "c": {
+    "rid": 2,
+    "mono": 3,
+    "dist": 3,
+    "tipo": 2,
+    "sist": 3,
+    "sett": 3,
+    "dur": 2,
+    "prem": 2,
+    "ess": 2
+   },
+   "v": "Il marchio più debole del gruppo: il monogramma MF si legge male e il TECNO largo ha un sapore da anni Duemila.",
+   "pro": [
+    "Il blu pieno a un colore funziona anche in bianco su scuro.",
+    "Stessa struttura di MIAL (nome, descrittore, riga, firma di gruppo): l'architettura è coerente.",
+    "Il monogramma è proprio, non preso da un repertorio."
+   ],
+   "contro": [
+    "M e F fuse si leggono come una sola forma confusa: in piccolo il nome non arriva.",
+    "TECNO in un carattere molto largo, diverso sia da MIAL sia da MASSINI: tre famiglie di lettere nel gruppo.",
+    "PACKAGING SYSTEMS in grigio-blu chiaro perde contrasto, su fondo scuro sparisce."
+   ],
+   "fix": "Ridisegnare MF TECNO con la stessa grammatica di MIAL (lettere pesanti con lo stesso taglio) e un monogramma in cui M e F si leggano separate.",
+   "u": []
+  },
+  "buhler": {
+   "c": {
+    "rid": 3,
+    "mono": 5,
+    "dist": 4,
+    "tipo": 4,
+    "sist": 4,
+    "sett": 4,
+    "dur": 4,
+    "prem": 5,
+    "ess": 4
+   },
+   "v": "Un marchio storico a un colore, nato per essere stampato e inciso: riconoscibile in tutto il mondo della macinazione.",
+   "pro": [
+    "Corsivo pesante disegnato su misura, con la Ü ben risolta.",
+    "La linea che parte dalla mezzaluna e corre sopra il nome è un segno unico nel settore.",
+    "Funziona identico in bianco, nero o un solo colore: perfetto su lamiera."
+   ],
+   "contro": [
+    "Molto orizzontale: in un quadrato (favicon, app) bisogna isolare la mezzaluna, che da sola dice poco.",
+    "Il corsivo trasmette velocità più che precisione.",
+    "La linea sottile sopra il nome si assottiglia troppo sotto i 100 px."
+   ],
+   "fix": "Definire una versione quadrata ufficiale (mezzaluna con B) per favicon e icone, senza toccare il wordmark.",
+   "u": []
+  },
+  "andritz": {
+   "c": {
+    "rid": 3,
+    "mono": 5,
+    "dist": 4,
+    "tipo": 4,
+    "sist": 5,
+    "sett": 4,
+    "dur": 4,
+    "prem": 4,
+    "ess": 5
+   },
+   "v": "Wordmark su misura, un colore, nessun effetto: il modello di marchio monolitico per un gruppo industriale.",
+   "pro": [
+    "La A e la N fuse e la i minuscola rendono il nome unico senza bisogno di simbolo.",
+    "Lettere molto pesanti e compatte: leggibile su qualunque macchina e a un colore.",
+    "Usato identico su tutto il gruppo e le divisioni: un solo marchio, nessuna confusione."
+   ],
+   "contro": [
+    "Lungo sette lettere: per il favicon serve una riduzione che non esiste nel wordmark.",
+    "Qualche giunzione (R, T) è un po' pesante e rigida.",
+    "Il blu medio è il colore più comune del settore."
+   ],
+   "fix": "Poco da fare: aggiungere un segno breve ricavato dalla AN per gli usi quadrati.",
+   "u": []
+  },
+  "wenger": {
+   "c": {
+    "rid": 5,
+    "mono": 4,
+    "dist": 3,
+    "tipo": 5,
+    "sist": 5,
+    "sett": 4,
+    "dur": 4,
+    "prem": 5,
+    "ess": 4
+   },
+   "v": "Wenger è ormai un descrittore sotto il marchio JBT Marel: sistema impeccabile, identità propria quasi azzerata.",
+   "pro": [
+    "Il segno a croce di JBT Marel è compatto e funziona da solo anche a 16 px.",
+    "Grottesco moderno, spaziature curate, un solo blu: pulito e attuale.",
+    "Architettura chiarissima: casa madre sopra, nome del marchio sotto."
+   ],
+   "contro": [
+    "Wenger in peso leggero sotto il marchio di gruppo perde il valore storico del nome.",
+    "Il blu elettrico e il sans geometrico sono la scelta di tanti gruppi tecnologici.",
+    "Il nome Wenger leggero non regge bene in piccolo né inciso."
+   ],
+   "fix": "Dare a Wenger un peso maggiore nel lockup (stesso peso di JBT Marel) per non perdere la notorietà del nome nel pet food.",
+   "u": [
+    "https://www.petfoodindustry.com/news-newsletters/pet-food-news/news/16425383/jbt-marel-unites-wenger-extrutech-under-new-brand"
+   ]
+  },
+  "clextral": {
+   "c": {
+    "rid": 3,
+    "mono": 4,
+    "dist": 4,
+    "tipo": 2,
+    "sist": 3,
+    "sett": 4,
+    "dur": 3,
+    "prem": 3,
+    "ess": 4
+   },
+   "v": "Un'idea propria e pertinente (l'ellisse con la X che richiama l'estrusore bivite) in un wordmark solido ma un po' pesante.",
+   "pro": [
+    "La X in negativo dentro l'ellisse è un segno di settore ma non banale.",
+    "Petrolio scuro a un colore: funziona su acciaio e in bianco.",
+    "Lettere pesanti e larghe: leggibili anche in piccolo."
+   ],
+   "contro": [
+    "L'ellisse sporge sopra e sotto la riga: il nome sembra spezzato in due.",
+    "La T attaccata alla X è poco chiara: si legge 'CLEX RAL' a colpo d'occhio.",
+    "Lettere geometriche generiche fuori dall'ellisse."
+   ],
+   "fix": "Separare meglio X e T nell'ellisse e usare l'ellisse con la X da sola come segno compatto.",
+   "u": []
+  },
+  "ottevanger": {
+   "c": {
+    "rid": 2,
+    "mono": 3,
+    "dist": 4,
+    "tipo": 2,
+    "sist": 3,
+    "sett": 3,
+    "dur": 3,
+    "prem": 3,
+    "ess": 2
+   },
+   "v": "Forte radice olandese (il mulino) e un nome nero condensato che regge, ma il simbolo è un'illustrazione più che un segno.",
+   "pro": [
+    "Il quadrato rosso è un contenitore pronto per favicon e targa.",
+    "Il mulino con gli ingranaggi è un simbolo legato alla storia dell'azienda, raro nel settore.",
+    "Wordmark nero condensato molto pesante: si legge da lontano."
+   ],
+   "contro": [
+    "Mulino, ingranaggi e 'SINCE 1909' dentro un quadrato piccolo: sotto i 40 px è una macchia.",
+    "Simbolo illustrativo e lettering sportivo non parlano la stessa lingua.",
+    "Comunica tradizione più che tecnologia di impianto."
+   ],
+   "fix": "Semplificare il mulino in un segno a pochi tratti e togliere la data dal quadrato, tenendola solo nelle versioni grandi.",
+   "u": []
+  },
+  "coperion": {
+   "c": {
+    "rid": 2,
+    "mono": 3,
+    "dist": 2,
+    "tipo": 3,
+    "sist": 3,
+    "sett": 3,
+    "dur": 3,
+    "prem": 3,
+    "ess": 4
+   },
+   "v": "Ordinato ma generico: un minuscolo nero con un arco azzurro che si perde appena il logo diventa piccolo.",
+   "pro": [
+    "Minuscolo umanista leggibile e amichevole.",
+    "Il nero del nome regge in qualunque stampa.",
+    "L'arco suggerisce movimento e rotazione, coerente con estrusori e trasporto."
+   ],
+   "contro": [
+    "L'arco azzurro chiaro e sottile sparisce in piccolo e su fondo chiaro.",
+    "Senza l'arco resta un nome in un carattere standard: nessun segno proprio.",
+    "L'arco esce dal blocco del nome e crea uno spazio vuoto in basso a sinistra."
+   ],
+   "fix": "Ispessire l'arco e portarlo dentro l'ingombro del nome, così che diventi un segno usabile anche da solo.",
+   "u": []
+  },
+  "vanaarsen": {
+   "c": {
+    "rid": 2,
+    "mono": 3,
+    "dist": 2,
+    "tipo": 2,
+    "sist": 2,
+    "sett": 3,
+    "dur": 3,
+    "prem": 3,
+    "ess": 3
+   },
+   "v": "Restyling pulito ma con il simbolo più comune del settore mangimi: la spiga.",
+   "pro": [
+    "L'arancio della spiga richiama il colore delle macchine.",
+    "Aarsen in grassetto blu notte si legge bene.",
+    "Il descrittore 'Feed Mill Technology' chiarisce subito il mestiere."
+   ],
+   "contro": [
+    "La spiga è il cliché del settore: la usano decine di mulini e mangimifici.",
+    "Van leggerissimo accanto ad Aarsen pesante: il nome sembra spezzato.",
+    "Il blocco quadrato con descrittore piccolo non regge sotto i 120 px; nel logo non c'è traccia del gruppo di appartenenza."
+   ],
+   "fix": "Ridisegnare il nome come blocco unico (Van Aarsen nello stesso peso) e trasformare la spiga in un segno meno letterale.",
+   "u": []
+  },
+  "famsun": {
+   "c": {
+    "rid": 2,
+    "mono": 5,
+    "dist": 2,
+    "tipo": 3,
+    "sist": 2,
+    "sett": 3,
+    "dur": 4,
+    "prem": 2,
+    "ess": 5
+   },
+   "v": "Wordmark arancio pieno, semplice e robusto, senza un dettaglio che lo renda davvero suo.",
+   "pro": [
+    "Un solo colore, nessun effetto: funziona ovunque, anche in bianco.",
+    "L'arancio lo stacca dal blu dei concorrenti europei.",
+    "Lettere pesanti e ben spaziate: leggibile da lontano."
+   ],
+   "contro": [
+    "Lettere arrotondate e amichevoli: più da beni di consumo che da impianti.",
+    "Nessun segno compatto per favicon e targhe.",
+    "Con il nuovo marchio premium FAMSCEND (2025) il gruppo ha due nomi da tenere insieme."
+   ],
+   "fix": "Ricavare dalla F un segno compatto e definire come FAMSCEND si firma rispetto a FAMSUN.",
+   "u": [
+    "https://www.petfoodindustry.com/articles/4322-muyang-changes-brand-name-to-famsun",
+    "https://en.prnasia.com/releases/global/global-debut-of-famscend-reshaping-the-landscape-of-agri-food-equipment-industry-through-innovative-technology-511825.shtml"
+   ]
+  },
+  "cablevey": {
+   "c": {
+    "rid": 2,
+    "mono": 1,
+    "dist": 3,
+    "tipo": 2,
+    "sist": 2,
+    "sett": 2,
+    "dur": 1,
+    "prem": 1,
+    "ess": 1
+   },
+   "v": "Un badge con smussi, ombre e tre colori: un logo da anni Duemila che non regge a un colore.",
+   "pro": [
+    "CONVEYORS dentro dischi richiama il prodotto (cavo con dischi): l'idea è giusta.",
+    "Il riquadro blu dà un contenitore riconoscibile.",
+    "Il nome Cablevey è breve e si ricorda."
+   ],
+   "contro": [
+    "Smussi, riflessi e ombre: impossibile da incidere, ricamare o stampare a un colore.",
+    "Corsivo bianco con contorno e verde acceso: tre linguaggi insieme.",
+    "Il payoff in corsivo blu accanto al badge raddoppia l'ingombro."
+   ],
+   "fix": "Rifare il marchio piatto a un colore, tenendo solo l'idea dei dischi come segno.",
+   "u": []
+  },
+  "concetti": {
+   "c": {
+    "rid": 3,
+    "mono": 3,
+    "dist": 2,
+    "tipo": 3,
+    "sist": 3,
+    "sett": 3,
+    "dur": 3,
+    "prem": 3,
+    "ess": 3
+   },
+   "v": "Un logo industriale nella media: segno a C ordinato e nome leggibile, senza difetti gravi né guizzi.",
+   "pro": [
+    "La C bianca e rossa funziona da sola come favicon.",
+    "CONCETTI in maiuscolo largo pulito, ben spaziato.",
+    "Versione in bianco su scuro già pronta."
+   ],
+   "contro": [
+    "Il cerchio con la C è un segno molto diffuso.",
+    "Il payoff 'Embracing your idea' sparisce sotto i 200 px.",
+    "A un colore il gioco bianco-rosso della C si perde."
+   ],
+   "fix": "Togliere il payoff dal logo e verificare la C a un colore con un taglio più netto.",
+   "u": []
+  },
+  "statec": {
+   "c": {
+    "rid": 2,
+    "mono": 4,
+    "dist": 3,
+    "tipo": 3,
+    "sist": 3,
+    "sett": 4,
+    "dur": 3,
+    "prem": 3,
+    "ess": 2
+   },
+   "v": "Simbolo che racconta il mestiere (sacco e pallet), ma i dettagli fini e il payoff lungo non reggono in piccolo.",
+   "pro": [
+    "La sagoma a sacco con la piramide di punti dice subito insacco e palletizzazione.",
+    "Pensato a un colore: in bianco su scuro funziona.",
+    "STATEC BINDER in sans pulito e regolare."
+   ],
+   "contro": [
+    "I puntini della piramide si impastano sotto i 60 px.",
+    "Il payoff su una riga intera allunga il logo e non si legge.",
+    "Il riquadro con angoli arrotondati ha un'aria da icona di software."
+   ],
+   "fix": "Ridurre i punti a una piramide di 3-4 elementi più grandi e togliere il payoff dal blocco del logo.",
+   "u": []
+  },
+  "premiertech": {
+   "c": {
+    "rid": 5,
+    "mono": 5,
+    "dist": 3,
+    "tipo": 3,
+    "sist": 4,
+    "sett": 4,
+    "dur": 4,
+    "prem": 4,
+    "ess": 4
+   },
+   "v": "Il riferimento tra i concorrenti diretti: un monogramma P che funziona da solo a 16 px e un nome compatto su due righe.",
+   "pro": [
+    "La P geometrica regge da sola su favicon, targa, casco e ricamo.",
+    "Pensato a un colore: identico in bianco, nero o rosso.",
+    "PREMIER TECH su due righe forma un blocco compatto e ben spaziato."
+   ],
+   "contro": [
+    "Monogrammi geometrici a lettera singola sono frequenti: la P non è unica.",
+    "Il blocco quadrato è poco adatto a spazi molto orizzontali.",
+    "Il grottesco del nome è corretto ma senza personalità."
+   ],
+   "fix": "Rendere la P un po' più propria (un taglio o un angolo riconoscibile) senza perdere la semplicità.",
+   "u": [
+    "https://premiertech.com/news/new-brand-image-premier-tech"
+   ]
+  },
+  "payper": {
+   "c": {
+    "rid": 3,
+    "mono": 5,
+    "dist": 4,
+    "tipo": 4,
+    "sist": 3,
+    "sett": 3,
+    "dur": 4,
+    "prem": 3,
+    "ess": 4
+   },
+   "v": "Wordmark rosso molto pesante con tagli a stencil: prova che un'azienda media può avere un marchio forte senza simbolo.",
+   "pro": [
+    "Tagli coerenti in tutte le lettere: un sistema, non un dettaglio isolato.",
+    "Peso altissimo e nome corto: leggibile in piccolo e da lontano.",
+    "Un solo colore piatto: perfetto per vernice, adesivo e incisione."
+   ],
+   "contro": [
+    "Nessun segno compatto: per il favicon serve la sola P.",
+    "Lo stencil richiama la logistica più che la precisione.",
+    "Il rosso pieno è diffuso tra i costruttori di imballaggio."
+   ],
+   "fix": "Fissare la P tagliata come segno breve per favicon e targhe.",
+   "u": []
+  },
+  "fragola": {
+   "c": {
+    "rid": 3,
+    "mono": 2,
+    "dist": 2,
+    "tipo": 3,
+    "sist": 3,
+    "sett": 3,
+    "dur": 2,
+    "prem": 2,
+    "ess": 4
+   },
+   "v": "Ordinato e leggibile, ma il quadrato a squadre colorate è uno dei segni più comuni nell'industria.",
+   "pro": [
+    "FRAGOLA in bastoni blu chiari e ben spaziati.",
+    "Il simbolo quadrato si adatta a favicon e targa.",
+    "Proporzione equilibrata tra simbolo e nome."
+   ],
+   "contro": [
+    "Il segno vive di tre colori (grigio, blu, rosso): a un colore le squadre si confondono.",
+    "Squadre e quadratino sono un repertorio da manuale degli anni Ottanta.",
+    "Il nome non ha nessun disegno proprio."
+   ],
+   "fix": "Ridurre il simbolo a un colore con i vuoti come elemento di disegno, e dare al nome un dettaglio proprio.",
+   "u": []
+  },
+  "paglierani": {
+   "c": {
+    "rid": 2,
+    "mono": 2,
+    "dist": 3,
+    "tipo": 2,
+    "sist": 2,
+    "sett": 3,
+    "dur": 2,
+    "prem": 2,
+    "ess": 2
+   },
+   "v": "Simbolo a pallet riconoscibile, ma blu e rosso, nome condensato e payoff sottile non formano un insieme.",
+   "pro": [
+    "La P a forma di pallet/forca richiama il prodotto.",
+    "PAGLIERANI condensato è compatto.",
+    "Il rosso del nome si nota."
+   ],
+   "contro": [
+    "Tre parti in tre stili (simbolo blu, nome rosso, payoff grigio sottile).",
+    "Il file pubblicato è un raster piccolo: in alta risoluzione si sgrana.",
+    "Il payoff 'mechatronics at its best' sparisce sotto i 250 px."
+   ],
+   "fix": "Unificare il colore, ridisegnare il nome con lo stesso spessore del simbolo e pubblicare un vettoriale.",
+   "u": []
+  },
+  "duravant": {
+   "c": {
+    "rid": 3,
+    "mono": 3,
+    "dist": 2,
+    "tipo": 4,
+    "sist": 2,
+    "sett": 3,
+    "dur": 3,
+    "prem": 4,
+    "ess": 4
+   },
+   "v": "Pulito e professionale, ma la D a barre sovrapposte è un cliché da azienda tecnologica.",
+   "pro": [
+    "Spaziature larghe e accurate del nome: aspetto curato da grande gruppo.",
+    "La D a barre funziona come segno quadrato.",
+    "Palette sobria (ardesia e azzurro) adatta al B2B."
+   ],
+   "contro": [
+    "Le barre a gradini sono un segno molto usato.",
+    "DURAVANT sottile perde forza in piccolo e inciso.",
+    "I marchi del gruppo (nVenia, Hamer, Fischbein) mantengono loghi propri senza firma comune visibile."
+   ],
+   "fix": "Rendere più pesante il nome e introdurre una firma di gruppo comune sotto i marchi controllati.",
+   "u": []
+  },
+  "coesia": {
+   "c": {
+    "rid": 3,
+    "mono": 2,
+    "dist": 4,
+    "tipo": 3,
+    "sist": 4,
+    "sett": 2,
+    "dur": 3,
+    "prem": 4,
+    "ess": 5
+   },
+   "v": "La o spezzata in due archi rossi è un'idea semplice e memorabile, dentro un minuscolo grigio un po' morbido per l'industria.",
+   "pro": [
+    "La o in due parentesi rosse è un segno proprio, usabile anche da solo.",
+    "Minuscolo grigio leggibile e quieto.",
+    "Il segno si presta a firmare i marchi del gruppo."
+   ],
+   "contro": [
+    "Il grigio medio perde contrasto su foto e su acciaio.",
+    "Lettere morbide, più da servizi che da macchine.",
+    "A un colore la o perde la sua differenza dal resto del nome."
+   ],
+   "fix": "Scurire il grigio del nome e definire la o rossa come segno compatto ufficiale.",
+   "u": []
+  },
+  "ima": {
+   "c": {
+    "rid": 4,
+    "mono": 4,
+    "dist": 5,
+    "tipo": 4,
+    "sist": 4,
+    "sett": 3,
+    "dur": 5,
+    "prem": 4,
+    "ess": 4
+   },
+   "v": "Sigla corta e pesante con un blocco rosso tagliato da una linea bianca: uno dei marchi più riconoscibili del packaging italiano.",
+   "pro": [
+    "Tre lettere pesanti in corsivo: leggibili da 16 px a una fiancata di macchina.",
+    "Il blocco rosso con la linea bianca è un segno proprio, che funziona anche da solo come simbolo.",
+    "Nero più un solo rosso: forte a colori e ancora leggibile tutto nero per incisione e serigrafia."
+   ],
+   "contro": [
+    "A un colore il blocco perde il contrasto rosso e diventa una forma piena.",
+    "Il corsivo pesante può sembrare sportivo più che farmaceutico.",
+    "La linea bianca nel blocco si assottiglia troppo sotto i 30 px."
+   ],
+   "fix": "Ispessire la linea bianca nelle versioni piccole e definire una versione a un colore del blocco.",
+   "u": [
+    "https://imagroup.com/"
+   ]
+  },
+  "marchesini": {
+   "c": {
+    "rid": 4,
+    "mono": 5,
+    "dist": 4,
+    "tipo": 2,
+    "sist": 3,
+    "sett": 3,
+    "dur": 4,
+    "prem": 4,
+    "ess": 3
+   },
+   "v": "Cerchio rosso con la M scavata: segno compatto e monocromo, con un nome sotto molto ordinario.",
+   "pro": [
+    "Il cerchio è già un'icona: favicon e targa senza adattamenti.",
+    "Tutto in un solo rosso.",
+    "Forma semplice che regge a lungo."
+   ],
+   "contro": [
+    "La M scavata nel cerchio si legge anche come G: la lettera non è chiara.",
+    "MARCHESINI GROUP in un maiuscolo standard non ha disegno proprio.",
+    "Il file disponibile è piccolo (98 px): i dettagli del taglio non si valutano bene."
+   ],
+   "fix": "Rendere più netta la lettura della M nel cerchio e dare al nome lo stesso carattere del segno.",
+   "u": []
+  },
+  "umbra": {
+   "c": {
+    "rid": 2,
+    "mono": 2,
+    "dist": 2,
+    "tipo": 3,
+    "sist": 3,
+    "sett": 3,
+    "dur": 3,
+    "prem": 2,
+    "ess": 2
+   },
+   "v": "Monogramma UP a linee parallele blu e gialle: corretto, ma poco distintivo e debole in piccolo.",
+   "pro": [
+    "Umbra Packaging in sans blu leggibile e cordiale.",
+    "Il monogramma si adatta a un quadrato.",
+    "Blu e giallo danno una coppia di colori riconoscibile."
+   ],
+   "contro": [
+    "Le linee doppie si impastano sotto i 40 px e non si incidono bene.",
+    "A un colore U e P sovrapposte si confondono.",
+    "Il claim in tre parole allunga il logo e non si legge in piccolo."
+   ],
+   "fix": "Passare a un monogramma pieno a un colore e togliere il claim dal blocco del logo.",
+   "u": []
+  },
+  "haver": {
+   "c": {
+    "rid": 2,
+    "mono": 4,
+    "dist": 5,
+    "tipo": 3,
+    "sist": 3,
+    "sett": 3,
+    "dur": 4,
+    "prem": 4,
+    "ess": 2
+   },
+   "v": "Il segno più distintivo del gruppo: uno stemma con martelli, corona e rete metallica che nessun altro costruttore può copiare.",
+   "pro": [
+    "Lo stemma racconta il mestiere d'origine (tessitura di rete metallica) ed è unico nel settore.",
+    "Slab serif maiuscolo solido, adatto a targhe e fusioni.",
+    "Funziona in bianco su scuro e a un colore."
+   ],
+   "contro": [
+    "Troppi dettagli nello stemma: sotto i 50 px è un tondo indistinto.",
+    "Il nome è lungo e con la & occupa molto spazio orizzontale.",
+    "Lo slab serif e lo stemma araldico danno un tono più storico che tecnologico."
+   ],
+   "fix": "Disegnare una versione semplificata dello stemma (solo HB e martelli) per favicon e piccoli formati.",
+   "u": []
+  },
+  "technipes": {
+   "c": {
+    "rid": 1,
+    "mono": 2,
+    "dist": 3,
+    "tipo": 1,
+    "sist": 2,
+    "sett": 2,
+    "dur": 1,
+    "prem": 1,
+    "ess": 1
+   },
+   "v": "Il logo più datato del gruppo: lettere bianche con contorno, righe di velocità e bandierina, disponibile solo in un raster povero.",
+   "pro": [
+    "Ha un carattere proprio, non è il solito sans blu.",
+    "La bandierina italiana dice subito la provenienza.",
+    "Il nome è corto."
+   ],
+   "contro": [
+    "Lettere bianche con contorno sottile: in piccolo il nome sparisce.",
+    "Righe orizzontali e bandiera aggiungono rumore e sono impossibili da incidere.",
+    "Solo un PNG a bassa risoluzione: non è utilizzabile in stampa o su targa."
+   ],
+   "fix": "Rifare il marchio da zero: nome pieno a un colore, senza contorni né righe, consegnato in vettoriale.",
+   "u": []
+  },
+  "tavil": {
+   "c": {
+    "rid": 3,
+    "mono": 5,
+    "dist": 4,
+    "tipo": 4,
+    "sist": 3,
+    "sett": 4,
+    "dur": 4,
+    "prem": 4,
+    "ess": 4
+   },
+   "v": "Wordmark maiuscolo nero, largo e pesante, con un rombo rigato rosso a sinistra: forte e riconoscibile.",
+   "pro": [
+    "Lettere squadrate e piene, robuste come una targa di macchina.",
+    "Il rombo rigato è un segno proprio, usabile anche da solo.",
+    "Nero e rosso: funziona a un colore senza perdere nulla."
+   ],
+   "contro": [
+    "Le righe sottili del rombo si chiudono sotto i 24 px.",
+    "Il simbolo è largo quanto mezza parola: il blocco è molto orizzontale.",
+    "Il rosso compare solo nel simbolo, il nome resta neutro."
+   ],
+   "fix": "Una versione del rombo pieno, senza righe, per favicon e piccoli formati.",
+   "u": [
+    "https://www.tavil.com/"
+   ]
+  },
+  "ulma": {
+   "c": {
+    "rid": 4,
+    "mono": 4,
+    "dist": 4,
+    "tipo": 3,
+    "sist": 4,
+    "sett": 3,
+    "dur": 4,
+    "prem": 4,
+    "ess": 5
+   },
+   "v": "Wordmark ULMA in sans nero con una U a scudo rossa: essenziale, quattro lettere e un segno.",
+   "pro": [
+    "Quattro lettere: il nome più corto del gruppo, tiene a ogni dimensione.",
+    "La U a scudo funziona da sola come favicon.",
+    "Nessun descrittore, nessun payoff."
+   ],
+   "contro": [
+    "Il sans del nome è generico.",
+    "Lo scudo ricorda un'insegna più che una macchina.",
+    "Il file pubblico sul sito è piccolo e a bassa risoluzione."
+   ],
+   "fix": "Pubblicare il logo in vettoriale e definire l'uso della sola U come marchio prodotto.",
+   "u": [
+    "https://www.ulmapackaging.com/@@site-logo/logoa_ulma.png"
+   ]
+  },
+  "bpa": {
+   "c": {
+    "rid": 4,
+    "mono": 4,
+    "dist": 3,
+    "tipo": 4,
+    "sist": 3,
+    "sett": 4,
+    "dur": 4,
+    "prem": 3,
+    "ess": 3
+   },
+   "v": "Iniziali bpa in minuscolo azzurro, grandi e arrotondate, con un simbolo a pieghe e il nome esteso in piccolo sopra.",
+   "pro": [
+    "Minuscole morbide e moderne, ben disegnate.",
+    "Il simbolo a pieghe richiama il cartone piegato: pertinente.",
+    "Azzurro unico, funziona a un colore."
+   ],
+   "contro": [
+    "«blueprint automation» in piccolo sopra è un secondo logo dentro il logo.",
+    "Simbolo e iniziali competono per l'attenzione.",
+    "L'azzurro chiaro perde contrasto su fondo bianco."
+   ],
+   "fix": "Togliere il nome esteso dal blocco principale e lasciare simbolo più bpa.",
+   "u": [
+    "https://www.blueprintautomation.com/hubfs/raw_assets/public/miles-theme/images/logo_bpa.svg"
+   ]
+  },
+  "schrage": {
+   "c": {
+    "rid": 3,
+    "mono": 4,
+    "dist": 3,
+    "tipo": 3,
+    "sist": 3,
+    "sett": 4,
+    "dur": 3,
+    "prem": 3,
+    "ess": 3
+   },
+   "v": "Wordmark Schrage in un serif rosso pesante, con «CONVEYING SYSTEMS» spaziato sotto.",
+   "pro": [
+    "Il serif rosso è insolito tra i trasportatori: si nota.",
+    "Il descrittore spiega subito il mestiere.",
+    "Funziona in negativo, come sul sito."
+   ],
+   "contro": [
+    "Il serif ha un tono da etichetta più che da macchina.",
+    "Il descrittore sotto è largo quanto il nome: due righe da leggere.",
+    "Il ® grande disturba."
+   ],
+   "fix": "Una versione senza descrittore per targhe e favicon.",
+   "u": [
+    "https://www.schrage.de/_assets/a5306825708315413ce4ed1403fb26f4/Images/schrage-white.svg"
+   ]
+  },
+  "cama": {
+   "c": {
+    "rid": 3,
+    "mono": 5,
+    "dist": 4,
+    "tipo": 3,
+    "sist": 3,
+    "sett": 3,
+    "dur": 3,
+    "prem": 3,
+    "ess": 3
+   },
+   "v": "Wordmark cama in lettere arrotondate nero pieno, a tratti doppi, con una barra «GROUP» sotto.",
+   "pro": [
+    "Disegno proprio e riconoscibile, non un font di serie.",
+    "Nero pieno: perfetto a un colore e inciso.",
+    "Forme compatte, il nome è corto."
+   ],
+   "contro": [
+    "Il tratto doppio si impasta in piccolo.",
+    "La barra GROUP sotto aggiunge un secondo elemento.",
+    "Lo stile arrotondato ha un sapore anni Settanta."
+   ],
+   "fix": "Una versione a tratto singolo per i formati piccoli, senza barra GROUP.",
+   "u": [
+    "https://camagroup.com/wp-content/uploads/2023/03/Logo-%E2%80%93-1.svg"
+   ]
+  },
+  "mad": {
+   "c": {
+    "rid": 1,
+    "mono": 2,
+    "dist": 2,
+    "tipo": 2,
+    "sist": 2,
+    "sett": 3,
+    "dur": 2,
+    "prem": 2,
+    "ess": 1
+   },
+   "v": "Globo con una freccia tricolore, «Mad Automation» in grassetto e un descrittore rosso sotto.",
+   "pro": [
+    "Il nome si legge bene.",
+    "Il tricolore dichiara l'origine italiana.",
+    "Il descrittore spiega il mestiere."
+   ],
+   "contro": [
+    "Globo e freccia sono un'immagine da clipart.",
+    "Tre colori più grigio: non funziona a un colore.",
+    "Descrittore piccolo e rosso sotto: illeggibile in piccolo."
+   ],
+   "fix": "Ridisegnare da zero: tenere il nome, togliere globo e descrittore.",
+   "u": [
+    "https://www.madautomation.it/assets/img/logo-dark.svg"
+   ]
+  },
+  "mespack": {
+   "c": {
+    "rid": 3,
+    "mono": 4,
+    "dist": 4,
+    "tipo": 4,
+    "sist": 4,
+    "sett": 3,
+    "dur": 4,
+    "prem": 4,
+    "ess": 3
+   },
+   "v": "Wordmark mespack in grassetto minuscolo, mes rosso e pack grigio scuro, con «A DURAVANT COMPANY» sotto.",
+   "pro": [
+    "Il taglio bicolore mes/pack è chiaro e ricordabile.",
+    "Grassetto pulito, ben spaziato.",
+    "La riga Duravant collega al gruppo."
+   ],
+   "contro": [
+    "La riga del gruppo sotto è un secondo testo.",
+    "Bicolore: a un colore perde la divisione.",
+    "Nessun simbolo per i formati piccoli."
+   ],
+   "fix": "Una versione corta «mp» o la sola parola mes per favicon.",
+   "u": [
+    "https://mespack.com/wp-content/uploads/2026/09/logo-mespack-dark.svg"
+   ]
+  },
+  "meurer": {
+   "c": {
+    "rid": 3,
+    "mono": 4,
+    "dist": 4,
+    "tipo": 3,
+    "sist": 3,
+    "sett": 4,
+    "dur": 4,
+    "prem": 3,
+    "ess": 4
+   },
+   "v": "Wordmark MEURER in rosso pesante con un anello grigio a destra.",
+   "pro": [
+    "Maiuscole rosse larghe, molto leggibili.",
+    "L'anello grigio è un segno semplice e proprio.",
+    "Nessun descrittore."
+   ],
+   "contro": [
+    "Rosso e grigio: a un colore l'anello perde peso.",
+    "Il nome è un font di serie senza personalità.",
+    "Sotto la firma ITW non compare: il legame col gruppo non si vede."
+   ],
+   "fix": "Usare l'anello da solo come icona e marchio sulle macchine.",
+   "u": [
+    "https://itwmeurer.com/wp-content/themes/meurer/images/logo.png"
+   ]
+  },
+  "miele": {
+   "c": {
+    "rid": 2,
+    "mono": 3,
+    "dist": 2,
+    "tipo": 3,
+    "sist": 3,
+    "sett": 3,
+    "dur": 3,
+    "prem": 3,
+    "ess": 3
+   },
+   "v": "Sul sito compare il marchio del gruppo Selematic: wordmark azzurro minuscolo in un ovale con «GROUP», accanto a una fascia diagonale sfumata.",
+   "pro": [
+    "Wordmark leggibile e ordinato.",
+    "L'azzurro è sobrio.",
+    "Mostra l'appartenenza a un gruppo."
+   ],
+   "contro": [
+    "Il nome Miele non compare: il marchio del costruttore sparisce dietro quello del gruppo.",
+    "La fascia sfumata non funziona a un colore.",
+    "L'ovale sottile si perde in piccolo."
+   ],
+   "fix": "Definire come si firma Miele dentro il gruppo, con il proprio nome visibile.",
+   "u": [
+    "https://www.selematicgroup.com/wp-content/uploads/2025/03/logo-selemartic-group-1.png"
+   ]
+  },
+  "mpe": {
+   "c": {
+    "rid": 2,
+    "mono": 2,
+    "dist": 4,
+    "tipo": 2,
+    "sist": 2,
+    "sett": 2,
+    "dur": 1,
+    "prem": 1,
+    "ess": 2
+   },
+   "v": "Iniziali MPE in lettere a righe con effetto cromato metallico.",
+   "pro": [
+    "Lettere costruite a moduli, con un'idea grafica propria.",
+    "Corto: tre lettere.",
+    "Il metallo richiama le macchine."
+   ],
+   "contro": [
+    "L'effetto cromato non si stampa, non si incide, non va a un colore.",
+    "Righe e riflessi si impastano in piccolo.",
+    "Il cromo è una moda degli anni Novanta."
+   ],
+   "fix": "Togliere il cromato e disegnare le stesse lettere a tinta piena.",
+   "u": [
+    "https://www.mpechicago.com/wp-content/uploads/2019/12/logo.png"
+   ]
+  },
+  "newtecbag": {
+   "c": {
+    "rid": 3,
+    "mono": 3,
+    "dist": 4,
+    "tipo": 4,
+    "sist": 3,
+    "sett": 4,
+    "dur": 4,
+    "prem": 4,
+    "ess": 3
+   },
+   "v": "NEW TEC BAG su tre righe in blu scuro accanto a un simbolo di mattoni blu, con una piccola bandiera italiana.",
+   "pro": [
+    "Il simbolo a mattoni ricorda sacchi impilati: pertinente al mestiere.",
+    "Blocco compatto, quasi quadrato.",
+    "Blu scuro sobrio e serio."
+   ],
+   "contro": [
+    "La bandierina tricolore è un dettaglio piccolo in più.",
+    "Tre righe di testo da leggere.",
+    "Il simbolo a pieni e vuoti si chiude in piccolo."
+   ],
+   "fix": "Una versione con il solo simbolo per favicon e targhe.",
+   "u": [
+    "https://www.newtecbag.com/typo3temp/assets/_processed_/d/2/csm_NewtecBag_22_ad7588b3ed.webp"
+   ]
+  },
+  "pfm": {
+   "c": {
+    "rid": 3,
+    "mono": 4,
+    "dist": 4,
+    "tipo": 3,
+    "sist": 3,
+    "sett": 3,
+    "dur": 3,
+    "prem": 3,
+    "ess": 3
+   },
+   "v": "Iniziali pfm in minuscolo blu scuro, legate e molto pesanti, con «packaging machinery» sotto.",
+   "pro": [
+    "Le tre lettere legate formano un segno unico.",
+    "Blu scuro pieno, va a un colore.",
+    "Corto e riconoscibile."
+   ],
+   "contro": [
+    "Il descrittore sotto è piccolo.",
+    "La legatura delle lettere ha un sapore anni Ottanta.",
+    "Il ® aggiunge un dettaglio."
+   ],
+   "fix": "Una versione senza descrittore per i formati piccoli.",
+   "u": [
+    "https://www.pfm.it/wp-content/uploads/sites/35/Logo_PFM_1080.png"
+   ]
+  },
+  "ricciarelli": {
+   "c": {
+    "rid": 2,
+    "mono": 3,
+    "dist": 3,
+    "tipo": 2,
+    "sist": 3,
+    "sett": 3,
+    "dur": 3,
+    "prem": 3,
+    "ess": 2
+   },
+   "v": "RICCIARELLI in rosso sottile maiuscolo su una barra grigia con «PACKAGING SYSTEMS».",
+   "pro": [
+    "Il nome si legge bene.",
+    "Il rosso è riconoscibile.",
+    "Il descrittore chiarisce il mestiere."
+   ],
+   "contro": [
+    "Lettere sottili e lunghe: il nome è molto largo.",
+    "La barra grigia col descrittore spaziato è un secondo logo.",
+    "Nessun segno breve."
+   ],
+   "fix": "Una versione corta (R o iniziali) e il nome senza barra.",
+   "u": [
+    "https://www.ricciarellispa.it/images/logo.png"
+   ]
+  },
+  "rovema": {
+   "c": {
+    "rid": 4,
+    "mono": 5,
+    "dist": 4,
+    "tipo": 4,
+    "sist": 4,
+    "sett": 4,
+    "dur": 4,
+    "prem": 4,
+    "ess": 4
+   },
+   "v": "ROVEMA in maiuscolo corsivo rosso, pesante, preceduto da un simbolo a due blocchi rossi.",
+   "pro": [
+    "Corsivo pesante: dinamico e riconoscibile.",
+    "Il simbolo a blocchi funziona da solo.",
+    "Rosso pieno, un colore solo."
+   ],
+   "contro": [
+    "Il corsivo marcato è un po' anni Novanta.",
+    "Simbolo e nome hanno pesi simili e competono.",
+    "Nessuno di rilievo sotto i 24 px."
+   ],
+   "fix": "Formalizzare l'uso del solo simbolo come icona.",
+   "u": [
+    "https://www.rovema.com/_assets/9629e3c9c95ef0f6e88adc448664e3ce/Images/rovema_logo.svg"
+   ]
+  },
+  "schubert": {
+   "c": {
+    "rid": 4,
+    "mono": 4,
+    "dist": 4,
+    "tipo": 4,
+    "sist": 4,
+    "sett": 4,
+    "dur": 4,
+    "prem": 5,
+    "ess": 4
+   },
+   "v": "SCHUBERT in maiuscolo spaziato bianco su fondo scuro, con un simbolo azzurro a frecce che convergono.",
+   "pro": [
+    "Sobrio e tecnico: sembra un marchio di fascia alta.",
+    "Il simbolo azzurro funziona da solo.",
+    "Il nome spaziato è leggibile e calmo."
+   ],
+   "contro": [
+    "Il maiuscolo spaziato è molto diffuso nel tech.",
+    "Il simbolo a frecce è astratto, non legato al mestiere.",
+    "La versione su fondo chiaro va verificata."
+   ],
+   "fix": "Nessun intervento urgente; documentare la versione su fondo chiaro.",
+   "u": [
+    "https://res.cloudinary.com/ruess-group/image/upload/cs_no_cmyk,c_fill,g_face/v1668153272/schubert/Logos%20und%20Icons/logo-schubert-group-negative_cu52cb.svg"
+   ]
+  },
+  "theegarten": {
+   "c": {
+    "rid": 2,
+    "mono": 3,
+    "dist": 3,
+    "tipo": 3,
+    "sist": 3,
+    "sett": 3,
+    "dur": 3,
+    "prem": 3,
+    "ess": 1
+   },
+   "v": "THEEGARTEN in maiuscolo verde condensato, «PAC TEC» impilato a destra e «smarter packaging» grande in grigio sotto.",
+   "pro": [
+    "Il verde è insolito nel settore.",
+    "Il nome si legge bene.",
+    "Disegno ordinato."
+   ],
+   "contro": [
+    "Tre elementi di testo: nome, PAC TEC e payoff, quasi alla stessa scala.",
+    "Il payoff è grande quanto il nome.",
+    "Nessun segno breve."
+   ],
+   "fix": "Separare il payoff dal logo e tenere solo THEEGARTEN-PACTEC.",
+   "u": [
+    "https://www.theegarten-pactec.de/wp-content/themes/theegarten-pactec/assets/media/images/logo-theegarten-pactec.svg"
+   ]
+  },
+  "somic": {
+   "c": {
+    "rid": 3,
+    "mono": 4,
+    "dist": 3,
+    "tipo": 3,
+    "sist": 3,
+    "sett": 3,
+    "dur": 3,
+    "prem": 3,
+    "ess": 3
+   },
+   "v": "Wordmark somic in minuscolo rosso pesante con il payoff «Engineered to perform» sotto.",
+   "pro": [
+    "Nome corto e pesante, rosso pieno.",
+    "Lettere arrotondate e solide.",
+    "Si legge da lontano."
+   ],
+   "contro": [
+    "Il payoff sotto è piccolo e allunga il blocco.",
+    "Il disegno delle lettere è generico.",
+    "Nessun simbolo."
+   ],
+   "fix": "Togliere il payoff dalla versione principale.",
+   "u": [
+    "https://www.somic-packaging.com/_assets/61480eec154f017391a455d98f016177/Img/logo.svg"
+   ]
+  },
+  "tecnopack": {
+   "c": {
+    "rid": 2,
+    "mono": 4,
+    "dist": 2,
+    "tipo": 2,
+    "sist": 2,
+    "sett": 2,
+    "dur": 2,
+    "prem": 2,
+    "ess": 3
+   },
+   "v": "«Tecno Pack» in un carattere verde arrotondato a moduli, su una riga.",
+   "pro": [
+    "Verde pieno, va a un colore.",
+    "Nessun descrittore.",
+    "Si legge bene."
+   ],
+   "contro": [
+    "Carattere modulare da tastiera degli anni Ottanta.",
+    "Nome generico: Tecno e Pack sono parole del settore.",
+    "Nessun segno distintivo."
+   ],
+   "fix": "Ridisegnare il wordmark con un carattere attuale e un segno proprio.",
+   "u": [
+    "https://www.tecnopackspa.it/public/img/pagine/2017420_122225_OLBSKD.png"
+   ]
+  },
+  "tiberpack": {
+   "c": {
+    "rid": 2,
+    "mono": 3,
+    "dist": 3,
+    "tipo": 3,
+    "sist": 3,
+    "sett": 3,
+    "dur": 3,
+    "prem": 3,
+    "ess": 2
+   },
+   "v": "TIBER PACK in maiuscolo blu scuro con una foglia verde e il payoff corsivo «Respects your product» sotto.",
+   "pro": [
+    "Blu scuro sobrio, nome leggibile.",
+    "La foglia aggiunge un tono sostenibile.",
+    "Ordinato."
+   ],
+   "contro": [
+    "La foglia sembra presa da un altro marchio.",
+    "Il payoff corsivo sotto è un secondo registro.",
+    "Nessun segno breve."
+   ],
+   "fix": "Togliere il payoff e decidere se la foglia è il simbolo o un ornamento.",
+   "u": [
+    "https://tiberpack.com/wp-content/themes/understrap-child/img/logo.svg"
+   ]
+  },
+  "tmg": {
+   "c": {
+    "rid": 3,
+    "mono": 3,
+    "dist": 3,
+    "tipo": 2,
+    "sist": 2,
+    "sett": 3,
+    "dur": 3,
+    "prem": 2,
+    "ess": 3
+   },
+   "v": "Simbolo a X arancio e grigio con le lettere T M G inserite in piccolo.",
+   "pro": [
+    "Il simbolo geometrico è compatto e quasi quadrato.",
+    "L'arancio si nota.",
+    "Nessun descrittore."
+   ],
+   "contro": [
+    "Le lettere TMG sono minuscole dentro il segno: il nome non si legge.",
+    "Arancio e grigio: a un colore perde la divisione.",
+    "Il segno è generico."
+   ],
+   "fix": "Portare le lettere fuori dal simbolo, a dimensione leggibile.",
+   "u": [
+    "https://www.tmgimpianti.com/wp-content/uploads/2026/01/logo_TMG_2026.png"
+   ]
+  },
+  "zhengchang": {
+   "c": {
+    "rid": 3,
+    "mono": 4,
+    "dist": 3,
+    "tipo": 3,
+    "sist": 3,
+    "sett": 3,
+    "dur": 3,
+    "prem": 3,
+    "ess": 4
+   },
+   "v": "Simbolo ad archi concentrici e nome ZHENG CHANG in un bastone maiuscolo pieno; sul sito è usato in bianco su fondo scuro.",
+   "pro": [
+    "Il segno ad archi è compatto e si usa da solo come icona.",
+    "Nome corto, pesante, leggibile anche piccolo.",
+    "Nessun descrittore dentro il logo."
+   ],
+   "contro": [
+    "Il nome in due parole spaziate pesa più del segno.",
+    "Il bastone è generico: senza simbolo assomiglia a molti costruttori asiatici.",
+    "Il segno ad archi richiama altri marchi industriali e tecnologici."
+   ],
+   "fix": "Avvicinare il nome in una parola sola o un monogramma, e dare al segno ad archi un disegno proprio.",
+   "u": [
+    "https://en.zcme.com/web/static/web/img/logo.png"
+   ]
+  },
+  "boshi": {
+   "c": {
+    "rid": 3,
+    "mono": 2,
+    "dist": 2,
+    "tipo": 3,
+    "sist": 3,
+    "sett": 3,
+    "dur": 3,
+    "prem": 2,
+    "ess": 3
+   },
+   "v": "Emblema rigato blu e verde con il nome BOSHIAC in blu, bastone maiuscolo.",
+   "pro": [
+    "Wordmark corto e leggibile.",
+    "Il blu è coerente con il settore dell'automazione.",
+    "Composizione orizzontale facile da usare su sito e macchina."
+   ],
+   "contro": [
+    "L'emblema a righe in due colori perde senso a un colore.",
+    "Righe sottili: a 16 px diventano una macchia.",
+    "Il nome BOSHIAC non coincide con il nome della società, Harbin Boshi."
+   ],
+   "fix": "Semplificare l'emblema in un segno pieno a un colore e allineare il nome del marchio a quello della società.",
+   "u": [
+    "http://en.boshi.cn/"
+   ]
+  },
+  "huida": {
+   "c": {
+    "rid": 2,
+    "mono": 2,
+    "dist": 3,
+    "tipo": 2,
+    "sist": 2,
+    "sett": 2,
+    "dur": 2,
+    "prem": 2,
+    "ess": 2
+   },
+   "v": "Monogramma HD con foglia verde e arancio, nome in caratteri cinesi grandi e HUIDA PACKING MACHINE in piccolo.",
+   "pro": [
+    "Il monogramma con la foglia è riconoscibile.",
+    "Colori vivaci, si nota su sfondo bianco.",
+    "Il nome cinese è grande e chiaro per il mercato interno."
+   ],
+   "contro": [
+    "All'estero la parte più grande, il nome cinese, non si legge.",
+    "Il nome in caratteri latini è minuscolo: a distanza sparisce.",
+    "Verde e arancio con la foglia evocano agricoltura più che macchine."
+   ],
+   "fix": "Per l'export, un wordmark HUIDA in caratteri latini grande, con il monogramma accanto.",
+   "u": [
+    "https://www.huidapacking.com/"
+   ]
+  }
+ },
+ "massini": {
+  "sintesi": "Il gruppo ha un'architettura di marca corretta (marchi propri con la firma 'A Massini Industries brand'), migliore di molti concorrenti italiani di taglia simile. Ma i tre loghi parlano tre lingue: MASSINI è un sans geometrico tenuto in piedi dal gradiente, MIAL è un arancio pesante con tagli, MF TECNO è un monogramma blu con un TECNO largo da anni Duemila. Il marchio di gruppo è il più fragile su targa, favicon e ricamo, perché la sua idea è il gradiente e manca un segno compatto. MIAL è il patrimonio più forte; MF TECNO è il punto più debole, proprio nel packaging dove i concorrenti hanno marchi migliori. Tra i concorrenti diretti Massini sta sotto Premier Tech, Payper e Haver & Boecker e sopra Technipes.",
+  "vs": "Fanno meglio i marchi pensati a un colore e su misura. Andritz e Bühler usano da anni un solo wordmark disegnato apposta, identico su ogni macchina e divisione. Premier Tech ha un monogramma P che funziona da solo a 16 px, su targa e su ricamo: è quello che manca a Massini. IMA dimostra che una sigla corta e pesante con un dettaglio proprio basta a reggere un gruppo con molte divisioni; Payper, azienda di taglia vicina, ottiene un marchio forte con un solo rosso e tagli coerenti.",
+  "priorita": [
+   "Fare del marchio MASSINI una versione piena a un colore (e il suo negativo bianco) come logo principale, usando il gradiente solo come accento sul digitale.",
+   "Ricavare dalla M spezzata un segno compatto di gruppo per favicon, targhe macchina, ricami e social, da usare anche accanto a MIAL e MF TECNO.",
+   "Ridisegnare MF TECNO con la grammatica di MIAL (lettere pesanti, stesso taglio) e un monogramma in cui M e F si leggano separate.",
+   "Scegliere un solo carattere di gruppo per descrittori e firma, e fissare versioni corte senza descrittore per gli usi sotto i 150 px.",
+   "Scrivere un manuale minimo: misure minime, colori su acciaio verniciato e inox, targa macchina standard per i tre marchi."
+  ]
+ },
+ "team": {
+  "andritz": {
+   "k": "Riferimento",
+   "v": "Il modello del marchio monolitico: un nome disegnato apposta e nient'altro. Funziona perché è stato usato identico per anni, non perché sia spettacolare.",
+   "x": [
+    [
+     "Tipografo",
+     "La A e la N fuse e la i minuscola sono il dettaglio che lo rende unico; qualche giunzione (R, T) resta rigida."
+    ],
+    [
+     "Identità industriale",
+     "Un solo marchio su tutto il gruppo e le divisioni: è la prova che la disciplina vale più del disegno."
+    ],
+    [
+     "Digitale",
+     "Sette lettere non entrano in un quadrato e non esiste una forma breve: il punto scoperto è proprio la favicon."
+    ]
+   ],
+   "lez": "Un nome solo, disegnato una volta e usato sempre uguale, fa più di qualunque simbolo.",
+   "e": "Monolitico",
+   "w": 5,
+   "wv": "Monolitico come IBM, ma senza le sue righe o la sua notorietà né un dettaglio memorabile: rigore sì, icona no."
+  },
+  "premiertech": {
+   "k": "Riferimento",
+   "v": "Il marchio più completo tra i concorrenti diretti: un segno compatto che vive da solo e un nome ordinato. Corretto più che memorabile.",
+   "x": [
+    [
+     "Digitale",
+     "La P regge a 16 px, su casco e su ricamo: è esattamente lo strumento che manca a Massini."
+    ],
+    [
+     "Tipografo",
+     "Il grottesco del nome è pulito ma anonimo; la personalità sta tutta nella P."
+    ],
+    [
+     "Stratega",
+     "Una P geometrica è un tipo di segno frequente: distintivo nel settore, non nel mondo."
+    ]
+   ],
+   "lez": "Serve un segno compatto ricavato dal nome, pensato per i formati piccoli fin dall'inizio.",
+   "e": "Una lettera che basta",
+   "w": 4,
+   "wv": "La lettera singola funziona come l'iniziale di FedEx o McDonald's, ma senza un'idea nascosta che la renda unica."
+  },
+  "ima": {
+   "k": "Riferimento",
+   "v": "Una sigla corta e pesante con un blocco rosso tutto suo: uno dei marchi più riconoscibili del packaging italiano.",
+   "x": [
+    [
+     "Tipografo",
+     "Tre lettere pesanti in corsivo con una linea che le attraversa: semplice da ricordare e da disegnare a mano."
+    ],
+    [
+     "Prodotto",
+     "Nero con un solo accento rosso nel parallelogramma, regge anche a un colore per incisione e serigrafia; la linea sottile però si assottiglia sotto i 30 px."
+    ],
+    [
+     "Stratega",
+     "Il corsivo dinamico parla di velocità più che di precisione farmaceutica: il tono non è del tutto suo."
+    ]
+   ],
+   "lez": "Un gruppo con molte divisioni può reggersi su una sigla corta, se ha un dettaglio che nessun altro ha.",
+   "e": "Scattante",
+   "w": 4,
+   "wv": "Corto e scattante, ma il disegno non ha la sintesi dei loghi globali: si riconosce nel settore, non fuori."
+  },
+  "buhler": {
+   "k": "Riferimento",
+   "v": "Un marchio storico, a un colore, nato per la lamiera: riconoscibile in tutto il mondo della macinazione. Il suo limite è l'età della forma, non la forza.",
+   "x": [
+    [
+     "Tipografo",
+     "Corsivo pesante su misura con la Ü ben risolta: un lettering, non un font."
+    ],
+    [
+     "Digitale",
+     "Molto orizzontale: in un quadrato resta la mezzaluna, che da sola dice poco."
+    ],
+    [
+     "Prodotto",
+     "Funziona identico in bianco, nero o un colore: perfetto su macchina, meno sotto i 100 px dove la linea si perde."
+    ]
+   ],
+   "lez": "La durata conta: un marchio cambiato spesso non accumula riconoscibilità.",
+   "e": "Il classico della macinazione",
+   "w": 5,
+   "wv": "Classico e sobrio come un marchio europeo storico; gli manca il simbolo che rende Mercedes-Benz riconoscibile senza nome."
+  },
+  "payper": {
+   "k": "Solido",
+   "v": "La prova che un'azienda di taglia media può avere un marchio forte senza simbolo: un nome pesante, un rosso, tagli coerenti.",
+   "x": [
+    [
+     "Tipografo",
+     "I tagli a stencil sono applicati a tutte le lettere: è un sistema, non un vezzo."
+    ],
+    [
+     "Stratega",
+     "Lo stencil richiama la logistica e la spedizione più che la precisione della macchina."
+    ],
+    [
+     "Digitale",
+     "Manca un segno breve: per la favicon serve isolare la P, che nessuno ha fissato."
+    ]
+   ],
+   "lez": "Un nome forte a un colore basta, a patto che il dettaglio di disegno sia coerente ovunque.",
+   "e": "Tagliato con l'accetta",
+   "w": 4,
+   "wv": "Deciso nel settore, ma il disegno resta locale: niente che reggerebbe accanto a Nike o Apple."
+  },
+  "wenger": {
+   "k": "Riferimento",
+   "v": "Il marchio più moderno del confronto: il segno a croce di JBT Marel, un grottesco contemporaneo ben spaziato e un solo blu deciso. Il prezzo lo paga il nome Wenger, ridotto a descrittore.",
+   "x": [
+    [
+     "Tipografo",
+     "Grottesco attuale, spaziature curate, pesi ben scelti: il disegno più aggiornato tra i 45 loghi."
+    ],
+    [
+     "Digitale",
+     "Il segno a croce funziona da solo a 16 px: favicon, avatar e app senza adattamenti."
+    ],
+    [
+     "Stratega",
+     "Moderno oggi vuol dire anche più simile ai grandi gruppi tecnologici: il blu elettrico è la scelta di molti, e il nome storico Wenger perde peso."
+    ]
+   ],
+   "lez": "Un segno compatto, un carattere contemporaneo e un colore deciso bastano a far sembrare nuovo un gruppo: è il livello a cui puntare.",
+   "e": "Il più contemporaneo",
+   "w": 5,
+   "wv": "Disciplina tipografica da marchio tech, ma senza un segno iconico alla Apple o Nike: resta un bel wordmark."
+  },
+  "marchesini": {
+   "k": "Solido",
+   "v": "Un segno compatto e monocromo che è già un'icona, con un nome sotto del tutto ordinario.",
+   "x": [
+    [
+     "Digitale",
+     "Il cerchio rosso funziona da favicon e targa senza adattamenti."
+    ],
+    [
+     "Tipografo",
+     "La M scavata si legge anche come G; MARCHESINI GROUP è un maiuscolo standard senza disegno."
+    ],
+    [
+     "Identità industriale",
+     "Un solo rosso e una forma semplice: regge a lungo e firma bene un gruppo."
+    ]
+   ],
+   "lez": "Un segno a cerchio pieno è facile da usare ovunque, ma la lettera dentro deve leggersi senza dubbi.",
+   "e": "Un bollo rosso",
+   "w": 4,
+   "wv": "Il bollo rosso ha forza, ma la costruzione tipografica è sotto lo standard dei marchi globali."
+  },
+  "massini_mial": {
+   "k": "Solido",
+   "v": "Il marchio più solido del gruppo Massini: quattro lettere pesanti in arancio pieno. Lo indebolisce tutto ciò che gli sta attorno.",
+   "x": [
+    [
+     "Prodotto",
+     "Corto e pesante, si legge da lontano su un impianto e regge a un colore."
+    ],
+    [
+     "Tipografo",
+     "Nome, descrittore su tre righe e firma di gruppo sono tre registri diversi nello stesso blocco."
+    ],
+    [
+     "Stratega",
+     "L'arancio pieno lo stacca dal blu del settore mangimi: è un patrimonio da non disperdere."
+    ]
+   ],
+   "lez": "La forza è nel nome corto e nel colore pieno; il resto del blocco va alleggerito.",
+   "e": "Muscoloso, ma affollato",
+   "w": 3,
+   "wv": "Muscoloso ma affollato: tra i marchi mondiali sparirebbe per eccesso di elementi."
+  },
+  "haver": {
+   "k": "Solido",
+   "v": "Il segno più distintivo di tutto il confronto, ma pensato per la carta intestata più che per lo schermo.",
+   "x": [
+    [
+     "Stratega",
+     "Lo stemma racconta il mestiere d'origine (la rete metallica): unico e non copiabile."
+    ],
+    [
+     "Digitale",
+     "Troppi dettagli: sotto i 50 px è un tondo indistinto."
+    ],
+    [
+     "Tipografo",
+     "Slab serif maiuscolo solido e nome lungo con la &: tono più storico che tecnologico."
+    ]
+   ],
+   "lez": "Essere distintivi non basta: un segno deve reggere anche piccolo.",
+   "e": "Araldico",
+   "w": 4,
+   "wv": "Lo stemma è unico come pochi, ma troppo dettagliato: i marchi mondiali hanno semplificato gli stemmi da decenni."
+  },
+  "clextral": {
+   "k": "Nella norma",
+   "v": "Un'idea pertinente, l'ellisse con la X che richiama l'estrusore bivite, che però rompe la lettura del nome.",
+   "x": [
+    [
+     "Tipografo",
+     "La T attaccata alla X: a colpo d'occhio si legge «CLEX RAL»."
+    ],
+    [
+     "Stratega",
+     "Il segno dice il mestiere senza essere banale: è la parte migliore."
+    ],
+    [
+     "Prodotto",
+     "Petrolio scuro a un colore: funziona su acciaio e in bianco."
+    ]
+   ],
+   "lez": "Un dettaglio che racconta la macchina vale, purché non costi la leggibilità del nome.",
+   "e": "L'estrusore nel nome",
+   "w": 3,
+   "wv": "Corretto per il settore, ma senza un segno che regga da solo come quelli globali."
+  },
+  "famsun": {
+   "k": "Nella norma",
+   "v": "Robusto e semplice, a un colore, ma senza un dettaglio che lo renda davvero suo; e ora il gruppo ha due nomi da tenere insieme.",
+   "x": [
+    [
+     "Tipografo",
+     "Lettere arrotondate e amichevoli: più da beni di consumo che da impianti."
+    ],
+    [
+     "Stratega",
+     "Con FAMSCEND (2025) il gruppo affianca un secondo nome: un problema simile a quello di Massini."
+    ],
+    [
+     "Digitale",
+     "Nessun segno compatto per favicon e targhe."
+    ]
+   ],
+   "lez": "L'arancio pieno distingue, ma senza disegno proprio resta un nome colorato.",
+   "e": "Arancio e cordiale",
+   "w": 3,
+   "wv": "Cordiale e leggibile, ma generico rispetto ai riferimenti mondiali."
+  },
+  "coesia": {
+   "k": "Nella norma",
+   "v": "La o spezzata in due archi rossi è un'idea semplice e propria, dentro un nome grigio troppo morbido per l'industria.",
+   "x": [
+    [
+     "Identità industriale",
+     "Il segno si presta a firmare i marchi del gruppo: un sistema pensato."
+    ],
+    [
+     "Prodotto",
+     "Il grigio medio perde contrasto su foto e acciaio; a un colore la o perde la sua differenza."
+    ],
+    [
+     "Stratega",
+     "Lettere morbide e minuscole: tono da servizi più che da costruttore di macchine."
+    ]
+   ],
+   "lez": "Un dettaglio piccolo nel nome può bastare come segno di gruppo.",
+   "e": "Garbato",
+   "w": 4,
+   "wv": "Garbato ed essenziale, ma troppo morbido per stare accanto a IBM o Mercedes-Benz."
+  },
+  "ottevanger": {
+   "k": "Nella norma",
+   "v": "Radici forti e un nome che si legge da lontano, ma il simbolo è un'illustrazione, non un segno.",
+   "x": [
+    [
+     "Stratega",
+     "Il mulino con gli ingranaggi è legato alla storia dell'azienda: raro nel settore."
+    ],
+    [
+     "Digitale",
+     "Mulino, ingranaggi e «SINCE 1909» in un quadrato piccolo: sotto i 40 px è una macchia."
+    ],
+    [
+     "Tipografo",
+     "Simbolo illustrativo e lettering condensato sportivo non parlano la stessa lingua."
+    ]
+   ],
+   "lez": "Raccontare la storia nel simbolo funziona solo se la forma resta semplice.",
+   "e": "Il mulino in miniatura",
+   "w": 2,
+   "wv": "Il mulino disegnato è un'illustrazione, non un marchio di scala mondiale."
+  },
+  "statec": {
+   "k": "Nella norma",
+   "v": "Un simbolo che dice subito il mestiere, insacco e palletizzazione, appesantito da dettagli e payoff.",
+   "x": [
+    [
+     "Stratega",
+     "Sacco e piramide di punti: il concorrente diretto di MF TECNO comunica il prodotto meglio."
+    ],
+    [
+     "Digitale",
+     "I puntini si impastano sotto i 60 px; il riquadro arrotondato sembra un'icona di software."
+    ],
+    [
+     "Tipografo",
+     "STATEC BINDER in sans pulito ma generico; il payoff su una riga intera non si legge."
+    ]
+   ],
+   "lez": "Un segno che racconta il prodotto va disegnato per il formato più piccolo, non per il più grande.",
+   "e": "Il sacco in vetrina",
+   "w": 3,
+   "wv": "Il sacco nel logo è pertinente ma letterale: i grandi marchi astraggono."
+  },
+  "duravant": {
+   "k": "Nella norma",
+   "v": "Pulito e da grande gruppo, ma con un segno a barre visto molte volte e un sistema che non firma i propri marchi.",
+   "x": [
+    [
+     "Tipografo",
+     "Spaziature larghe e accurate; il nome sottile perde forza in piccolo e inciso."
+    ],
+    [
+     "Identità industriale",
+     "I marchi del gruppo mantengono loghi propri senza una firma comune visibile."
+    ],
+    [
+     "Stratega",
+     "La D a barre a gradini è un cliché da azienda tecnologica."
+    ]
+   ],
+   "lez": "Un gruppo che non firma i suoi marchi rinuncia al vantaggio di essere gruppo.",
+   "e": "Ordinato e già visto",
+   "w": 3,
+   "wv": "Ordinato e già visto: corretto, non memorabile."
+  },
+  "concetti": {
+   "k": "Nella norma",
+   "v": "Un logo industriale nella media: ordinato, leggibile, senza difetti gravi né idee proprie.",
+   "x": [
+    [
+     "Digitale",
+     "La C bianca e rossa funziona da sola come favicon."
+    ],
+    [
+     "Stratega",
+     "Il cerchio con la C è un segno molto diffuso: non distingue."
+    ],
+    [
+     "Prodotto",
+     "A un colore il gioco bianco-rosso della C si perde; il payoff sparisce sotto i 200 px."
+    ]
+   ],
+   "lez": "Essere corretti non basta a farsi ricordare: serve almeno un dettaglio proprio.",
+   "e": "Corretto, senza guizzi",
+   "w": 2,
+   "wv": "Corretto ma senza un elemento che lo faccia ricordare fuori dal settore."
+  },
+  "vanaarsen": {
+   "k": "Debole",
+   "v": "Restyling pulito, ma con il simbolo più usato nel settore mangimi: la spiga.",
+   "x": [
+    [
+     "Stratega",
+     "La spiga la usano decine di mulini e mangimifici: dice il settore, non l'azienda."
+    ],
+    [
+     "Tipografo",
+     "Van leggerissimo accanto ad Aarsen pesante: il nome sembra spezzato in due."
+    ],
+    [
+     "Identità industriale",
+     "Nel logo non c'è traccia del gruppo di appartenenza."
+    ]
+   ],
+   "lez": "Il simbolo di settore è la scorciatoia più comune e la meno distintiva.",
+   "e": "La solita spiga",
+   "w": 2,
+   "wv": "La spiga è il simbolo più usato del settore: zero distinzione su scala mondiale."
+  },
+  "coperion": {
+   "k": "Debole",
+   "v": "Ordinato ma generico: tolto l'arco azzurro resta un nome in un carattere standard, e l'arco sparisce appena il logo è piccolo.",
+   "x": [
+    [
+     "Tipografo",
+     "Minuscolo umanista leggibile e amichevole, senza disegno proprio."
+    ],
+    [
+     "Digitale",
+     "L'arco sottile e chiaro sparisce in piccolo e su fondo chiaro."
+    ],
+    [
+     "Stratega",
+     "L'arco suggerisce rotazione e trasporto: l'idea è giusta, la forma troppo debole per portarla."
+    ]
+   ],
+   "lez": "Un dettaglio sottile e chiaro non regge il peso di tutta l'identità.",
+   "e": "Un arco che svanisce",
+   "w": 3,
+   "wv": "L'arco che svanisce è un'idea debole rispetto alla chiarezza dei marchi globali."
+  },
+  "fragola": {
+   "k": "Debole",
+   "v": "Leggibile e ordinato, ma il simbolo a squadre colorate viene da un repertorio industriale degli anni Ottanta.",
+   "x": [
+    [
+     "Tipografo",
+     "FRAGOLA in bastoni chiari e ben spaziati, ma senza alcun disegno proprio."
+    ],
+    [
+     "Prodotto",
+     "Il segno vive di tre colori: a un colore le squadre si confondono."
+    ],
+    [
+     "Stratega",
+     "Squadre e quadratino sono un segno da manuale: non dicono nulla dell'azienda."
+    ]
+   ],
+   "lez": "Un segno pensato a tre colori non regge sulla macchina.",
+   "e": "Da catalogo anni Ottanta",
+   "w": 2,
+   "wv": "Stile da catalogo datato, lontano dagli standard attuali."
+  },
+  "umbra": {
+   "k": "Debole",
+   "v": "Monogramma corretto ma poco distintivo, debole proprio nei formati in cui un monogramma dovrebbe servire.",
+   "x": [
+    [
+     "Digitale",
+     "Le linee doppie si impastano sotto i 40 px."
+    ],
+    [
+     "Prodotto",
+     "A un colore U e P sovrapposte si confondono e non si incidono bene."
+    ],
+    [
+     "Tipografo",
+     "Il nome in sans blu è leggibile e cordiale; il claim in tre parole allunga il logo."
+    ]
+   ],
+   "lez": "Un monogramma che non regge piccolo perde la sua ragione d'essere.",
+   "e": "Righe che si impastano",
+   "w": 2,
+   "wv": "Righe che si impastano: in piccolo non si legge."
+  },
+  "massini_mftecno": {
+   "k": "Debole",
+   "v": "Il marchio più debole del gruppo Massini, proprio nel packaging dove i concorrenti diretti hanno marchi migliori.",
+   "x": [
+    [
+     "Tipografo",
+     "M e F fuse in una forma confusa; TECNO in un carattere largo, terza famiglia di lettere nel gruppo."
+    ],
+    [
+     "Prodotto",
+     "Il blu pieno funziona a un colore; PACKAGING SYSTEMS in grigio-blu chiaro perde contrasto."
+    ],
+    [
+     "Identità industriale",
+     "Stessa struttura di MIAL: l'architettura è coerente anche se il disegno no."
+    ]
+   ],
+   "lez": "Nel packaging il confronto è con Premier Tech, Payper e Statec Binder: oggi MF TECNO sta sotto.",
+   "e": "Anni Duemila",
+   "w": 2,
+   "wv": "Disegno anni Duemila: lontano dagli standard attuali dei marchi globali."
+  },
+  "massini": {
+   "k": "Debole",
+   "v": "Un wordmark corretto che vive tutto del gradiente: tolto il colore resta un sans geometrico come tanti, e manca un segno compatto.",
+   "x": [
+    [
+     "Prodotto",
+     "Su targa incisa, ricamo o vernice il gradiente non esiste: resta un nome anonimo."
+    ],
+    [
+     "Digitale",
+     "Nessun segno da usare a 16 px: favicon, avatar e icone restano scoperti."
+    ],
+    [
+     "Tipografo",
+     "Lettere geometriche pulite e INDUSTRIES leggero sotto: gerarchia chiara, disegno generico."
+    ]
+   ],
+   "lez": "Il marchio di gruppo è oggi il più fragile dei tre, mentre dovrebbe essere il più forte.",
+   "e": "Appeso al gradiente",
+   "w": 2,
+   "wv": "Vive del gradiente: tolto il colore non resta nulla che regga il confronto con i grandi."
+  },
+  "paglierani": {
+   "k": "Debole",
+   "v": "Un simbolo a pallet riconoscibile dentro un insieme che non si tiene: tre parti, tre stili, e un file che si sgrana.",
+   "x": [
+    [
+     "Tipografo",
+     "Simbolo blu, nome rosso condensato, payoff grigio sottile: tre registri diversi."
+    ],
+    [
+     "Prodotto",
+     "Il file pubblicato è un raster piccolo: in alta risoluzione non è utilizzabile."
+    ],
+    [
+     "Stratega",
+     "La P a forma di pallet racconta il prodotto: l'idea c'è, il sistema no."
+    ]
+   ],
+   "lez": "Un'idea buona non salva un logo i cui pezzi non parlano la stessa lingua.",
+   "e": "Tre voci stonate",
+   "w": 2,
+   "wv": "Tre registri diversi: nessuna unità di marchio."
+  },
+  "cablevey": {
+   "k": "Da rifare",
+   "v": "Un badge da anni Duemila, con smussi, ombre e tre colori: non regge a un colore e non si può incidere.",
+   "x": [
+    [
+     "Prodotto",
+     "Smussi, riflessi e ombre: impossibile da incidere, ricamare o stampare a un colore."
+    ],
+    [
+     "Tipografo",
+     "Corsivo bianco con contorno e verde acceso: tre linguaggi insieme."
+    ],
+    [
+     "Stratega",
+     "CONVEYORS dentro dischi richiama il prodotto: l'idea è giusta, la forma è datata."
+    ]
+   ],
+   "lez": "Gli effetti (ombre, riflessi, gradienti) invecchiano per primi.",
+   "e": "Lucido come un badge del 2005",
+   "w": 1,
+   "wv": "Effetto lucido da badge: fuori standard."
+  },
+  "technipes": {
+   "k": "Da rifare",
+   "v": "Il logo più datato del confronto: lettere con contorno, righe di velocità e bandierina, disponibile solo come immagine povera.",
+   "x": [
+    [
+     "Tipografo",
+     "Lettere bianche con contorno sottile: in piccolo il nome sparisce."
+    ],
+    [
+     "Prodotto",
+     "Righe e bandiera sono impossibili da incidere; manca un file vettoriale per stampa e targa."
+    ],
+    [
+     "Stratega",
+     "La bandierina dice la provenienza, ma il resto comunica un'azienda ferma."
+    ]
+   ],
+   "lez": "Senza un file vettoriale pulito un marchio non è nemmeno utilizzabile.",
+   "e": "Fermo nel tempo",
+   "w": 1,
+   "wv": "Fermo nel tempo: lontanissimo dai riferimenti attuali."
+  },
+  "tavil": {
+   "k": "Solido",
+   "v": "Un nome corto e muscoloso, un segno grafico suo: il tipo di marchio che sta bene inciso su un pallettizzatore.",
+   "x": [
+    [
+     "Tipografo",
+     "Maiuscole larghe e serrate, spaziatura curata; la V e la A sono ben bilanciate."
+    ],
+    [
+     "Identità industriale",
+     "Simbolo e nome si possono separare: il rombo può marcare macchine e ricambi."
+    ],
+    [
+     "Digitale",
+     "Il rombo rigato in piccolo diventa una macchia rossa: serve una versione piena."
+    ]
+   ],
+   "lez": "Un nome corto in maiuscolo pesante e un simbolo separabile bastano a sembrare un costruttore serio.",
+   "e": "Industriale e deciso",
+   "w": 4,
+   "wv": "Robusto e leggibile come IBM, ma il rombo rigato non ha la forza di un'icona mondiale."
+  },
+  "ulma": {
+   "k": "Solido",
+   "v": "Pochissimi elementi, tutti utili: il nome breve fa metà del lavoro, lo scudo rosso fa l'altra metà.",
+   "x": [
+    [
+     "Tipografo",
+     "Il sans del nome è corretto ma anonimo: la personalità sta tutta nella U."
+    ],
+    [
+     "Identità industriale",
+     "Il marchio è quello del gruppo cooperativo: un solo segno su tante divisioni."
+    ],
+    [
+     "Digitale",
+     "La U rossa è già un'icona perfetta per app e favicon."
+    ]
+   ],
+   "lez": "Un nome corto e un segno che vive da solo valgono più di un logo ricco.",
+   "e": "Corto e netto",
+   "w": 4,
+   "wv": "La U rossa è vicina alla logica di un'icona globale; il sans generico del nome la frena."
+  },
+  "bpa": {
+   "k": "Solido",
+   "v": "Moderno e pulito, ma dice tre cose insieme: simbolo, sigla e nome per esteso.",
+   "x": [
+    [
+     "Tipografo",
+     "Le minuscole arrotondate sono curate; il nome esteso è troppo piccolo per reggere."
+    ],
+    [
+     "Identità industriale",
+     "La sigla bpa è debole come nome: senza la riga sopra non si sa chi sia."
+    ],
+    [
+     "Digitale",
+     "Il simbolo a pieghe da solo è un buon avatar."
+    ]
+   ],
+   "lez": "Se la sigla non basta a farsi capire, il problema è il nome, non il logo.",
+   "e": "Fresco ma doppio",
+   "w": 4,
+   "wv": "Fresco, ma dice tre cose insieme; i loghi mondiali ne dicono una."
+  },
+  "schrage": {
+   "k": "Nella norma",
+   "v": "Ha un carattere suo, ma sembra più il marchio di un prodotto alimentare che di un trasportatore.",
+   "x": [
+    [
+     "Tipografo",
+     "Serif pesante e compatto, leggibile; contrasto alto tra pieni e filetti."
+    ],
+    [
+     "Identità industriale",
+     "Un solo marchio, nessun sotto-marchio: semplice da gestire."
+    ],
+    [
+     "Digitale",
+     "La S iniziale non regge da sola come icona."
+    ]
+   ],
+   "lez": "Un carattere insolito fa distinguere, ma deve parlare il linguaggio del settore.",
+   "e": "Rosso di bottega",
+   "w": 3,
+   "wv": "Ha carattere, ma il serif da etichetta e il descrittore lo tengono in scala locale."
+  },
+  "cama": {
+   "k": "Nella norma",
+   "v": "Disegnato apposta e coraggioso, ma il tratto doppio e la barra lo appesantiscono.",
+   "x": [
+    [
+     "Tipografo",
+     "Le curve sono costruite bene; il tratto doppio chiede dimensioni grandi."
+    ],
+    [
+     "Identità industriale",
+     "La barra GROUP segnala il gruppo ma non i marchi che contiene."
+    ],
+    [
+     "Digitale",
+     "In favicon si legge solo una macchia nera."
+    ]
+   ],
+   "lez": "Un disegno originale vale, ma deve reggere anche a 16 px.",
+   "e": "Retrò grafico",
+   "w": 3,
+   "wv": "Disegno originale, ma il tratto doppio lo tiene lontano dalla pulizia dei marchi globali."
+  },
+  "mad": {
+   "k": "Da rifare",
+   "v": "Somma di elementi presi in prestito: globo, bandiera, freccia, descrittore. Nessuno è suo.",
+   "x": [
+    [
+     "Tipografo",
+     "Il grassetto del nome è un font di sistema, senza cura delle spaziature."
+    ],
+    [
+     "Identità industriale",
+     "Il globo con la freccia è usato da centinaia di aziende di logistica."
+    ],
+    [
+     "Digitale",
+     "In piccolo resta solo il globo, che non dice nulla."
+    ]
+   ],
+   "lez": "Ogni elemento aggiunto per spiegare toglie identità.",
+   "e": "Clipart tricolore",
+   "w": 1,
+   "wv": "Clipart e tricolore: nessun elemento da marchio di scala mondiale."
+  },
+  "mespack": {
+   "k": "Solido",
+   "v": "Moderno, pulito, legato al gruppo senza perdere il proprio nome: un buon esempio di marchio dentro un gruppo.",
+   "x": [
+    [
+     "Tipografo",
+     "Grassetto geometrico ben spaziato; le minuscole sono amichevoli senza essere molli."
+    ],
+    [
+     "Identità industriale",
+     "«A Duravant company» è il modo giusto di firmare un marchio acquisito."
+    ],
+    [
+     "Digitale",
+     "Senza un segno breve la favicon diventa una scritta illeggibile."
+    ]
+   ],
+   "lez": "Un marchio acquisito può tenere il suo nome e firmarsi col gruppo in una riga sola.",
+   "e": "Netto e bicolore",
+   "w": 4,
+   "wv": "Pulito e moderno, ma senza segno breve: tra i grandi marchi sembrerebbe una scritta, non un marchio."
+  },
+  "meurer": {
+   "k": "Solido",
+   "v": "Due elementi, tutti e due chiari: un nome pesante e un anello. Funziona, senza sorprendere.",
+   "x": [
+    [
+     "Tipografo",
+     "Maiuscole squadrate un po' generiche, spaziatura regolare."
+    ],
+    [
+     "Identità industriale",
+     "Un marchio nel gruppo ITW che non mostra il gruppo: scelta legittima ma da sapere."
+    ],
+    [
+     "Digitale",
+     "L'anello grigio è un'icona pronta."
+    ]
+   ],
+   "lez": "Un segno geometrico semplice accanto al nome dà già una favicon.",
+   "e": "Rosso e tondo",
+   "w": 4,
+   "wv": "L'anello è una buona idea geometrica, ma il nome è in un font di serie."
+  },
+  "miele": {
+   "k": "Debole",
+   "v": "Il logo pubblico è quello di Selematic: chi cerca Miele non trova un segno che lo riconosca.",
+   "x": [
+    [
+     "Tipografo",
+     "Minuscole arrotondate corrette; GROUP in piccolo non si legge."
+    ],
+    [
+     "Identità industriale",
+     "Quando il gruppo copre il marchio, il cliente storico perde il riferimento."
+    ],
+    [
+     "Digitale",
+     "L'ovale con la scritta non regge come favicon."
+    ]
+   ],
+   "lez": "Un marchio acquisito deve restare riconoscibile, anche se firmato dal gruppo.",
+   "e": "Firmato dal gruppo",
+   "w": 2,
+   "wv": "Il nome del costruttore non compare: lontano da qualsiasi standard di marchio forte."
+  },
+  "mpe": {
+   "k": "Da rifare",
+   "v": "Sotto l'effetto metallico c'è un'idea di lettering, ma l'effetto la nasconde e la data.",
+   "x": [
+    [
+     "Tipografo",
+     "Le lettere a moduli funzionerebbero piatte; il cromo cancella i contorni."
+    ],
+    [
+     "Identità industriale",
+     "Un logo che non si può incidere su una macchina non fa il suo lavoro."
+    ],
+    [
+     "Digitale",
+     "Su schermo il gradiente cromato appare sporco."
+    ]
+   ],
+   "lez": "Gli effetti di superficie invecchiano prima del disegno.",
+   "e": "Cromato anni Novanta",
+   "w": 1,
+   "wv": "L'effetto cromato è l'opposto di ciò che fanno oggi i grandi marchi, che sono piatti."
+  },
+  "newtecbag": {
+   "k": "Solido",
+   "v": "Il simbolo dice esattamente cosa fanno: sacchi messi in pila. Sobrio e coerente.",
+   "x": [
+    [
+     "Tipografo",
+     "Maiuscole compatte ben allineate al simbolo."
+    ],
+    [
+     "Identità industriale",
+     "Il segno racconta il prodotto senza descrittore."
+    ],
+    [
+     "Digitale",
+     "Il blocco quadrato si adatta bene agli avatar social."
+    ]
+   ],
+   "lez": "Un simbolo che mostra il prodotto in modo astratto dispensa dal descrittore.",
+   "e": "Sacchi impilati",
+   "w": 4,
+   "wv": "Il simbolo racconta il prodotto, ma su tre righe è lontano dalla sintesi dei grandi."
+  },
+  "pfm": {
+   "k": "Nella norma",
+   "v": "Un monogramma con carattere, un po' datato ma solido.",
+   "x": [
+    [
+     "Tipografo",
+     "Lettere fuse ben costruite; la p e la f si toccano con naturalezza."
+    ],
+    [
+     "Identità industriale",
+     "Il monogramma funziona come marchio su tutte le macchine del gruppo."
+    ],
+    [
+     "Digitale",
+     "pfm da solo è già un'icona."
+    ]
+   ],
+   "lez": "Un monogramma pesante dura più di un simbolo alla moda.",
+   "e": "Legato e pesante",
+   "w": 3,
+   "wv": "Monogramma solido ma datato; i grandi monogrammi sono più semplici."
+  },
+  "ricciarelli": {
+   "k": "Debole",
+   "v": "Un nome storico scritto in un carattere fragile: largo, sottile e con una barra sotto.",
+   "x": [
+    [
+     "Tipografo",
+     "Il sans condensato sottile perde forza sotto i 100 px."
+    ],
+    [
+     "Identità industriale",
+     "Undici lettere senza simbolo: difficile da usare sulle macchine piccole."
+    ],
+    [
+     "Digitale",
+     "Nessuna favicon possibile."
+    ]
+   ],
+   "lez": "Più il nome è lungo, più serve un segno breve.",
+   "e": "Lungo e sottile",
+   "w": 2,
+   "wv": "Nome lungo e sottile con barra: non regge il confronto in piccolo."
+  },
+  "rovema": {
+   "k": "Riferimento",
+   "v": "Un nome forte, un simbolo separabile, un colore: tutto quello che serve e niente di più.",
+   "x": [
+    [
+     "Tipografo",
+     "Corsivo largo ben disegnato, spaziatura serrata."
+    ],
+    [
+     "Identità industriale",
+     "Rosso pieno, facile da applicare su lamiera e documenti."
+    ],
+    [
+     "Digitale",
+     "I due blocchi rossi sono un'icona pronta."
+    ]
+   ],
+   "lez": "Un colore solo e un segno separabile rendono il marchio facile da usare ovunque.",
+   "e": "Corsivo in corsa",
+   "w": 4,
+   "wv": "Il segno a blocchi è separabile come la stella Mercedes-Benz, ma il corsivo pesante lo lega agli anni Novanta."
+  },
+  "schubert": {
+   "k": "Riferimento",
+   "v": "Il marchio più vicino al linguaggio dei prodotti tecnologici: poco, ben fatto, calmo.",
+   "x": [
+    [
+     "Tipografo",
+     "Maiuscole regolari ben spaziate, pesi equilibrati."
+    ],
+    [
+     "Identità industriale",
+     "Il gruppo usa lo stesso segno per tutte le società: sistema coerente."
+    ],
+    [
+     "Digitale",
+     "Il simbolo azzurro funziona benissimo come favicon."
+    ]
+   ],
+   "lez": "Sobrietà e un simbolo semplice comunicano fascia alta meglio di qualunque effetto.",
+   "e": "Tecnico e sobrio",
+   "w": 5,
+   "wv": "Il più vicino al linguaggio di IBM: sobrio e tecnico, ma il simbolo è astratto e intercambiabile."
+  },
+  "theegarten": {
+   "k": "Debole",
+   "v": "Il logo è una frase: nome, sigla e slogan. Si legge, ma non si ricorda come immagine.",
+   "x": [
+    [
+     "Tipografo",
+     "Condensato verde ben fatto; il payoff in grigio sottile cambia registro."
+    ],
+    [
+     "Identità industriale",
+     "Il doppio nome (Theegarten e Pactec) non è risolto graficamente."
+    ],
+    [
+     "Digitale",
+     "Impossibile ridurlo sotto i 120 px."
+    ]
+   ],
+   "lez": "Il payoff non va dentro il logo.",
+   "e": "Tutto scritto",
+   "w": 2,
+   "wv": "Un logo fatto di testo: i marchi mondiali vivono di un segno."
+  },
+  "somic": {
+   "k": "Nella norma",
+   "v": "Corto e solido, ma il payoff sotto e il carattere generico lo lasciano nella media.",
+   "x": [
+    [
+     "Tipografo",
+     "Minuscole pesanti un po' standard; la m è il carattere più riuscito."
+    ],
+    [
+     "Identità industriale",
+     "Un solo nome, un solo colore: facile da gestire."
+    ],
+    [
+     "Digitale",
+     "La s o la m potrebbero diventare icona, ma non è stato fatto."
+    ]
+   ],
+   "lez": "Il payoff toglie spazio al nome nei formati piccoli.",
+   "e": "Rosso e compatto",
+   "w": 3,
+   "wv": "Corto e rosso, ma con payoff e font standard."
+  },
+  "tecnopack": {
+   "k": "Debole",
+   "v": "Un nome generico in un carattere datato: si legge ma non si distingue.",
+   "x": [
+    [
+     "Tipografo",
+     "Il carattere a moduli è un font di sistema riconoscibile e datato."
+    ],
+    [
+     "Identità industriale",
+     "Un nome descrittivo è difficile da proteggere e ricordare."
+    ],
+    [
+     "Digitale",
+     "Nessuna icona possibile."
+    ]
+   ],
+   "lez": "Un nome generico ha ancora più bisogno di un disegno originale.",
+   "e": "Da tastierino",
+   "w": 1,
+   "wv": "Nome generico in un font datato: fuori scala rispetto ai riferimenti."
+  },
+  "tiberpack": {
+   "k": "Debole",
+   "v": "Un wordmark corretto con due aggiunte che non appartengono al mestiere: la foglia e il payoff corsivo.",
+   "x": [
+    [
+     "Tipografo",
+     "Maiuscole condensate ben spaziate; il corsivo sotto stona."
+    ],
+    [
+     "Identità industriale",
+     "La foglia suggerisce sostenibilità ma non è supportata altrove."
+    ],
+    [
+     "Digitale",
+     "Senza payoff funzionerebbe come wordmark su una riga."
+    ]
+   ],
+   "lez": "Un ornamento non è un simbolo.",
+   "e": "Foglia in prestito",
+   "w": 2,
+   "wv": "Foglia e payoff aggiunti: l'opposto della sintesi dei grandi marchi."
+  },
+  "tmg": {
+   "k": "Debole",
+   "v": "Il simbolo è compatto, ma il nome è così piccolo che il marchio non si legge.",
+   "x": [
+    [
+     "Tipografo",
+     "Lettere spaziate e minuscole dentro il segno: non c'è un wordmark."
+    ],
+    [
+     "Identità industriale",
+     "Senza nome leggibile il marchio non si ricorda."
+    ],
+    [
+     "Digitale",
+     "Il simbolo funziona come icona, è il resto che manca."
+    ]
+   ],
+   "lez": "Un simbolo senza nome leggibile chiede al cliente di indovinare chi sei.",
+   "e": "Il nome nascosto",
+   "w": 2,
+   "wv": "Il nome è nascosto nel simbolo: un marchio globale si legge al primo colpo."
+  },
+  "zhengchang": {
+   "k": "Nella norma",
+   "e": "Pulito ma comune",
+   "v": "Un logo ordinato, con un segno usabile come icona, ma che non dice nulla di suo sul settore.",
+   "x": [
+    [
+     "Tipografo",
+     "Bastone pieno corretto, senza un dettaglio che lo renda proprio."
+    ],
+    [
+     "Identità industriale",
+     "Il segno ad archi funziona in targa e come icona."
+    ],
+    [
+     "Stratega di marca",
+     "Nome e segno parlano a mercati diversi senza una storia comune."
+    ]
+   ],
+   "lez": "Un segno compatto usabile da solo è la prima cosa che serve su macchine e favicon.",
+   "w": 3,
+   "wv": "Corretto, ma lontano dai marchi mondiali per carattere e semplicità."
+  },
+  "boshi": {
+   "k": "Nella norma",
+   "e": "Il nome che cambia",
+   "v": "Il wordmark si legge, ma emblema rigato e nome diverso dalla società indeboliscono il marchio.",
+   "x": [
+    [
+     "Identità industriale",
+     "BOSHIAC accanto a Harbin Boshi: due nomi per una società."
+    ],
+    [
+     "Designer digitale",
+     "Le righe dell'emblema non tengono a dimensioni piccole."
+    ],
+    [
+     "Designer di prodotto",
+     "Su targa incisa il bicolore perde la divisione."
+    ]
+   ],
+   "lez": "Un nome solo, uguale ovunque, vale più di un emblema elaborato.",
+   "w": 2,
+   "wv": "Lontano dai riferimenti mondiali: troppi elementi e un nome non allineato."
+  },
+  "huida": {
+   "k": "Debole",
+   "e": "Pensato per la Cina",
+   "v": "Logo costruito per il mercato interno: all'estero il nome leggibile è troppo piccolo.",
+   "x": [
+    [
+     "Tipografo",
+     "Il nome latino in piccolo non regge accanto ai caratteri cinesi."
+    ],
+    [
+     "Stratega di marca",
+     "La foglia porta il marchio verso l'agricoltura, non verso le macchine."
+    ],
+    [
+     "Identità industriale",
+     "Troppi elementi per una targa o un ricamo."
+    ]
+   ],
+   "lez": "Chi esporta deve far leggere il nome nella lingua del cliente, al primo sguardo.",
+   "w": 2,
+   "wv": "Lontano dai marchi mondiali: troppi elementi e nome poco leggibile fuori dalla Cina."
+  }
+ },
+ "teamBy": "Lettura di un team di esperti di marchi con cinque mestieri (tipografo, designer di identità industriale, designer di prodotto, designer digitale, stratega di marca). Le voci sono ruoli simulati, non persone o studi reali.",
+ "top": [
+  "Apple",
+  "Nike",
+  "Coca-Cola",
+  "McDonald's",
+  "Google",
+  "Mercedes-Benz",
+  "FedEx",
+  "Starbucks",
+  "Disney",
+  "IBM"
+ ],
+ "topSrc": "https://celerart.com/blog/the-10-greatest-logos-of-all-time-and-why-they-work-so-well",
+ "mondoNota": "23/11/2026: scala Mondo resa severa come per siti e LinkedIn: 10 i migliori al mondo, 8 i migliori industriali, 6 eccellente per un costruttore di macchine, 4 corretto ma ordinario, 3 datato; nessun logo del settore sopra 5. I voti 6 sono scesi a 5 e i 5 a 4.",
+ "classifica": [
+  [
+   1,
+   "wenger",
+   "Wenger"
+  ],
+  [
+   2,
+   "andritz",
+   "Andritz"
+  ],
+  [
+   3,
+   "buhler",
+   "Bühler"
+  ],
+  [
+   4,
+   "ima",
+   "IMA"
+  ],
+  [
+   5,
+   "rovema",
+   "Rovema"
+  ],
+  [
+   6,
+   "schubert",
+   "Schubert"
+  ],
+  [
+   7,
+   "premiertech",
+   "Premier Tech"
+  ],
+  [
+   8,
+   "tavil",
+   "Tavil"
+  ],
+  [
+   9,
+   "ulma",
+   "ULMA Packaging"
+  ],
+  [
+   10,
+   "payper",
+   "Payper"
+  ],
+  [
+   11,
+   "mespack",
+   "Mespack"
+  ],
+  [
+   12,
+   "marchesini",
+   "Marchesini Group"
+  ],
+  [
+   13,
+   "bpa",
+   "BPA (BluePrint Automation)"
+  ],
+  [
+   14,
+   "meurer",
+   "Meurer"
+  ],
+  [
+   15,
+   "newtecbag",
+   "Newtec Bag Palletizing"
+  ],
+  [
+   16,
+   "massini_mial",
+   "MIAL"
+  ],
+  [
+   17,
+   "clextral",
+   "Clextral"
+  ],
+  [
+   18,
+   "coesia",
+   "Coesia"
+  ],
+  [
+   19,
+   "haver",
+   "Haver & Boecker"
+  ],
+  [
+   20,
+   "cama",
+   "CAMA Group"
+  ],
+  [
+   21,
+   "schrage",
+   "Schrage"
+  ],
+  [
+   22,
+   "pfm",
+   "PFM"
+  ],
+  [
+   23,
+   "zhengchang",
+   "Zhengchang (ZCME)"
+  ],
+  [
+   24,
+   "famsun",
+   "Famsun"
+  ],
+  [
+   25,
+   "duravant",
+   "Duravant (nVenia, Hamer, Fischbein)"
+  ],
+  [
+   26,
+   "somic",
+   "SOMIC"
+  ],
+  [
+   27,
+   "statec",
+   "Statec Binder"
+  ],
+  [
+   28,
+   "coperion",
+   "Coperion"
+  ],
+  [
+   29,
+   "concetti",
+   "Concetti"
+  ],
+  [
+   30,
+   "ottevanger",
+   "Ottevanger"
+  ],
+  [
+   31,
+   "miele",
+   "Miele Packaging"
+  ],
+  [
+   32,
+   "tiberpack",
+   "Tiber Pack"
+  ],
+  [
+   33,
+   "fragola",
+   "Fragola"
+  ],
+  [
+   34,
+   "ricciarelli",
+   "Ricciarelli"
+  ],
+  [
+   35,
+   "theegarten",
+   "Theegarten-Pactec"
+  ],
+  [
+   36,
+   "tmg",
+   "TMG Impianti"
+  ],
+  [
+   37,
+   "boshi",
+   "Harbin Boshi"
+  ],
+  [
+   38,
+   "vanaarsen",
+   "Van Aarsen (Triott)"
+  ],
+  [
+   39,
+   "massini",
+   "Massini"
+  ],
+  [
+   40,
+   "massini_mftecno",
+   "MF TECNO"
+  ],
+  [
+   41,
+   "umbra",
+   "Umbra Packaging"
+  ],
+  [
+   42,
+   "tecnopack",
+   "Tecno Pack"
+  ],
+  [
+   43,
+   "paglierani",
+   "Paglierani"
+  ],
+  [
+   44,
+   "huida",
+   "Hefei Huida"
+  ],
+  [
+   45,
+   "mpe",
+   "Modern Process Equipment"
+  ],
+  [
+   46,
+   "mad",
+   "MAD Automation"
+  ],
+  [
+   47,
+   "cablevey",
+   "Cablevey"
+  ],
+  [
+   48,
+   "technipes",
+   "Technipes"
+  ]
+ ]
+}

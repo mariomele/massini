@@ -1,0 +1,693 @@
+{
+ "at": "2026-11-22",
+ "crit": [
+  "Chiavi in mano",
+  "Impianti mangimi",
+  "Impianti pet food",
+  "Estrusione",
+  "Trasporto sfusi",
+  "Packaging fine linea",
+  "Prezzo competitivo",
+  "Su misura",
+  "Tempi di consegna",
+  "Presenza globale",
+  "Notorietà brand",
+  "R&D e innovazione",
+  "Assistenza e remoto"
+ ],
+ "est": [
+  6,
+  7,
+  8,
+  10,
+  12
+ ],
+ "az": {
+  "ima": {
+   "msg": [
+    [
+     "Efficienza e costi",
+     33
+    ],
+    [
+     "Automazione e digitale",
+     33
+    ],
+    [
+     "Clienti e impianti installati",
+     33
+    ]
+   ],
+   "tech": {
+    "l": "Medio",
+    "sh": 33,
+    "t": [
+     "Automazione",
+     "Intelligenza artificiale",
+     "Robotica"
+    ]
+   },
+   "ads": {
+    "act": 40,
+    "n": 200
+   }
+  },
+  "coesia": {
+   "msg": [
+    [
+     "Efficienza e costi",
+     36
+    ],
+    [
+     "Automazione e digitale",
+     36
+    ],
+    [
+     "Assistenza e presenza locale",
+     27
+    ]
+   ],
+   "tech": {
+    "l": "Medio",
+    "sh": 27,
+    "t": [
+     "Automazione"
+    ]
+   },
+   "ads": {
+    "act": 23,
+    "n": 34
+   }
+  },
+  "payper": {
+   "msg": [
+    [
+     "Automazione e digitale",
+     50
+    ],
+    [
+     "Esperienza e storia",
+     50
+    ],
+    [
+     "Efficienza e costi",
+     38
+    ]
+   ],
+   "tech": {
+    "l": "Alto",
+    "sh": 50,
+    "t": [
+     "Automazione",
+     "Visione e ispezione",
+     "Software e digitale"
+    ]
+   },
+   "ads": {
+    "act": 0,
+    "n": null
+   },
+   "voci": {
+    "media": 4.27,
+    "tot": 22,
+    "neg": [
+     "servizio",
+     "attesa"
+    ]
+   }
+  },
+  "statec": {
+   "msg": [
+    [
+     "Automazione e digitale",
+     23
+    ],
+    [
+     "Clienti e impianti installati",
+     23
+    ],
+    [
+     "Fiere ed eventi",
+     15
+    ]
+   ],
+   "tech": {
+    "l": "Medio",
+    "sh": 31,
+    "t": [
+     "Automazione",
+     "Software e digitale"
+    ]
+   },
+   "ads": {
+    "act": 40,
+    "n": 300
+   },
+   "voci": {
+    "media": 4.7,
+    "tot": 23,
+    "neg": []
+   }
+  },
+  "coperion": {
+   "msg": [
+    [
+     "Qualità e precisione",
+     55
+    ],
+    [
+     "Efficienza e costi",
+     36
+    ],
+    [
+     "Sostenibilità ed energia",
+     36
+    ]
+   ],
+   "tech": {
+    "l": "Basso",
+    "sh": 9,
+    "t": [
+     "Automazione"
+    ]
+   },
+   "ads": {
+    "act": 21,
+    "n": 61
+   }
+  },
+  "wenger": {
+   "msg": [
+    [
+     "Efficienza e costi",
+     43
+    ],
+    [
+     "Velocità e capacità",
+     29
+    ],
+    [
+     "Assistenza e presenza locale",
+     29
+    ]
+   ],
+   "tech": {
+    "l": "Medio",
+    "sh": 29,
+    "t": [
+     "Connessione e remoto",
+     "Automazione"
+    ]
+   },
+   "ads": {
+    "act": 0,
+    "n": null
+   },
+   "voci": {
+    "media": 4.89,
+    "tot": 9,
+    "neg": []
+   }
+  },
+  "buhler": {
+   "msg": [
+    [
+     "Qualità e precisione",
+     50
+    ],
+    [
+     "Sostenibilità ed energia",
+     50
+    ],
+    [
+     "Assistenza e presenza locale",
+     40
+    ]
+   ],
+   "tech": {
+    "l": "Alto",
+    "sh": 50,
+    "t": [
+     "Visione e ispezione",
+     "Intelligenza artificiale",
+     "Software e digitale"
+    ]
+   },
+   "ads": {
+    "act": 31,
+    "n": 200
+   }
+  },
+  "massini": {
+   "msg": [
+    [
+     "Su misura e flessibilità",
+     38
+    ],
+    [
+     "Efficienza e costi",
+     35
+    ],
+    [
+     "Qualità e precisione",
+     27
+    ]
+   ],
+   "tech": {
+    "l": "Basso",
+    "sh": 19,
+    "t": [
+     "Automazione",
+     "Visione e ispezione"
+    ]
+   },
+   "ads": {
+    "act": 4,
+    "n": 37
+   }
+  },
+  "premiertech": {
+   "msg": [
+    [
+     "Fiere ed eventi",
+     78
+    ],
+    [
+     "Automazione e digitale",
+     67
+    ],
+    [
+     "Su misura e flessibilità",
+     56
+    ]
+   ],
+   "tech": {
+    "l": "Medio",
+    "sh": 67,
+    "t": [
+     "Automazione",
+     "Visione e ispezione"
+    ]
+   },
+   "ads": {
+    "act": 0,
+    "n": 1
+   },
+   "voci": {
+    "media": 2.52,
+    "tot": 66,
+    "neg": [
+     "servizio",
+     "prezzo"
+    ]
+   }
+  },
+  "ottevanger": {
+   "msg": [
+    [
+     "Clienti e impianti installati",
+     50
+    ],
+    [
+     "Fiere ed eventi",
+     50
+    ],
+    [
+     "Su misura e flessibilità",
+     40
+    ]
+   ],
+   "tech": {
+    "l": "Basso",
+    "sh": 20,
+    "t": [
+     "Automazione"
+    ]
+   },
+   "ads": {
+    "act": 0,
+    "n": 37
+   },
+   "voci": {
+    "media": 3.67,
+    "tot": 6,
+    "neg": [
+     "provenienza"
+    ]
+   }
+  },
+  "concetti": {
+   "msg": [
+    [
+     "Automazione e digitale",
+     40
+    ],
+    [
+     "Qualità e precisione",
+     40
+    ],
+    [
+     "Sostenibilità ed energia",
+     40
+    ]
+   ],
+   "tech": {
+    "l": "Medio",
+    "sh": 40,
+    "t": [
+     "Automazione",
+     "Robotica"
+    ]
+   },
+   "ads": {
+    "act": 0,
+    "n": null
+   }
+  },
+  "vanaarsen": {
+   "msg": [
+    [
+     "Qualità e precisione",
+     67
+    ],
+    [
+     "Efficienza e costi",
+     50
+    ],
+    [
+     "Fiere ed eventi",
+     50
+    ]
+   ],
+   "tech": {
+    "l": "Basso",
+    "sh": 17,
+    "t": [
+     "Connessione e remoto"
+    ]
+   },
+   "voci": {
+    "media": 4.26,
+    "tot": 34,
+    "neg": [
+     "persone"
+    ]
+   }
+  },
+  "andritz": {
+   "msg": [
+    [
+     "Sostenibilità ed energia",
+     50
+    ],
+    [
+     "Clienti e impianti installati",
+     50
+    ],
+    [
+     "Assistenza e presenza locale",
+     40
+    ]
+   ],
+   "tech": {
+    "l": "Basso",
+    "sh": 10,
+    "t": [
+     "Software e digitale"
+    ]
+   },
+   "ads": {
+    "act": 40,
+    "n": 2000
+   }
+  },
+  "technipes": {
+   "msg": [
+    [
+     "Efficienza e costi",
+     40
+    ],
+    [
+     "Automazione e digitale",
+     40
+    ],
+    [
+     "Fiere ed eventi",
+     40
+    ]
+   ],
+   "tech": {
+    "l": "Alto",
+    "sh": 60,
+    "t": [
+     "Visione e ispezione",
+     "Automazione",
+     "Robotica"
+    ]
+   },
+   "voci": {
+    "media": 4.75,
+    "tot": 12,
+    "neg": []
+   }
+  },
+  "famsun": {
+   "msg": [
+    [
+     "Automazione e digitale",
+     64
+    ],
+    [
+     "Efficienza e costi",
+     55
+    ],
+    [
+     "Qualità e precisione",
+     55
+    ]
+   ],
+   "tech": {
+    "l": "Alto",
+    "sh": 73,
+    "t": [
+     "Software e digitale",
+     "Connessione e remoto",
+     "Automazione"
+    ]
+   },
+   "ads": {
+    "act": 0,
+    "n": 11
+   }
+  },
+  "clextral": {
+   "msg": [
+    [
+     "Su misura e flessibilità",
+     67
+    ],
+    [
+     "Clienti e impianti installati",
+     67
+    ],
+    [
+     "Assistenza e presenza locale",
+     50
+    ]
+   ],
+   "tech": {
+    "l": "Basso",
+    "sh": 17,
+    "t": [
+     "Connessione e remoto"
+    ]
+   }
+  },
+  "marchesini": {
+   "msg": [
+    [
+     "Fiere ed eventi",
+     50
+    ],
+    [
+     "Velocità e capacità",
+     40
+    ],
+    [
+     "Automazione e digitale",
+     30
+    ]
+   ],
+   "tech": {
+    "l": "Medio",
+    "sh": 40,
+    "t": [
+     "Visione e ispezione",
+     "Intelligenza artificiale",
+     "Robotica"
+    ]
+   },
+   "ads": {
+    "act": 19,
+    "n": 43
+   }
+  },
+  "duravant": {
+   "msg": [
+    [
+     "Automazione e digitale",
+     100
+    ],
+    [
+     "Fiere ed eventi",
+     100
+    ],
+    [
+     "Assistenza e presenza locale",
+     25
+    ]
+   ],
+   "tech": {
+    "l": "Alto",
+    "sh": 100,
+    "t": [
+     "Automazione",
+     "Intelligenza artificiale",
+     "Connessione e remoto"
+    ]
+   },
+   "ads": {
+    "act": 0,
+    "n": null
+   }
+  },
+  "haver": {
+   "msg": [
+    [
+     "Automazione e digitale",
+     60
+    ],
+    [
+     "Su misura e flessibilità",
+     20
+    ],
+    [
+     "Clienti e impianti installati",
+     20
+    ]
+   ],
+   "tech": {
+    "l": "Medio",
+    "sh": 60,
+    "t": [
+     "Automazione",
+     "Software e digitale"
+    ]
+   },
+   "ads": {
+    "act": 5,
+    "n": 64
+   },
+   "voci": {
+    "media": 4.54,
+    "tot": 54,
+    "neg": [
+     "generico",
+     "tempi"
+    ]
+   }
+  },
+  "paglierani": {
+   "msg": [
+    [
+     "Automazione e digitale",
+     40
+    ],
+    [
+     "Velocità e capacità",
+     20
+    ],
+    [
+     "Su misura e flessibilità",
+     20
+    ]
+   ],
+   "tech": {
+    "l": "Medio",
+    "sh": 60,
+    "t": [
+     "Automazione",
+     "Visione e ispezione"
+    ]
+   }
+  },
+  "ulma": {
+   "msg": [
+    [
+     "Efficienza e costi",
+     25
+    ],
+    [
+     "Su misura e flessibilità",
+     25
+    ],
+    [
+     "Automazione e digitale",
+     25
+    ]
+   ],
+   "tech": {
+    "l": "Medio",
+    "sh": 25,
+    "t": [
+     "Automazione"
+    ]
+   },
+   "ads": {
+    "act": 0,
+    "n": 41
+   }
+  },
+  "fragola": {
+   "msg": [
+    [
+     "Clienti e impianti installati",
+     25
+    ]
+   ],
+   "tech": {
+    "l": "Basso",
+    "sh": 0,
+    "t": []
+   },
+   "ads": {
+    "act": 7,
+    "n": 9
+   },
+   "voci": {
+    "media": 4.67,
+    "tot": 6,
+    "neg": []
+   }
+  },
+  "schubert": {
+   "ads": {
+    "act": 0,
+    "n": null
+   }
+  },
+  "umbra": {
+   "ads": {
+    "act": 0,
+    "n": null
+   }
+  },
+  "cablevey": {
+   "voci": {
+    "media": 5,
+    "tot": 3,
+    "neg": []
+   }
+  }
+ }
+}

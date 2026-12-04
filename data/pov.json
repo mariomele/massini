@@ -1,0 +1,394 @@
+{
+ "at": "2026-11-25",
+ "s": "val",
+ "cmp": [
+  "massini",
+  "statec",
+  "haver",
+  "concetti",
+  "technipes",
+  "payper",
+  "premiertech",
+  "ottevanger"
+ ],
+ "n": "Scritto da un agente (valutazione) che assume undici ruoli diversi, a partire dai dati già nella dashboard: bilanci (storico.json, data.json), macchine installate (impianti.json, file interno anonimo), OSINT (brevetti, fiere, offerte di lavoro, gare), tecnologia comunicata (tech.json), Google, SEO e AI (ads.json, seo.json, geo.json), siti e LinkedIn (sito.json, feed.json). I voti da 1 a 10 sono giudizi severi, non misure: 5 significa «non convince», 8 «scelta sicura». Payper, Statec e Premier Tech hanno meno dati pubblici di bilancio: per loro il voto pesa di più su dimensione, crescita e presenza. Mancano i dati che cambierebbero alcuni voti: prezzi praticati, gare vinte e perse, tempi di assistenza.",
+ "sintesi": "Vista da undici persone che decidono, Massini non vince in nessun ruolo. Nessun ruolo le dà più di 6, e la media è 4,9 su 10, all'ultimo posto tra gli otto del confronto. Il punto di forza riconosciuto da tutti è la linea completa dal silo al pallet, che nessun altro offre da solo. Pesano tre debolezze. I conti sono deboli: 4,2% di utile e i ricavi per dipendente più bassi del confronto. L'assistenza e l'innovazione sono poco visibili: nessun brevetto, nessuna fiera, poca tecnologia raccontata. Online è quasi assente, su Google e nelle risposte AI. I voti più bassi vengono dal buyer che cerca online e dal tecnico che cerca lavoro, quelli meno severi dall'ufficio acquisti, che apprezza il prezzo.",
+ "pov": [
+  {
+   "id": "ceo",
+   "ruolo": "Titolare dell'azienda che deve comprare",
+   "chi": "Firma un investimento da centinaia di migliaia di euro o milioni e vuole un fornitore che ci sia tra 15 anni.",
+   "dom": "Questo fornitore ci sarà ancora quando la linea avrà 15 anni, e mi farà guadagnare?",
+   "v": {
+    "massini": 5,
+    "statec": 6,
+    "haver": 8,
+    "concetti": 7,
+    "technipes": 6,
+    "payper": 6,
+    "premiertech": 7,
+    "ottevanger": 5
+   },
+   "win": [
+    "haver",
+    "Marchio noto in tutto il mondo, 598 M€ di ricavi e 50 sedi: per un titolare è la scelta che nessuno gli contesterà."
+   ],
+   "verd": "Massini convince sulla linea completa ma non rassicura sulla solidità. Con 22 M€ di ricavi e il 4,2% di utile, davanti a Haver e Premier Tech parte in svantaggio: il titolare deve prendersi un rischio per sceglierla.",
+   "contro": [
+    "Utile netto del 4,2% sui ricavi 2025, contro il 17,2% di Technipes e l'11,7% di Concetti: resta poco per ricerca, garanzie e imprevisti.",
+    "Ricavi altalenanti: 17,5 M€ nel 2020, 14,7 nel 2021, 17,7 nel 2024, poi 22,0 nel 2025.",
+    "Dimensione piccola contro Haver (598 M€) e Premier Tech (705 M€) quando la linea vale milioni."
+   ],
+   "pro": [
+    "L'unico del confronto che fornisce dal silo al pallet: impianto e trasporto MIAL più insacco e fine linea MF TECNO.",
+    "Azienda di famiglia dal 1976, utile in crescita tre anni di fila (0,75 → 0,83 → 0,93 M€).",
+    "In Italia l'iperammortamento (+180% fino a 2,5 M€) abbassa molto il costo vero dell'acquisto."
+   ],
+   "serve": "Una garanzia di prestazione scritta nel contratto e un impianto simile da visitare.",
+   "dati": "storico.json e data.json (ricavi, utile, margine 2025); incentivi.json",
+   "sez": "economia"
+  },
+  {
+   "id": "acquisti",
+   "ruolo": "Responsabile acquisti",
+   "chi": "Confronta tre offerte riga per riga, guarda prezzo, condizioni e rischio del fornitore.",
+   "dom": "Le offerte si confrontano bene, il prezzo è giusto e il fornitore regge fino al collaudo?",
+   "v": {
+    "massini": 6,
+    "statec": 6,
+    "haver": 5,
+    "concetti": 6,
+    "technipes": 7,
+    "payper": 7,
+    "premiertech": 5,
+    "ottevanger": 5
+   },
+   "win": [
+    "technipes",
+    "Struttura snella (57 persone) e margine del 17,2%: può scendere di prezzo e restare solida."
+   ],
+   "verd": "Per l'ufficio acquisti Massini è un buon fornitore di prezzo, ma il prezzo basso sembra pagato con il margine. Chi compra guarda anche il rischio, e un utile del 4,2% è un segnale da annotare.",
+   "contro": [
+    "Il margine basso fa pensare a prezzi tirati: è un vantaggio oggi, ma è un rischio su extra-costi, assistenza e tempi.",
+    "Ricavi per dipendente di 129 mila €: è il dato più basso del confronto (Technipes 533 mila, Statec 552 mila, Concetti 222 mila, Haver 181 mila).",
+    "Poche referenze pubblicate per giustificare la scelta in commissione: un caso cliente su MF TECNO e due su MIAL."
+   ],
+   "pro": [
+    "Un solo contratto e un solo collaudo per impianto, trasporto, insacco e fine linea: meno fornitori da coordinare.",
+    "Nella rete commerciale il prezzo si negozia rapidamente: il 59% delle macchine passa da agenti.",
+    "Catalogo ampio (32 modelli MIAL e 65 MF TECNO): si trova quasi sempre la taglia giusta senza fuori serie."
+   ],
+   "serve": "Un'offerta unica con il costo totale su 10 anni (macchina, ricambi, assistenza) a confronto con i concorrenti.",
+   "dati": "data.json (ricavi, dipendenti, margine, casi cliente, catalogo); impianti.json (vendite dirette e da agenti)",
+   "sez": "economia"
+  },
+  {
+   "id": "tecnico",
+   "ruolo": "Responsabile tecnico",
+   "chi": "Deve far funzionare la linea con il suo prodotto e integrarla con il resto dello stabilimento.",
+   "dom": "Funziona con il mio prodotto, è una macchina evoluta, la integro senza problemi?",
+   "v": {
+    "massini": 5,
+    "statec": 7,
+    "haver": 9,
+    "concetti": 7,
+    "technipes": 5,
+    "payper": 6,
+    "premiertech": 8,
+    "ottevanger": 7
+   },
+   "win": [
+    "haver",
+    "8 brevetti recenti fra quelli raccolti, nuova ROTO-PACKER e una lunga tradizione nell'insacco di polveri."
+   ],
+   "verd": "Il tecnico non trova le prove che la tecnologia Massini sia al livello dei migliori. Non sono stati trovati brevetti e la parte digitale delle macchine quasi non si racconta. Può darsi che la macchina sia buona, ma da fuori non si vede.",
+   "contro": [
+    "Nessun brevetto Massini fra i 66 raccolti; Haver ne ha 8, Concetti 5, Umbra 3, Statec 2.",
+    "Solo il 19% dei messaggi Massini parla di tecnologia, quasi sempre di automazione, mai di software, visione o AI. Famsun è al 73%, Premier Tech al 67%.",
+    "Mancano dati di prestazione confrontabili (sacchi l'ora, fermi, consumi) nei materiali pubblici."
+   ],
+   "pro": [
+    "Gamma molto ampia: 97 modelli fra MIAL e MF TECNO, dall'impianto al pallettizzatore.",
+    "Machine Advisor, il controllo a distanza delle macchine MF TECNO installate.",
+    "Esperienza su polveri e prodotti difficili, dove Statec è meno forte."
+   ],
+   "serve": "Una prova di insacco con il prodotto del cliente, e schede con i numeri di prestazione.",
+   "dati": "osint.json (brevetti); tech.json (temi tecnologici nei messaggi); data.json (catalogo, portale)",
+   "sez": "tecnologia"
+  },
+  {
+   "id": "agente",
+   "ruolo": "Agente o distributore all'estero",
+   "chi": "Ha un portafoglio di marchi e sceglie su quale spendere tempo e soldi del proprio territorio.",
+   "dom": "Mi conviene mettere questo marchio nel mio portafoglio? Mi dà contatti, materiale e supporto?",
+   "v": {
+    "massini": 5,
+    "statec": 7,
+    "haver": 7,
+    "concetti": 6,
+    "technipes": 4,
+    "payper": 6,
+    "premiertech": 6,
+    "ottevanger": 6
+   },
+   "win": [
+    "statec",
+    "40 agenti, presenza a Interpack e 40 annunci Google attivi: l'agente riceve contatti senza cercarli da solo."
+   ],
+   "verd": "Massini sa lavorare con gli agenti, ma lascia che si arrangino da soli. Non è presente alle fiere, ha pochi casi pubblicati e porta pochi contatti da Google: l'agente deve fare il lavoro di marketing al posto dell'azienda.",
+   "contro": [
+    "Non compare tra gli espositori delle fiere controllate. A Interpack 2026 c'erano Statec, Haver, Payper, Concetti e Umbra.",
+    "Tre marchi e tre siti (MIAL, MF TECNO, Massini Industries) da spiegare a ogni cliente.",
+    "Pochi contatti dal digitale: 4 annunci Google attivi contro i 40 di Statec, nessuna presenza nelle risposte AI in inglese e tedesco sull'insacco."
+   ],
+   "pro": [
+    "Il 59% delle macchine (223 su 375) è venduto tramite agenti: la rete conta davvero.",
+    "L'Est Europa funziona: 37 macchine in Polonia, 30 in Romania, 13 in Ungheria.",
+    "Filiali in USA e Brasile, 18 agenti e 3 rivenditori: l'agente non è isolato."
+   ],
+   "serve": "Un kit per l'agente con referenze per paese, video e listino, e lo stand in almeno una fiera di settore all'anno.",
+   "dati": "impianti.json (vendite per paese e canale); osint.json (fiere); ads.json e geo.json; data.json (agenti, sedi)",
+   "sez": "aree"
+  },
+  {
+   "id": "service",
+   "ruolo": "Responsabile manutenzione del cliente",
+   "chi": "Vive la macchina ogni giorno: la sua paura è la linea ferma di notte.",
+   "dom": "Se la linea si ferma, chi mi risponde e in quanto arriva il ricambio?",
+   "v": {
+    "massini": 5,
+    "statec": 6,
+    "haver": 8,
+    "concetti": 6,
+    "technipes": 5,
+    "payper": 5,
+    "premiertech": 8,
+    "ottevanger": 6
+   },
+   "win": [
+    "premiertech",
+    "Rete di assistenza di gruppo e portale clienti; Haver ha 50 sedi."
+   ],
+   "verd": "L'assistenza Massini è la parte che si vede meno. La sede è una sola, l'assistenza all'estero passa dalla rete e non ci sono tempi di intervento dichiarati. Nell'Est, dove ci sono più macchine dopo l'Italia, non c'è un tecnico sul posto.",
+   "contro": [
+    "3 sedi in tutto (Assisi, USA, Brasile) contro le 50 di Haver.",
+    "67 macchine fra Polonia e Romania nel 2023-26, ma nessun centro di assistenza o tecnico residente in quell'area.",
+    "Nessun tempo di intervento o di consegna dei ricambi dichiarato. Concetti e Umbra cercano gli stessi tecnici nello stesso territorio."
+   ],
+   "pro": [
+    "Machine Advisor permette di seguire le macchine MF TECNO a distanza.",
+    "I pezzi chiave sono costruiti in casa, quindi i ricambi non dipendono da fornitori esterni (da provare con tempi misurati).",
+    "Azienda piccola: si arriva in fretta a chi decide."
+   ],
+   "serve": "Tempi di risposta e di consegna ricambi scritti nel contratto, e un tecnico residente in Polonia.",
+   "dati": "data.json (sedi, portale); impianti.json (macchine per paese); analisi Sales",
+   "sez": "impianti"
+  },
+  {
+   "id": "banca",
+   "ruolo": "Banca o assicuratore del credito",
+   "chi": "Deve garantire l'anticipo del cliente o finanziare la commessa: guarda i bilanci, non le macchine.",
+   "dom": "I conti reggono una commessa grande se qualcosa va storto?",
+   "v": {
+    "massini": 5,
+    "statec": 7,
+    "haver": 8,
+    "concetti": 8,
+    "technipes": 9,
+    "payper": 6,
+    "premiertech": 7,
+    "ottevanger": 3
+   },
+   "win": [
+    "technipes",
+    "17,2% di utile sui ricavi con 57 persone: è il bilancio più efficiente del confronto."
+   ],
+   "verd": "I conti di Massini sono in ordine ma deboli. L'utile c'è e cresce, ma è sottile, e ogni persona produce meno ricavi che in tutti i concorrenti misurati. Per una banca è un cliente da garantire con prudenza.",
+   "contro": [
+    "Utile netto del 4,2%: un ritardo di incasso o una commessa in perdita lo azzera.",
+    "129 mila € di ricavi per dipendente: la struttura è pesante per i volumi che fa.",
+    "Ricavi in calo del 6% nel 2024 prima del +24% del 2025: l'andamento non è stabile."
+   ],
+   "pro": [
+    "Utile positivo e in crescita da tre anni (0,75, 0,83, 0,93 M€).",
+    "Ricavi 2025 a 21,96 M€, il valore più alto della serie.",
+    "Ottevanger, concorrente diretto di MIAL, ha chiuso il 2024 in perdita (1,94 M€)."
+   ],
+   "serve": "Margine sopra l'8% e ricavi meno altalenanti per due anni di fila.",
+   "dati": "storico.json e data.json (bilanci 2019-2025, dipendenti)",
+   "sez": "economia"
+  },
+  {
+   "id": "candidato",
+   "ruolo": "Tecnico o ingegnere che cerca lavoro",
+   "chi": "Sceglie dove lavorare fra le aziende di macchine del territorio e d'Europa.",
+   "dom": "Ci vado a lavorare? Imparerò tecnologia, viaggerò, crescerò?",
+   "v": {
+    "massini": 4,
+    "statec": 5,
+    "haver": 7,
+    "concetti": 7,
+    "technipes": 4,
+    "payper": 5,
+    "premiertech": 7,
+    "ottevanger": 6
+   },
+   "win": [
+    "concetti",
+    "284 persone, ricavi +20% nel 2025, a pochi chilometri da Assisi: per un tecnico umbro è l'alternativa più vicina."
+   ],
+   "verd": "Da fuori Massini non sembra un'azienda che assume e investe sulle persone. Non ci sono annunci di lavoro, non ci sono brevetti e nei social del gruppo quasi non compaiono persone. Concetti e Umbra Packaging, a pochi chilometri, crescono più in fretta.",
+   "contro": [
+    "Nessun annuncio di lavoro Massini fra i 128 raccolti, mentre Coperion ne ha 26, Bühler 25, Premier Tech 20 e Ottevanger 7.",
+    "Nei feed del gruppo quasi niente persone con nome: non si vede chi ci lavora né cosa fa.",
+    "Vicino a Massini crescono Concetti (+20%) e Umbra Packaging (+84%)."
+   ],
+   "pro": [
+    "Lavoro internazionale vero: MF TECNO dichiara clienti in 70 paesi.",
+    "Ricavi +24% nel 2025: l'azienda si sta allargando.",
+    "Azienda di famiglia ad Assisi, con una storia dal 1976."
+   ],
+   "serve": "Annunci pubblicati su LinkedIn e sul sito, e post con i tecnici al lavoro nei cantieri.",
+   "dati": "osint.json (offerte di lavoro, brevetti); feed.json; data.json (crescita, dipendenti)",
+   "sez": "assunzioni"
+  },
+  {
+   "id": "rivale",
+   "ruolo": "Direttore commerciale di un concorrente",
+   "chi": "Prepara la trattativa per portare via un cliente a Massini.",
+   "dom": "Dove è debole Massini, e cosa dico al cliente per farlo cambiare?",
+   "v": {
+    "massini": 5,
+    "statec": 7,
+    "haver": 8,
+    "concetti": 7,
+    "technipes": 6,
+    "payper": 6,
+    "premiertech": 7,
+    "ottevanger": 6
+   },
+   "win": [
+    "haver",
+    "Ha pochi punti deboli da attaccare: dimensione, brevetti, sedi e fiere."
+   ],
+   "verd": "Un concorrente preparato trova facilmente i punti deboli di Massini. Può dire che è piccola e divisa in tre marchi, che non va in fiera, che non ha brevetti e che non si trova online. Massini si difende bene solo sulla linea completa e su LinkedIn.",
+   "contro": [
+    "«Sono piccoli: 22 M€ divisi in tre marchi.»",
+    "«Non erano a Interpack, noi sì.» (Statec, Haver, Payper, Concetti, Umbra)",
+    "«Cercate su ChatGPT: in inglese non li trovate.» Massini ha 6 citazioni nelle risposte AI, Concetti 10.",
+    "Technipes, con il 17,2% di margine, ha spazio per abbassare il prezzo e sfidare Massini."
+   ],
+   "pro": [
+    "Nessun concorrente del confronto offre da solo impianto, trasporto, insacco e fine linea.",
+    "La pagina LinkedIn di MF TECNO è la prima su 8 (3,75) e ha 27.296 follower, più di Haver (9.132).",
+    "La home di MF TECNO è la seconda su 17 siti (3,68), dopo IMA."
+   ],
+   "serve": "Una risposta pronta per ogni attacco, con battlecard e referenze nella stessa trattativa.",
+   "dati": "data.json; osint.json (fiere, brevetti); geo.json (risposte AI); feed.json e sito.json",
+   "sez": "profilo"
+  },
+  {
+   "id": "fondo",
+   "ruolo": "Investitore o fondo",
+   "chi": "Valuta se comprare o entrare nel capitale di un costruttore di macchine.",
+   "dom": "Quanto vale oggi e quanto potrebbe valere sistemata?",
+   "v": {
+    "massini": 5,
+    "statec": 8,
+    "haver": 6,
+    "concetti": 7,
+    "technipes": 8,
+    "payper": 7,
+    "premiertech": 5,
+    "ottevanger": 4
+   },
+   "win": [
+    "statec",
+    "Ricavi +32% e 2.000 macchine in 85 paesi: crescita veloce in una nicchia chiara."
+   ],
+   "verd": "Per un fondo Massini è un'azienda da sistemare. Il valore c'è (installato, linea completa, rete), ma oggi rende poco e il marchio è diviso in tre. È interessante solo per chi sa far salire il margine.",
+   "contro": [
+    "Margine del 4,2% e ricavi per dipendente all'ultimo posto del confronto.",
+    "Tre marchi, tre siti e tre pagine social da tenere vivi.",
+    "Vendite molto legate alla rete di agenti (59%) e all'Italia (85 macchine su 375)."
+   ],
+   "pro": [
+    "375 macchine vendute nel 2023-26 in 8 settori: una base per far crescere ricambi e assistenza a pagamento.",
+    "L'unica offerta dal silo al pallet del confronto.",
+    "Il margine basso lascia ampio spazio di miglioramento: già arrivare all'11,7% di Concetti cambierebbe il valore dell'azienda."
+   ],
+   "serve": "Un piano credibile per portare il margine sopra l'8% e far rendere l'installato con l'assistenza.",
+   "dati": "data.json e storico.json; impianti.json; analisi Sales",
+   "sez": "economia"
+  },
+  {
+   "id": "epc",
+   "ruolo": "Ingegneria di progetto o consulente",
+   "chi": "Scrive il capitolato di un mangimificio o di un impianto e sceglie i fornitori ammessi.",
+   "dom": "Lo metto nella lista dei fornitori del capitolato?",
+   "v": {
+    "massini": 5,
+    "statec": 6,
+    "haver": 8,
+    "concetti": 6,
+    "technipes": 5,
+    "payper": 6,
+    "premiertech": 8,
+    "ottevanger": 8
+   },
+   "win": [
+    "ottevanger",
+    "Costruisce mangimifici chiavi in mano ed è presente alle fiere Victam (Asia, LatAm) e IPPE."
+   ],
+   "verd": "Chi scrive i capitolati sceglie fornitori con referenze documentate e presenza internazionale. Massini ha l'offerta più completa sulla carta, ma poche prove pubblicate e nessuna presenza alle fiere dei mangimifici: rischia di non entrare nemmeno nella lista.",
+   "contro": [
+    "Non risulta negli espositori delle fiere del settore mangimi lette (Victam, IPPE), dove ci sono Ottevanger, Bühler, Famsun e Andritz.",
+    "Pochi impianti documentati online: un caso cliente su MF TECNO e due su MIAL.",
+    "Le gare internazionali sui mangimifici (FAO, UNDP, Banca Mondiale) passano da questi consulenti; ne abbiamo trovate 13."
+   ],
+   "pro": [
+    "Un solo fornitore per impianto, trasporto, insacco e fine linea: meno interfacce da gestire nel capitolato.",
+    "Il sito MIAL, sotto il primo schermo, mostra il processo, i prodotti e un caso con Monge.",
+    "Esperienza in Est Europa e in 8 settori diversi."
+   ],
+   "serve": "Schede di impianti completi (capacità, prodotto, paese, anno) scaricabili, e presenza a Victam.",
+   "dati": "osint.json (fiere, gare); data.json (casi cliente); sito.json",
+   "sez": "gare"
+  },
+  {
+   "id": "online",
+   "ruolo": "Buyer straniero che cerca online",
+   "chi": "Non conosce Massini: cerca su Google o chiede a un'AI «bagging machine for animal feed».",
+   "dom": "Chi trovo quando cerco questa macchina in inglese?",
+   "v": {
+    "massini": 4,
+    "statec": 7,
+    "haver": 7,
+    "concetti": 6,
+    "technipes": 3,
+    "payper": 5,
+    "premiertech": 8,
+    "ottevanger": 7
+   },
+   "win": [
+    "premiertech",
+    "Sito in 8 lingue, blog, newsletter, portale clienti e presenza nelle risposte AI in inglese."
+   ],
+   "verd": "Chi cerca online non trova Massini. Su Google ha pochi annunci e pochi siti che la citano, e le AI in inglese non la nominano. Quando un buyer arriva su LinkedIn o sul sito MF TECNO, però, la prima impressione è fra le migliori del confronto.",
+   "contro": [
+    "4 annunci Google attivi contro i 40 di Statec.",
+    "359 siti che citano mftecno.com, contro i 1.711 di Haver e i 969 di Premier Tech.",
+    "Nelle risposte AI Massini compare 6 volte, mai nelle domande in inglese o tedesco su insaccatrici e pallettizzatori.",
+    "Instagram fermo dal 25/09/2026, con 125 follower sull'account di gruppo."
+   ],
+   "pro": [
+    "La home di MF TECNO è la seconda su 17 (3,68), con la foto vera della linea e il preventivo in vista.",
+    "La pagina LinkedIn di MF TECNO è la prima su 8 e ha più follower di Haver e Premier Tech Systems.",
+    "Sito in 8 lingue e articoli di guida che portano visite da Google."
+   ],
+   "serve": "Pagine prodotto in inglese pensate per Google e per le AI, e un solo marchio forte da cercare.",
+   "dati": "ads.json; seo.json; geo.json; socx.json; sito.json e feed.json",
+   "sez": "geo"
+  }
+ ]
+}

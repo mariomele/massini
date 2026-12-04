@@ -1,0 +1,28 @@
+{
+ "archetipo": "Macchine e impianti B2B",
+ "scena": "fabbrica",
+ "portata": "mondiale",
+ "frase": "Costruisce impianti per mangimi, pet food e acquafeed (MIAL) e macchine di fine linea (MF TECNO) per stabilimenti di altri settori, venduti in 70 paesi tramite agenti, rivenditori e fiere: contano referenze installate, gamma, rete estera e tecnologia, poco i social consumer.",
+ "leve": ["Gamma e linee complete", "Rete estera e agenti", "Installato e referenze", "Fiere e LinkedIn"],
+ "ricognizione": {"compra": "aziende", "sceglie": "fiera e agente", "vendita": "commessa lunga", "cosa": "prodotto e impianto", "dove": "export", "motore": "specifica tecnica e servizio", "regolata": "incentivi all'acquisto di macchinari", "gruppo": "no: una società, due marchi (MIAL, MF TECNO)"},
+ "moduli": {"off": [{"id": "pack", "perche": "nessun prodotto a scaffale: si vendono macchine"}]},
+ "risorse": ["rev", "emp", "cty", "li", "prd", "agt"],
+ "lenti": ["minaccia", "forza", "anni", "visib", "moto"],
+ "pesi": {"li": 1.5, "cty": 1.5, "agt": 1.5, "prd": 1.5, "ig": 0.5, "fb": 0.5, "iger": 0.5, "iglk": 0.5, "igp": 0.5, "xx": 0, "bph": 0, "tk": 1, "cs": 0.5, "nws": 0.5, "ptl": 0.5},
+ "domande": [
+  {"q": "Chi ci ruba commesse sulla stessa gamma?", "sez": "pressione"},
+  {"q": "In quali paesi crescono le esportazioni di macchine come le nostre?", "sez": "export"},
+  {"q": "Chi apre stabilimenti, assume o compra altre aziende?", "sez": "osint"},
+  {"q": "Quali concorrenti nominano le AI quando un buyer chiede un impianto?", "sez": "geo2"},
+  {"q": "Chi ha la gamma più completa rispetto a MIAL e MF TECNO?", "sez": "gamma"}
+ ],
+ "consiglieri": [
+  {"nome": "Direttore commerciale estero", "ruolo": "scala, paesi, rete di agenti", "k": ["rev", "cty", "agt", "net"], "sez": "confronto"},
+  {"nome": "Ufficio tecnico", "ruolo": "gamma, linee complete, brevetti", "k": ["prd", "tk", "pat"], "sez": "gamma"},
+  {"nome": "Marketing B2B", "ruolo": "LinkedIn, sito, risposte AI", "k": ["li", "lng", "yt"], "sez": "fdclass"},
+  {"nome": "Intelligence fiere e mercati", "ruolo": "fiere, nuovi stabilimenti, gare", "k": ["fair", "cty"], "sez": "osint"}
+ ],
+ "vietate": ["horeca", "enoteca", "vendemmia"],
+ "scadenze": {"social": 30, "seo": 60, "osint": 30, "storico": 365},
+ "s": "val"
+}

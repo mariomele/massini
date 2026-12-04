@@ -1,0 +1,329 @@
+{
+ "zhengchang": {
+  "q": "\"Zhengchang\" feed OR \"Zheng Chang\" feed mill OR ZCME",
+  "k": [
+   "zhengchang",
+   "zheng chang",
+   "zcme"
+  ]
+ },
+ "boshi": {
+  "q": "\"Harbin Boshi\" OR \"Boshi Automation\"",
+  "k": [
+   "boshi"
+  ]
+ },
+ "huida": {
+  "q": "\"Huida Packing\" OR \"Hefei Huida\"",
+  "k": [
+   "huida"
+  ]
+ },
+ "tavil": {
+  "q": "\"Tavil\" packaging OR paletizado OR palletizing",
+  "k": [
+   "tavil"
+  ]
+ },
+ "ulma": {
+  "q": "\"ULMA Packaging\"",
+  "k": [
+   "ulma"
+  ],
+  "x": "ulma (construction|forged|handling|architectural|c\\.?y\\.?e)"
+ },
+ "bpa": {
+  "q": "\"BluePrint Automation\"",
+  "k": [
+   "blueprint automation",
+   "bpa"
+  ],
+  "x": "bisphenol|bonneville|\\bBPA-free"
+ },
+ "schrage": {
+  "q": "\"Schrage\" Rohrkettenförderer OR \"tube chain conveyor\"",
+  "k": [
+   "schrage"
+  ]
+ },
+ "cama": {
+  "q": "\"Cama Group\" packaging",
+  "k": [
+   "cama"
+  ],
+  "x": "camas|camaro|camara"
+ },
+ "mad": {
+  "q": "\"MAD Automation\"",
+  "k": [
+   "mad automation"
+  ]
+ },
+ "mespack": {
+  "q": "\"Mespack\"",
+  "k": [
+   "mespack"
+  ]
+ },
+ "meurer": {
+  "q": "\"meurer\" Verpackung OR packaging OR ITW",
+  "k": [
+   "meurer"
+  ],
+  "x": "reinhard meurer|meurer bau|zahnarzt"
+ },
+ "miele": {
+  "q": "\"Miele Packaging\" OR \"Selematic\" confezionatrici",
+  "k": [
+   "miele packaging",
+   "selematic"
+  ],
+  "x": "elettrodomestic|lavatric|lavastovigl|appliance|aspirapolvere"
+ },
+ "mpe": {
+  "q": "\"Modern Process Equipment\" OR \"Chain-Vey\"",
+  "k": [
+   "modern process equipment",
+   "chain-vey",
+   "mpe"
+  ]
+ },
+ "newtecbag": {
+  "q": "\"Newtec Bag\" OR \"Newtec BAG Palletizing\"",
+  "k": [
+   "newtec"
+  ],
+  "x": "odense|fruit|potato|optical sort"
+ },
+ "pfm": {
+  "q": "\"PFM\" packaging machinery OR confezionatrici Torrebelvicino",
+  "k": [
+   "pfm"
+  ],
+  "x": "pfm medical|pfm finance|private fund"
+ },
+ "ricciarelli": {
+  "q": "\"Ricciarelli\" packaging OR confezionamento Pistoia",
+  "k": [
+   "ricciarelli"
+  ],
+  "x": "biscott|dolc|siena|mandorl|calciatore"
+ },
+ "rovema": {
+  "q": "\"Rovema\" packaging OR Verpackungsmaschinen",
+  "k": [
+   "rovema"
+  ]
+ },
+ "schubert": {
+  "q": "\"Gerhard Schubert\" Verpackungsmaschinen",
+  "k": [
+   "schubert"
+  ],
+  "x": "franz schubert|schubert ag|schubert & salzer"
+ },
+ "theegarten": {
+  "q": "\"Theegarten-Pactec\"",
+  "k": [
+   "theegarten"
+  ]
+ },
+ "somic": {
+  "q": "\"SOMIC\" Verpackungsmaschinen OR packaging",
+  "k": [
+   "somic"
+  ],
+  "x": "somic ishikawa"
+ },
+ "tecnopack": {
+  "q": "\"Tecno Pack\" Schio confezionatrici",
+  "k": [
+   "tecno pack",
+   "tecnopack"
+  ],
+  "x": "loreo|san salvo|pianoro|imballaggi in legno"
+ },
+ "tiberpack": {
+  "q": "\"Tiber Pack\" packaging",
+  "k": [
+   "tiber pack",
+   "tiberpack"
+  ]
+ },
+ "tmg": {
+  "q": "\"TMG Impianti\" pallettizzatori OR palletizer",
+  "k": [
+   "tmg"
+  ],
+  "x": "tmg spa|berbenno|valtellina|scavi"
+ },
+ "massini": {
+  "q": "\"MIAL\" OR \"MF TECNO\" OR \"Massini Industries\" OR \"MIAL Massini\"",
+  "k": [
+   "mial",
+   "mf tecno",
+   "massini industries"
+  ],
+  "x": "cargo|freight|india|bari|monopattin|sindac|elezion|atletica|mumbai|airport|aeroport|airline|flight|navi |adani|csmia|terminal|moca|iata|carrier|nmia|slot"
+ },
+ "buhler": {
+  "q": "\"Bühler Group\" OR \"Buhler Group\" OR \"Bühler AG\" OR \"Bühler Uzwil\" OR Bühler feed",
+  "k": [
+   "buhler",
+   "bühler"
+  ],
+  "x": "martin buhler|alain buhler|schmid|udc|gran consiglio"
+ },
+ "andritz": {
+  "q": "Andritz feed OR Andritz pellet OR Andritz \"pet food\" OR Andritz aquafeed OR \"Andritz Feed\"",
+  "k": [
+   "andritz"
+  ]
+ },
+ "wenger": {
+  "q": "\"Wenger Manufacturing\" OR Wenger extrusion OR Wenger extruder OR Wenger \"pet food\"",
+  "k": [
+   "wenger"
+  ],
+  "x": "arsene|fifa|arsenal|football|calcio|swiss army|knife|coltell"
+ },
+ "clextral": {
+  "q": "Clextral",
+  "k": [
+   "clextral"
+  ]
+ },
+ "ottevanger": {
+  "q": "\"Ottevanger Milling\" OR Triott OR Ottevanger feed",
+  "k": [
+   "ottevanger",
+   "triott"
+  ],
+  "x": "nina|riad|marocco"
+ },
+ "coperion": {
+  "q": "Coperion",
+  "k": [
+   "coperion"
+  ]
+ },
+ "vanaarsen": {
+  "q": "\"Van Aarsen\"",
+  "k": [
+   "van aarsen"
+  ]
+ },
+ "famsun": {
+  "q": "Famsun",
+  "k": [
+   "famsun"
+  ]
+ },
+ "cablevey": {
+  "q": "Cablevey",
+  "k": [
+   "cablevey"
+  ]
+ },
+ "concetti": {
+  "q": "\"Concetti\" Bastia OR \"Concetti SpA\" OR \"Concetti S.p.A.\" OR \"Concetti\" insaccatrici OR \"Concetti\" packaging",
+  "k": [
+   "concetti spa",
+   "concetti s.p.a",
+   "concetti bastia",
+   "concetti packaging",
+   "concetti di bastia",
+   "concetti group"
+  ]
+ },
+ "statec": {
+  "q": "\"Statec Binder\"",
+  "k": [
+   "statec"
+  ]
+ },
+ "premiertech": {
+  "q": "\"Premier Tech\"",
+  "k": [
+   "premier tech"
+  ],
+  "x": "israel|summit|startup|bikes|ride |fenix|neff|gardiner|mercato|signs |jolanda|alpecin|cicl|cycl|van der poel|tour |giro|tappa|race|corridor|hackathon|velo|wielren"
+ },
+ "payper": {
+  "q": "Payper envasado OR Payper packaging OR Payper ensacado OR \"Payper S.A.\"",
+  "k": [
+   "payper"
+  ]
+ },
+ "fragola": {
+  "q": "\"F.lli Fragola\" OR \"Fragola SpA\" OR \"Fragola S.p.A.\" OR Fragola mangimifici OR Fragola impianti",
+  "k": [
+   "f.lli fragola",
+   "fragola spa",
+   "fragola s.p.a",
+   "fratelli fragola",
+   "fragola impianti"
+  ],
+  "x": "basilicata|igp|consorzio|memorial|handbike|sport|ricett|torta|gelat|frutt|fragole|festa"
+ },
+ "paglierani": {
+  "q": "Paglierani packaging OR Paglierani Torriana OR \"Paglierani srl\" OR Paglierani confezionatrici",
+  "k": [
+   "paglierani"
+  ],
+  "x": "cheryl|mirella|confcooperative|caa"
+ },
+ "duravant": {
+  "q": "Duravant OR nVenia OR \"Hamer-Fischbein\" OR \"Hamer Fischbein\"",
+  "k": [
+   "duravant",
+   "nvenia",
+   "hamer",
+   "fischbein"
+  ]
+ },
+ "coesia": {
+  "q": "Coesia",
+  "k": [
+   "coesia"
+  ],
+  "x": "mostra|menna|chiesa"
+ },
+ "ima": {
+  "q": "\"IMA Group\" OR \"IMA S.p.A.\" OR \"gruppo IMA\" OR \"IMA spa\" OR \"Vacchi\" IMA",
+  "k": [
+   "ima ",
+   "ima,",
+   "ima:",
+   " ima",
+   "gruppo ima"
+  ]
+ },
+ "marchesini": {
+  "q": "\"Marchesini Group\" OR \"Marchesini\" packaging",
+  "k": [
+   "marchesini group",
+   "gruppo marchesini",
+   "marchesini spa"
+  ]
+ },
+ "umbra": {
+  "q": "\"Umbra Packaging\"",
+  "k": [
+   "umbra packaging"
+  ]
+ },
+ "haver": {
+  "q": "\"Haver & Boecker\" OR \"Haver Boecker\" OR \"Haver&Boecker\"",
+  "k": [
+   "haver"
+  ]
+ },
+ "technipes": {
+  "q": "Technipes",
+  "k": [
+   "technipes"
+  ],
+  "x": "toselli|caffe|borbone|menghini|bionde|vicenza|bici|cicl|corridor|squadra|team|giro|tappa|classific|vinc|gara|race|stage|elite|under 23|u23|junior|chicchi|prestigio"
+ }
+}

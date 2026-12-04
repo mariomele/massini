@@ -1,0 +1,59 @@
+{
+ "sales": {
+  "at": "2026-11-27",
+  "fonti": {
+   "aziende": "ffeb186c85",
+   "gamma": "6e3443b424",
+   "social": "350c04ed43",
+   "seo": "b89f85c31d",
+   "ads": "908c8dd222",
+   "msg": "2ab609d1f3",
+   "tech": "7f4d0d4bf2",
+   "brandx": "b6e830a4af",
+   "materie": "6d53b884b6",
+   "sito": "f19bd8b69b",
+   "feed": "3addd2c1a1",
+   "lanci": "9f7ff08e30",
+   "osint": "fd9861a304",
+   "mercato1": "d61e287137",
+   "storico": "fa0b7c2ba0",
+   "geolive": "623d5bbd1f"
+  }
+ },
+ "mkt": {
+  "at": "2026-11-27",
+  "fonti": {
+   "aziende": "ffeb186c85",
+   "gamma": "6e3443b424",
+   "social": "350c04ed43",
+   "seo": "b89f85c31d",
+   "ads": "908c8dd222",
+   "msg": "2ab609d1f3",
+   "tech": "7f4d0d4bf2",
+   "brandx": "b6e830a4af",
+   "materie": "6d53b884b6",
+   "sito": "f19bd8b69b",
+   "feed": "3addd2c1a1",
+   "lanci": "9f7ff08e30",
+   "osint": "fd9861a304",
+   "mercato1": "d61e287137",
+   "storico": "fa0b7c2ba0",
+   "geolive": "623d5bbd1f"
+  }
+ },
+ "pov": {
+  "at": "2026-11-25",
+  "fonti": {
+   "storico": "fa0b7c2ba0",
+   "aziende": "ffeb186c85",
+   "osint": "fd9861a304",
+   "tech": "7f4d0d4bf2",
+   "ads": "908c8dd222",
+   "seo": "b89f85c31d",
+   "geo2": "121ad434aa",
+   "social": "350c04ed43",
+   "sito": "f19bd8b69b",
+   "feed": "3addd2c1a1"
+  }
+ }
+}

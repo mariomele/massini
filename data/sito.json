@@ -1,0 +1,1074 @@
+{
+ "at": "2026-11-23",
+ "s": "val",
+ "n": "Schermate dell'intera home prese il 23/11/2026 con Chromium automatico a 1440x900: pagina caricata, banner cookie chiuso con «Rifiuta» o «Solo necessari» (se non c'era, banner tolto dalla pagina con uno script; il banner è obbligatorio per legge e non viene mai valutato), scorrimento lento fino in fondo per caricare le immagini, poi foto della pagina intera. I voti 1-5 vengono da un panel simulato di 3 esperti web (art director, esperto UX e conversione B2B, brand designer) e giudicano tutta la home; Percorso e Contenuti sono nuovi. Il voto Telefono viene ancora dalle schermate del 22/11/2026. Valutazione indicativa, non un test con utenti. Limiti: Coperion mostra solo «Accettare tutto» e «Impostazioni» e il banner copre il primo schermo della foto intera (non pesa sul voto); su Payper diverse sezioni compaiono solo con l'animazione di scorrimento e nella foto restano vuote, quindi Contenuti non è votato; Paglierani lascia un pannello preferenze cookie in fondo. Non letti per intero (il sito rifiuta il browser automatico): Umbra Packaging, MIAL, Massini Industries (risposta vuota / errore HTTP2), Statec Binder (controllo di sicurezza Vercel, 429), Technipes («you are banned»): restano i voti del primo schermo del 22/11/2026 dove c'erano. Premier Tech letto per la prima volta (solo desktop). Massini Industries, MIAL e Umbra bloccano il browser automatico: lette a mano nel browser integrato (testo della home e scorrimento), voti su Percorso e Contenuti dati senza la schermata intera.",
+ "crit": [
+  [
+   "cosa",
+   "Cosa fa",
+   "Si capisce in 5 secondi cosa fa l'azienda e per quali settori?"
+  ],
+  [
+   "ger",
+   "Gerarchia",
+   "L'occhio sa dove andare? Un titolo, un'immagine, un'azione, in quest'ordine."
+  ],
+  [
+   "img",
+   "Immagini",
+   "Qualità e trattamento delle immagini: foto vere di macchine e impianti, luce, nitidezza, nessun velo grigio, nessuna resa 3D generica o foto stock."
+  ],
+  [
+   "prova",
+   "Prove",
+   "Numeri, clienti, impianti, certificazioni, anni visibili subito?"
+  ],
+  [
+   "cta",
+   "Azione",
+   "C'è un'azione chiara (contatto, preventivo, catalogo)?"
+  ],
+  [
+   "marca",
+   "Marca",
+   "Il sito è riconoscibile e ha una personalità propria, premium e non generica?"
+  ],
+  [
+   "mob",
+   "Telefono",
+   "Il primo schermo su telefono funziona?"
+  ],
+  [
+   "int",
+   "Estero",
+   "Lingue, paese, contatti per area visibili subito?"
+  ],
+  [
+   "pul",
+   "Pulizia",
+   "Niente popup, chat, etichette fisse o errori che coprono il contenuto? (il banner cookie non conta: è obbligatorio per legge)"
+  ],
+  [
+   "vis",
+   "Aspetto visivo",
+   "Estetica da art director: tipografia (caratteri, grandezze, contrasto), griglia, spazi, colori, cura del dettaglio, coerenza."
+  ],
+  [
+   "mod",
+   "Impostazione moderna",
+   "Sembra un sito del 2024-2026 (immagine a tutta larghezza, titolo grande, menu essenziale, poche cose ben spaziate) o di 8-10 anni fa (slider con frecce, testi piccoli, colonne strette a 1170px, barre colorate sopra il menu, menu affollati, ombre e gradienti datati, icone stock)?"
+  ],
+  [
+   "perc",
+   "Percorso",
+   "Le sezioni sotto guidano chi compra passo per passo"
+  ],
+  [
+   "cont",
+   "Contenuti",
+   "Qualità e utilità delle sezioni sotto il primo schermo"
+  ]
+ ],
+ "regola": "Media pesata dei criteri con voto, giudicando tutta la home, dal primo schermo fino al piè di pagina. Pesi: Aspetto visivo 2 e Impostazione moderna 2; Immagini 1,5, Marca 1,5, Percorso 1,5 e Contenuti 1,5 (le sezioni sotto il primo schermo dicono se il sito accompagna chi compra: cosa fanno, settori, prove, casi, contatto); tutti gli altri 1. I siti non letti per intero tengono i voti del primo schermo, senza Percorso e Contenuti. Classi: ≥4 Riferimento, ≥3,3 Solido, ≥2,8 Nella norma, ≥2,1 Debole, altrimenti Da rifare.",
+ "items": [
+  {
+   "id": "ottevanger",
+   "nome": "Ottevanger",
+   "u": "https://www.ottevanger.com/",
+   "dd": "logos/sito/ottevanger-d.jpg",
+   "dm": "logos/sito/ottevanger-m.jpg",
+   "s": "val",
+   "v": {
+    "cosa": 4,
+    "ger": 4,
+    "img": 4,
+    "prova": 3,
+    "cta": 4,
+    "marca": 3,
+    "mob": 4,
+    "int": 3,
+    "pul": 4,
+    "vis": 3,
+    "mod": 3,
+    "perc": 5,
+    "cont": 4
+   },
+   "media": 3.65,
+   "cls": "Solido",
+   "titolo": "«Welcome to Ottevanger. The only partner you'll ever need in feed»",
+   "verd": "Sotto il primo schermo è la home più ordinata del confronto: quattro servizi (Create, Equip, Support, Optimize), referenze con impianti veri, il processo dalla ricezione all'estrusione, settori, macchine, loghi di clienti e un «Let's talk» con persone vere. La veste resta di qualche anno fa.",
+   "pro": [
+    "Percorso completo: servizi, referenze, processo, settori, macchine, contatto",
+    "Referenze con foto di mangimifici veri",
+    "Fila di icone del processo chiara",
+    "Chiusura con foto delle persone e contatto diretto"
+   ],
+   "contro": [
+    "Primo schermo con foto scurita e corsivo «Welcome to»",
+    "Adesivo «One for all» ripetuto",
+    "Pochi numeri: anni e impianti non in evidenza",
+    "Tipografia piccola nelle schede"
+   ],
+   "fix": "Tenere la struttura, rifare il primo schermo (foto piena, titolo sul mestiere) e aggiungere una riga di numeri sopra le referenze.",
+   "panel": {
+    "ad": "La parte bassa è pulita e a griglia, ma il primo schermo con velo e corsivo tira giù tutto.",
+    "ux": "Il percorso migliore del gruppo: dopo ogni blocco c'è un passo successivo e il contatto chiude la pagina.",
+    "brand": "Il rosso e le foto vere tengono insieme la pagina; il tono resta generico."
+   },
+   "w": 4,
+   "wv": "Percorso completo e impianti veri, ma il primo schermo datato lo tiene a un sito di settore corretto, lontano dai grandi industriali.",
+   "full": "logos/sito/ottevanger-full.jpg",
+   "e": "Percorso completo e impianti veri, primo schermo da rifare"
+  },
+  {
+   "id": "fragola",
+   "nome": "Fragola",
+   "u": "https://www.fragolaspa.com/",
+   "dd": "logos/sito/fragola-d.jpg",
+   "dm": "logos/sito/fragola-m.jpg",
+   "s": "val",
+   "v": {
+    "cosa": 5,
+    "ger": 4,
+    "img": 3,
+    "prova": 4,
+    "cta": 5,
+    "marca": 2,
+    "mob": 4,
+    "int": 3,
+    "pul": 4,
+    "vis": 2,
+    "mod": 2,
+    "perc": 4,
+    "cont": 4
+   },
+   "media": 3.32,
+   "cls": "Solido",
+   "titolo": "«Progettazione, costruzione e installazione di macchine ed impianti chiavi in mano.»",
+   "verd": "Scorrendo, Fragola spiega tutto: dal 1961, «la metà della produzione nazionale di mangime passa attraverso le nostre macchine», processi, dieci settori, impianti con capacità in ton/h, servizi e un modulo di contatto. Contenuto forte, veste vecchia: icone rosse piccole, foto stock nei settori, testi minuti.",
+   "pro": [
+    "Numeri e impianti con capacità (ton/h)",
+    "Settori elencati per intero",
+    "Servizi spiegati (assistenza, formazione, manutenzione, revisione)",
+    "Modulo di contatto in pagina"
+   ],
+   "contro": [
+    "Icone e testi piccoli, molte colonne",
+    "Foto stock nei settori (cani, mucche, campi)",
+    "Barra colorata sopra il menu e impostazione di 8-10 anni fa",
+    "Marca poco riconoscibile"
+   ],
+   "fix": "Tenere i contenuti e rifare la veste: meno icone, foto vere degli impianti al posto delle stock, titoli più grandi.",
+   "panel": {
+    "ad": "Tanti elementi piccoli, griglia affollata e foto stock: la pagina sembra un catalogo di qualche anno fa.",
+    "ux": "Chi compra trova tutto, dai processi al modulo: il percorso funziona.",
+    "brand": "Il contenuto è ricco ma il marchio non ha una voce propria."
+   },
+   "w": 3,
+   "wv": "Contenuti e numeri di valore dentro una veste ferma a dieci anni fa: datata in più punti.",
+   "full": "logos/sito/fragola-full.jpg",
+   "e": "Contenuti forti e numeri veri, veste ferma a dieci anni fa"
+  },
+  {
+   "id": "mftecno",
+   "nome": "MF TECNO",
+   "u": "https://www.mftecno.com/",
+   "dd": "logos/sito/mftecno-d.jpg",
+   "dm": "logos/sito/mftecno-m.jpg",
+   "s": "val",
+   "v": {
+    "cosa": 4,
+    "ger": 4,
+    "img": 4,
+    "prova": 3,
+    "cta": 5,
+    "marca": 4,
+    "mob": 4,
+    "int": 4,
+    "pul": 4,
+    "vis": 3,
+    "mod": 3,
+    "perc": 4,
+    "cont": 3
+   },
+   "media": 3.68,
+   "cls": "Solido",
+   "titolo": "«MF Trio Line. Confezionatrice verticale, Pallettizzatore e Avvolgitore in un'unica soluzione integrata!»",
+   "verd": "Dopo lo slider, MF TECNO dice cosa fa («Impianti completi per il Packaging Industriale»), mostra quattro famiglie con foto vere, loghi di clienti, la MF Trio Line con foto vera della linea su fondo scuro, i settori e una fascia «Preventivo gratuito». Il percorso c'è; alcune parti (etichette di macchine a pillole, foto stock dei settori) abbassano la cura.",
+   "pro": [
+    "Frase sul mestiere subito sotto il primo schermo",
+    "Foto vere di linee e macchine, la Trio Line è la più bella del gruppo",
+    "Loghi di aziende clienti",
+    "Fascia preventivo molto visibile e certificazioni nel piè di pagina"
+   ],
+   "contro": [
+    "Slider con frecce in apertura",
+    "Settori con foto stock di materie (carbone, cereali)",
+    "Nuvola di etichette delle macchine poco curata",
+    "Nessun numero (anni, impianti, paesi)"
+   ],
+   "fix": "Primo schermo fisso con la frase sul mestiere, una riga di numeri sopra i loghi, foto di linee installate al posto delle immagini stock dei settori.",
+   "panel": {
+    "ad": "Foto vera della Trio Line molto bella; la parte delle etichette e i quadrati dei settori sono più deboli.",
+    "ux": "Buon percorso: cosa fanno, famiglie, clienti, prodotti, settori, preventivo.",
+    "brand": "Il blu e l'arancio sono coerenti e la linea fotografata dà carattere."
+   },
+   "w": 4,
+   "wv": "Foto vere di linee e preventivo in vista, ma slider e grafica ordinaria lo tengono a un livello corretto, non da riferimento.",
+   "full": "logos/sito/mftecno-full.jpg",
+   "e": "Foto vere di linee e preventivo in vista, mancano i numeri"
+  },
+  {
+   "id": "payper",
+   "nome": "Payper",
+   "u": "https://www.payper.com/",
+   "dd": "logos/sito/payper-d.jpg",
+   "dm": "logos/sito/payper-m.jpg",
+   "s": "val",
+   "v": {
+    "cosa": 4,
+    "ger": 3,
+    "img": 2,
+    "prova": 1,
+    "cta": 4,
+    "marca": 4,
+    "mob": 4,
+    "int": 4,
+    "pul": 3,
+    "vis": 4,
+    "mod": 4,
+    "perc": 3,
+    "cont": null
+   },
+   "media": 3.39,
+   "cls": "Solido",
+   "titolo": "«Your trusted partner for bagging lines.»",
+   "verd": "Primo schermo attuale e marca forte; sotto, la foto mostra i settori (chimica, petrolchimica, edilizia, mangimi, pet food...) e un piè di pagina con sedi nel mondo. Diverse sezioni appaiono solo con l'animazione e nella foto restano vuote: i contenuti non sono stati giudicati.",
+   "pro": [
+    "Linguaggio visivo moderno e coerente",
+    "Settori chiari con icone",
+    "Sedi nel mondo elencate nel piè di pagina"
+   ],
+   "contro": [
+    "Poche foto di macchine",
+    "Nessun numero visibile",
+    "Sezioni che restano vuote senza animazione"
+   ],
+   "fix": "Far comparire i contenuti anche senza animazione e aggiungere foto di linee e numeri.",
+   "panel": {
+    "ad": "Rosso e bordeaux a blocchi pieni: deciso e attuale.",
+    "ux": "Se il contenuto dipende dall'animazione, chi scorre veloce vede blocchi vuoti.",
+    "brand": "Marca riconoscibile, la più editoriale del settore."
+   },
+   "w": 4,
+   "wv": "Linguaggio visivo moderno, ma poche macchine e nessuna prova: corretta, non oltre.",
+   "full": "logos/sito/payper-full.jpg",
+   "e": "Marca moderna e coerente, ma poche macchine e nessuna prova"
+  },
+  {
+   "id": "umbra",
+   "nome": "Umbra Packaging",
+   "u": "https://www.umbrapackaging.it/",
+   "dd": "logos/sito/umbra-d.jpg",
+   "dm": "logos/sito/umbra-m.jpg",
+   "s": "val",
+   "v": {
+    "cosa": 2,
+    "ger": 3,
+    "img": 2,
+    "prova": 3,
+    "cta": 4,
+    "marca": 2,
+    "mob": 3,
+    "int": 4,
+    "pul": 5,
+    "vis": 2,
+    "mod": 2,
+    "perc": 2,
+    "cont": 2
+   },
+   "media": 2.59,
+   "cls": "Debole",
+   "titolo": "«Assistenza 24/7»",
+   "verd": "In alto telefono e contatti sono subito visibili e il pulsante giallo è chiaro; la slide mostra una macchina e «oltre 20 paesi», ma il titolo parla di service invece che delle macchine. Sotto il primo schermo i blocchi si ripetono (servizi e settori duplicati), i settori hanno testi di una riga e tra le prossime fiere compare ancora Powtech 2022.",
+   "pro": [
+    "Telefono ed email in alto",
+    "Resa di una macchina e «oltre 20 paesi» come prova",
+    "Su telefono barra fissa con chiama, scrivi, mappa, lingua"
+   ],
+   "contro": [
+    "Il titolo della slide non dice il mestiere",
+    "Logo ripetuto subito sotto la slide",
+    "Slider stretto con macchina scontornata su sfondo di mappamondo: stile anni 2010"
+   ],
+   "fix": "Uscire dal container stretto e dallo slider: foto vera a tutta larghezza, titolo sulle macchine (non sul service), logo nuovo come guida del resto.",
+   "panel": {
+    "ad": "Container stretto, globo stock sfocato, macchina scontornata appoggiata sopra, slider a pallini: tipico 2014.",
+    "ux": "Telefono e contatti in alto aiutano, ma il titolo parla di service e non delle macchine.",
+    "brand": "Logo nuovo curato, sito che non lo segue."
+   },
+   "w": 2,
+   "wv": "Contatti in vista, ma slider e grafica anni 2010 e titolo sul service: chiaramente datata.",
+   "e": "Contatti subito in vista, slider e grafica anni 2010"
+  },
+  {
+   "id": "concetti",
+   "nome": "Concetti",
+   "u": "https://www.concetti.com/",
+   "dd": "logos/sito/concetti-d.jpg",
+   "dm": "logos/sito/concetti-m.jpg",
+   "s": "val",
+   "v": {
+    "cosa": 3,
+    "ger": 3,
+    "img": 4,
+    "prova": 4,
+    "cta": 4,
+    "marca": 3,
+    "mob": 3,
+    "int": 4,
+    "pul": 4,
+    "vis": 3,
+    "mod": 2,
+    "perc": 5,
+    "cont": 4
+   },
+   "media": 3.47,
+   "cls": "Solido",
+   "titolo": "«Embracing our future»",
+   "verd": "Sotto lo slider Concetti fa un percorso completo: sei linee, servizio post-vendita «Check», «Parliamone», casi studio con nomi di clienti, eventi e news, quattro testimonianze e sedi in Brasile, Nord America, Australia. Contenuti utili, veste datata a riquadri e icone.",
+   "pro": [
+    "Casi studio con nomi di clienti e foto di impianti",
+    "Testimonianze di clienti",
+    "Servizio post-vendita spiegato",
+    "Sedi estere nel piè di pagina"
+   ],
+   "contro": [
+    "Slider con titolo tagliato in apertura",
+    "Riquadri con icone e bordi grigi datati",
+    "Fondi a texture scura pesanti",
+    "Testi piccoli"
+   ],
+   "fix": "Tenere casi e testimonianze, rifare la griglia delle linee con foto vere e titoli più grandi.",
+   "panel": {
+    "ad": "Riquadri, bordi e texture fanno pensare a un sito di 8-10 anni fa.",
+    "ux": "Uno dei percorsi più completi: linee, servizio, casi, voci dei clienti, contatto.",
+    "brand": "Rosso coerente, ma la marca resta poco distintiva."
+   },
+   "w": 3,
+   "wv": "Casi e testimonianze veri, ma la veste datata pesa in più punti.",
+   "full": "logos/sito/concetti-full.jpg",
+   "e": "Casi e testimonianze veri dentro una veste datata"
+  },
+  {
+   "id": "tavil",
+   "nome": "Tavil",
+   "u": "https://www.tavil.com/",
+   "dd": "logos/sito/tavil-d.jpg",
+   "dm": "logos/sito/tavil-m.jpg",
+   "s": "val",
+   "v": {
+    "cosa": 4,
+    "ger": 3,
+    "img": 2,
+    "prova": 3,
+    "cta": 4,
+    "marca": 3,
+    "mob": 3,
+    "int": 4,
+    "pul": 4,
+    "vis": 4,
+    "mod": 4,
+    "perc": 4,
+    "cont": 4
+   },
+   "media": 3.56,
+   "cls": "Solido",
+   "titolo": "«Tavil leader nelle linee automatiche multiformato per inscatolamento, pallettizzazione e handling»",
+   "verd": "Tavil sotto il primo schermo mostra eventi, la sede in foto aerea, soluzioni per tipo di linea con resa 3D, tecnologia multiformato, quattro settori, novità con casi di successo (AkzoNobel, Mölnlycke) e loghi di clienti. Percorso pulito, immagini quasi tutte rese 3D.",
+   "pro": [
+    "Casi di successo con nomi di clienti",
+    "Loghi di marchi noti",
+    "Settori organizzati in quattro schede",
+    "Impostazione ariosa"
+   ],
+   "contro": [
+    "Primo schermo e soluzioni in resa 3D",
+    "Riquadro eventi vuoto",
+    "Settori con testi sfocati/sbiaditi",
+    "Pochi numeri"
+   ],
+   "fix": "Sostituire le rese 3D con foto di linee installate e mettere i numeri accanto ai casi.",
+   "panel": {
+    "ad": "Pagina ordinata e luminosa, ma le rese 3D la rendono fredda.",
+    "ux": "Il passaggio soluzioni → settori → casi → clienti è chiaro.",
+    "brand": "Tono corretto, poco distintivo."
+   },
+   "w": 4,
+   "wv": "Ordinato e con clienti noti, ma tutto in resa 3D: corretto ma ordinario.",
+   "full": "logos/sito/tavil-full.jpg",
+   "e": "Percorso pulito e clienti noti, ma tutto in resa 3D"
+  },
+  {
+   "id": "coperion",
+   "nome": "Coperion",
+   "u": "https://www.coperion.com/",
+   "dd": "logos/sito/coperion-d.jpg",
+   "dm": "logos/sito/coperion-m.jpg",
+   "s": "val",
+   "v": {
+    "cosa": 3,
+    "ger": 3,
+    "img": 3,
+    "prova": 5,
+    "cta": 3,
+    "marca": 4,
+    "mob": 3,
+    "int": 4,
+    "pul": 5,
+    "vis": 3,
+    "mod": 3,
+    "perc": 4,
+    "cont": 4
+   },
+   "media": 3.56,
+   "cls": "Solido",
+   "titolo": "«Tecnologia di processo da un lato…»",
+   "verd": "Sotto il primo schermo Coperion ha i numeri più forti del confronto: più di 10.000 sistemi di movimentazione, 15.000 estrusori, 20.000 dosatori installati, poi eventi, riciclaggio, 30 sedi e 150 agenzie su mappa, collegamenti rapidi e l'ufficio di Milano. Il banner cookie offre solo «Accettare tutto» e copre l'apertura della foto (non pesa sul voto).",
+   "pro": [
+    "Numeri di installato grandi e chiari",
+    "Rete mondiale con mappa",
+    "Contatto locale (ufficio di Milano)",
+    "Collegamenti rapidi ai prodotti"
+   ],
+   "contro": [
+    "Pochi impianti fotografati",
+    "Blocco riciclaggio con immagine generica",
+    "Collegamenti rapidi come pulsanti tutti uguali"
+   ],
+   "fix": "Affiancare ai numeri foto di impianti veri e un caso cliente.",
+   "panel": {
+    "ad": "Composizione sobria, ma immagini deboli e azzurro un po' spento.",
+    "ux": "Numeri, rete e contatto locale: il compratore sa subito con chi parla.",
+    "brand": "Marchio solido da gruppo, comunicazione ordinata."
+   },
+   "w": 4,
+   "wv": "Numeri di installato imbattibili, ma poche foto e veste ordinaria: corretto, lontano da Siemens o Festo.",
+   "full": "logos/sito/coperion-full.jpg",
+   "e": "Numeri di installato imbattibili, poche foto di impianti"
+  },
+  {
+   "id": "mial",
+   "nome": "MIAL",
+   "u": "https://www.mialtecno.com/",
+   "dd": "logos/sito/mial-d.jpg",
+   "dm": "logos/sito/mial-m.jpg",
+   "s": "val",
+   "v": {
+    "cosa": 4,
+    "ger": 4,
+    "img": 3,
+    "prova": 1,
+    "cta": 1,
+    "marca": 3,
+    "mob": 4,
+    "int": 2,
+    "pul": 5,
+    "vis": 4,
+    "mod": 4,
+    "perc": 4,
+    "cont": 4
+   },
+   "media": 3.41,
+   "cls": "Solido",
+   "titolo": "«Trasporto tubolare a catena»",
+   "verd": "Impostazione di oggi (immagine a tutto schermo, titolo grande in maiuscolo) e prodotto chiaro, con settori pet food e mangime. L'immagine è una resa 3D pulita ma riconoscibile come tale; mancano pulsante d'azione, prove e lingue in vista. Sotto il primo schermo la home lavora bene: prodotti top di gamma, vantaggi con un numero (oltre il 50% di energia risparmiata), richiesta di preventivo, processo in tre passi, gamma da 1 a 60 t/h e una case history con Monge.",
+   "pro": [
+    "Titolo chiaro con sottotitolo che nomina pet food e mangime",
+    "Pagina pulita, niente popup",
+    "Immagine forte e leggibile anche su telefono",
+    "Titolo grande su immagine a tutto schermo: impostazione attuale"
+   ],
+   "contro": [
+    "L'immagine sembra una resa 3D, non un impianto installato",
+    "Nessun pulsante di contatto o preventivo nel primo schermo",
+    "Nessun numero o prova (anni, impianti, paesi)",
+    "L'immagine è una resa 3D, non un impianto installato"
+   ],
+   "fix": "Aggiungere un pulsante «Chiedi un preventivo» sotto il titolo e una riga di prove (anni, impianti installati, paesi).",
+   "panel": {
+    "ad": "Titolo grande e immagine a tutto schermo: l'impianto è di oggi; la resa 3D del tubo è pulita ma si vede che non è una foto.",
+    "ux": "Prodotto e settori chiari, ma nessun pulsante d'azione e nessuna prova nel primo schermo.",
+    "brand": "Arancio coerente, ma l'immagine 3D somiglia a quella di molti fornitori."
+   },
+   "w": 3,
+   "wv": "Impostazione di oggi, ma resa 3D, nessun pulsante e nessuna prova: debole in più punti.",
+   "e": "Resa 3D pulita e percorso solido, senza pulsante né prove"
+  },
+  {
+   "id": "famsun",
+   "nome": "Famsun",
+   "u": "https://en.famsun.com/",
+   "dd": "logos/sito/famsun-d.jpg",
+   "dm": "logos/sito/famsun-m.jpg",
+   "s": "val",
+   "v": {
+    "cosa": 2,
+    "ger": 3,
+    "img": 3,
+    "prova": 2,
+    "cta": 3,
+    "marca": 3,
+    "mob": 3,
+    "int": 4,
+    "pul": 4,
+    "vis": 3,
+    "mod": 4,
+    "perc": 3,
+    "cont": 2
+   },
+   "media": 3.03,
+   "cls": "Nella norma",
+   "titolo": "Nessun titolo: solo video aereo dello stabilimento",
+   "verd": "Sotto la foto aerea Famsun mostra un menu di macchine (macinazione, pellettatura, estrusione) con un modello 3D, un globo su fondo quasi vuoto, una foto di sostenibilità con bambino e mucche, news ripetute e un invito alla consulenza. Molto spazio vuoto e pochi contenuti utili.",
+   "pro": [
+    "Gamma di macchine per processo",
+    "Invito alla consulenza in fondo",
+    "Impostazione moderna"
+   ],
+   "contro": [
+    "Ampie zone vuote (globo)",
+    "Foto di sostenibilità da stock",
+    "Notizie con lo stesso titolo ripetuto",
+    "Nessun caso o numero"
+   ],
+   "fix": "Riempire il vuoto con impianti installati e numeri, togliere le foto stock.",
+   "panel": {
+    "ad": "Moderno in superficie, ma vuoti e foto stock lo rendono generico.",
+    "ux": "Il percorso si perde dopo la gamma.",
+    "brand": "Arancio coerente, voce generica."
+   },
+   "w": 3,
+   "wv": "Veste moderna ma tanto vuoto e pochi contenuti utili: debole in più punti.",
+   "full": "logos/sito/famsun-full.jpg",
+   "e": "Veste moderna ma tanto vuoto e pochi contenuti utili"
+  },
+  {
+   "id": "buhler",
+   "nome": "Bühler",
+   "u": "https://www.buhlergroup.com/",
+   "dd": "logos/sito/buhler-d.jpg",
+   "dm": "logos/sito/buhler-m.jpg",
+   "s": "val",
+   "v": {
+    "cosa": 2,
+    "ger": 3,
+    "img": 3,
+    "prova": 2,
+    "cta": 3,
+    "marca": 4,
+    "mob": 3,
+    "int": 3,
+    "pul": 3,
+    "vis": 4,
+    "mod": 4,
+    "perc": 3,
+    "cont": 3
+   },
+   "media": 3.21,
+   "cls": "Nella norma",
+   "titolo": "«Innovations for a better world»",
+   "verd": "Bühler apre con ricerca e notizie, poi «Bühler in your life», una griglia di oltre 20 settori con icone, collegamenti a servizi, carriere, eventi, sedi e accademia, e video. Ordinato e attuale, ma parla a tutti: il compratore di mangimi deve cercare.",
+   "pro": [
+    "Griglia di settori molto completa",
+    "Collegamenti a servizi e sedi",
+    "Video e notizie aggiornate",
+    "Veste attuale"
+   ],
+   "contro": [
+    "Nessun numero o caso in home",
+    "Settori come icone piccole",
+    "Bolla di chat fissa",
+    "Messaggio generico"
+   ],
+   "fix": "Per chi compra: un percorso per settore con impianto, numeri e contatto.",
+   "panel": {
+    "ad": "Pulito e corporate, tipografia curata.",
+    "ux": "Molte strade, nessuna guidata.",
+    "brand": "Marca forte, home da gruppo."
+   },
+   "w": 5,
+   "wv": "Home corporate curata da grande gruppo, buona per il settore, ma poco guidata per chi compra: lontana dai migliori industriali.",
+   "full": "logos/sito/buhler-full.jpg",
+   "e": "Ordinato e attuale, ma parla a tutti tranne al compratore"
+  },
+  {
+   "id": "paglierani",
+   "nome": "Paglierani",
+   "u": "https://www.paglierani.com/",
+   "dd": "logos/sito/paglierani-d.jpg",
+   "dm": "logos/sito/paglierani-m.jpg",
+   "s": "val",
+   "v": {
+    "cosa": 3,
+    "ger": 2,
+    "img": 4,
+    "prova": 3,
+    "cta": 3,
+    "marca": 2,
+    "mob": 3,
+    "int": 3,
+    "pul": 4,
+    "vis": 2,
+    "mod": 2,
+    "perc": 3,
+    "cont": 2
+   },
+   "media": 2.68,
+   "cls": "Debole",
+   "titolo": "«Paglierani. Mechatronics at its best. Since 1926»",
+   "verd": "Sotto il primo schermo Paglierani dice cosa fa (pesatura, confezionamento, insacco, pallettizzazione), mostra 12 famiglie di macchine con foto pulite, poi nove riquadri di vantaggi con immagini stock (fulmini, cervelli luminosi), «Made in Paglierani» e un modulo. Le macchine sono belle, il resto è datato.",
+   "pro": [
+    "Frase chiara sul mestiere",
+    "Foto pulite di 12 famiglie di macchine",
+    "100 anni in evidenza",
+    "Modulo di contatto"
+   ],
+   "contro": [
+    "Riquadri dei vantaggi con immagini stock e slogan («Affidabilità al 99,9%»)",
+    "Fasce scure e colorate da sito di 10 anni fa",
+    "Testi piccoli",
+    "Pannello preferenze cookie che resta in fondo"
+   ],
+   "fix": "Togliere i riquadri stock, mettere casi e impianti installati, rifare la tipografia.",
+   "panel": {
+    "ad": "Le foto di macchine reggono, i riquadri stock e le fasce colorate no.",
+    "ux": "Catalogo chiaro, poche prove e nessun caso.",
+    "brand": "Il centenario è un patrimonio poco sfruttato."
+   },
+   "w": 2,
+   "wv": "Belle foto di macchine, ma foto stock e impostazione chiaramente datata.",
+   "full": "logos/sito/paglierani-full.jpg",
+   "e": "Belle foto di macchine, il resto è stock e datato"
+  },
+  {
+   "id": "ulma",
+   "nome": "ULMA Packaging",
+   "u": "https://www.ulmapackaging.com/",
+   "dd": "logos/sito/ulma-d.jpg",
+   "dm": "logos/sito/ulma-m.jpg",
+   "s": "val",
+   "v": {
+    "cosa": 3,
+    "ger": 3,
+    "img": 3,
+    "prova": 2,
+    "cta": 3,
+    "marca": 2,
+    "mob": 3,
+    "int": 4,
+    "pul": 3,
+    "vis": 2,
+    "mod": 2,
+    "perc": 4,
+    "cont": 3
+   },
+   "media": 2.76,
+   "cls": "Debole",
+   "titolo": "«The new TFX range of thermoforming machines»",
+   "verd": "ULMA scorrendo chiede «Cosa vuoi confezionare?» con otto settori in cerchi grigi, poi le tecnologie con icone, un disegno di linee, news e due casi studio. Percorso logico, veste vecchia (cerchi grigi, icone sottili, slider).",
+   "pro": [
+    "Ingresso per prodotto da confezionare",
+    "Tecnologie spiegate",
+    "Casi studio con nomi di clienti"
+   ],
+   "contro": [
+    "Cerchi grigi e icone sottili datati",
+    "Slider con frecce",
+    "Etichetta «Contact Us» fissa",
+    "Pochi numeri"
+   ],
+   "fix": "Sostituire i cerchi con foto di confezioni e macchine, aggiungere numeri ai casi.",
+   "panel": {
+    "ad": "Grigio su grigio, icone esili: sembra di 10 anni fa.",
+    "ux": "L'ingresso per prodotto è giusto per chi compra.",
+    "brand": "Il rosso c'è, la personalità no."
+   },
+   "w": 3,
+   "wv": "Ingresso per prodotto logico, ma cerchi e icone da sito vecchio.",
+   "full": "logos/sito/ulma-full.jpg",
+   "e": "Ingresso per prodotto logico, cerchi e icone da sito vecchio"
+  },
+  {
+   "id": "haver",
+   "nome": "Haver & Boecker",
+   "u": "https://www.haverboecker.com/",
+   "dd": "logos/sito/haver-d.jpg",
+   "dm": "logos/sito/haver-m.jpg",
+   "s": "val",
+   "v": {
+    "cosa": 2,
+    "ger": 4,
+    "img": 2,
+    "prova": 3,
+    "cta": 2,
+    "marca": 5,
+    "mob": 3,
+    "int": 2,
+    "pul": 5,
+    "vis": 4,
+    "mod": 4,
+    "perc": 3,
+    "cont": 3
+   },
+   "media": 3.32,
+   "cls": "Solido",
+   "titolo": "«Fascinating engineering. As one.»",
+   "verd": "Sotto lo slogan Haver & Boecker spiega i due mestieri (sfusi e liquidi, reti metalliche), dal 1887, 751 famiglie di brevetti e oltre 150 rappresentanti, poi notizie, fiere, podcast, carriere e casi di innovazione. Marca molto forte; molto spazio a carriere e podcast, poco a macchine e impianti.",
+   "pro": [
+    "Identità forte e coerente (blu e verde lime)",
+    "Numeri su storia, brevetti e rappresentanti",
+    "Calendario fiere",
+    "Casi di innovazione"
+   ],
+   "contro": [
+    "Due mestieri diversi nella stessa home",
+    "Molto spazio a carriere e podcast",
+    "Pochi impianti fotografati",
+    "Contatto solo in fondo"
+   ],
+   "fix": "Un percorso dedicato all'insacco con impianti, casi e contatto.",
+   "panel": {
+    "ad": "Sistema grafico deciso e moderno, fra i più riconoscibili.",
+    "ux": "Il compratore di insaccatrici deve cercare la sua strada.",
+    "brand": "«As one» è una promessa chiara e ripetuta."
+   },
+   "w": 4,
+   "wv": "Marca fortissima, ma l'insacco si perde fra podcast e carriere: corretta ma ordinaria per chi compra.",
+   "full": "logos/sito/haver-full.jpg",
+   "e": "Marca fortissima, ma l'insacco si perde fra podcast e carriere"
+  },
+  {
+   "id": "premiertech",
+   "nome": "Premier Tech",
+   "u": "https://www.premiertech.com/",
+   "dd": null,
+   "dm": null,
+   "s": "val",
+   "v": {
+    "cosa": 2,
+    "ger": 4,
+    "img": 4,
+    "prova": 3,
+    "cta": 2,
+    "marca": 4,
+    "mob": null,
+    "int": 3,
+    "pul": 4,
+    "vis": 4,
+    "mod": 4,
+    "perc": 2,
+    "cont": 3
+   },
+   "media": 3.34,
+   "cls": "Solido",
+   "titolo": null,
+   "verd": "Home di gruppo: sei divisioni (fra cui Systems and Automation, dove sta l'insacco), lavoro in azienda, chi siamo (dal 1923, 31 paesi) e notizie. Pulita e moderna, ma parla a chi cerca lavoro più che a chi compra macchine: l'unico pulsante in alto è «Job openings».",
+   "pro": [
+    "Foto vere di persone e attività",
+    "Divisioni ben presentate",
+    "Storia e presenza in 31 paesi",
+    "Veste attuale e ordinata"
+   ],
+   "contro": [
+    "Nessun percorso per chi compra una linea",
+    "Unico pulsante «Job openings»",
+    "Nessun caso cliente",
+    "Insacco nascosto in una divisione"
+   ],
+   "fix": "Nella divisione Systems and Automation un ingresso diretto per chi compra: impianti, casi, contatto.",
+   "w": 4,
+   "full": "logos/sito/premiertech-full.jpg",
+   "panel": {
+    "ad": "Blu notte e foto curate: corporate moderno.",
+    "ux": "Per chi compra la home è un passaggio in più.",
+    "brand": "Gruppo con identità chiara e tono umano."
+   },
+   "wv": "Pulita e moderna, ma pensata per chi cerca lavoro più che per chi compra macchine.",
+   "e": "Pulita e moderna, però parla a chi cerca lavoro"
+  },
+  {
+   "id": "statec",
+   "nome": "Statec Binder",
+   "u": "https://www.statec-binder.com/",
+   "dd": null,
+   "dm": null,
+   "s": "val",
+   "v": {
+    "cosa": null,
+    "ger": null,
+    "img": null,
+    "prova": null,
+    "cta": null,
+    "marca": null,
+    "mob": null,
+    "int": null,
+    "pul": null,
+    "vis": null,
+    "mod": null,
+    "perc": null,
+    "cont": null
+   },
+   "media": null,
+   "cls": null,
+   "titolo": null,
+   "verd": "Home non letta: il sito ha mostrato una verifica di sicurezza Cloudflare che non si chiude al browser automatico. Non abbiamo aggirato il blocco: da guardare a mano.",
+   "pro": [],
+   "contro": [],
+   "fix": null,
+   "w": null,
+   "e": "Home non letta: bloccata dalla verifica di sicurezza"
+  },
+  {
+   "id": "technipes",
+   "nome": "Technipes",
+   "u": "https://www.technipes.com/",
+   "dd": null,
+   "dm": null,
+   "s": "val",
+   "v": {
+    "cosa": null,
+    "ger": null,
+    "img": null,
+    "prova": null,
+    "cta": null,
+    "marca": null,
+    "mob": null,
+    "int": null,
+    "pul": null,
+    "vis": null,
+    "mod": null,
+    "perc": null,
+    "cont": null
+   },
+   "media": null,
+   "cls": null,
+   "titolo": null,
+   "verd": "Home non letta: il sito ha mostrato una pagina di blocco CloudFilt «Sorry, you are banned» al browser automatico. Non abbiamo aggirato il blocco: da guardare a mano.",
+   "pro": [],
+   "contro": [],
+   "fix": null,
+   "w": null,
+   "e": "Home non letta: accesso bloccato al browser automatico"
+  },
+  {
+   "id": "ima",
+   "nome": "IMA",
+   "u": "https://imagroup.com/",
+   "dd": "logos/sito/ima-d.jpg",
+   "dm": "logos/sito/ima-m.jpg",
+   "s": "val",
+   "v": {
+    "cosa": 4,
+    "ger": 4,
+    "img": 3,
+    "prova": 4,
+    "cta": 4,
+    "marca": 4,
+    "mob": 4,
+    "int": 3,
+    "pul": 4,
+    "vis": 4,
+    "mod": 4,
+    "perc": 4,
+    "cont": 4
+   },
+   "media": 3.85,
+   "cls": "Solido",
+   "titolo": "«The Global Processing and Packaging Leader»",
+   "verd": "IMA dopo il primo schermo guida per settori, tecnologie (con ricerca), linee e macchine con schede, consulenza, gruppo e persone, sostenibilità, IMA Digital, notizie e calendario fiere, poi contatto. Ricca e curata; alcune immagini sono rese 3D e diverse sezioni sono caroselli.",
+   "pro": [
+    "Percorso per settore, tecnologia e macchina",
+    "Schede di macchine con dati",
+    "Calendario fiere con date e città",
+    "Contatto chiaro in fondo"
+   ],
+   "contro": [
+    "Molti caroselli tagliati ai bordi",
+    "Immagini in parte rese 3D",
+    "Pagina lunga e densa"
+   ],
+   "fix": "Meno caroselli, più impianti installati in foto.",
+   "w": 5,
+   "panel": {
+    "ad": "Rosso, bianco e nero coerenti, cura alta ma molti caroselli.",
+    "ux": "Strade chiare per tipi diversi di compratore.",
+    "brand": "Marca solida da leader mondiale."
+   },
+   "wv": "La più curata e completa del settore, ma i caroselli e la cura media la tengono sotto i grandi industriali come Festo o Krones.",
+   "full": "logos/sito/ima-full.jpg",
+   "e": "Ricca e curata per settore, ma troppi caroselli"
+  },
+  {
+   "id": "massini",
+   "nome": "Massini Industries",
+   "u": "https://www.massiniindustries.com/",
+   "dd": "logos/sito/massini-d.jpg",
+   "dm": "logos/sito/massini-m.jpg",
+   "s": "val",
+   "v": {
+    "cosa": 3,
+    "ger": 4,
+    "img": 4,
+    "prova": 2,
+    "cta": 3,
+    "marca": 4,
+    "mob": 3,
+    "int": 3,
+    "pul": 4,
+    "vis": 4,
+    "mod": 4,
+    "perc": 3,
+    "cont": 2
+   },
+   "titolo": "«Technology, Reliability and Innovation»",
+   "verd": "Il sito del gruppo ha l'impostazione più attuale fra quelli Massini: titolo enorme, foto vera di una linea completa al buio con una scia di luce, menu essenziale. Il titolo però sono tre parole che usano tutti; il mestiere si capisce solo dalla frase sotto. Sotto il primo schermo il percorso è logico (chi siamo, clienti, soluzioni, marchi, servizi, persone, magazine), ma i contenuti sono deboli: frasi generiche, grandi spazi grigi vuoti, nessun numero oltre a 50 anni e 70 paesi, nessun caso cliente.",
+   "pro": [
+    "Foto vera di una linea di confezionamento, con luce da studio",
+    "Tipografia grande e menu pulito: sembra un sito di oggi",
+    "Frase chiara su cosa fa il gruppo (trasporto, insacco, pallettizzazione, avvolgimento)"
+   ],
+   "contro": [
+    "Titolo generico («Technology, Reliability and Innovation»)",
+    "«Get in touch» è un link piccolo; su telefono il primo schermo non ha pulsanti",
+    "Nessun numero e nessun marchio del gruppo (MIAL, MF TECNO) in vista"
+   ],
+   "fix": "Titolo sul mestiere e sui settori, un pulsante «Richiedi un preventivo» ben visibile e una riga con i marchi del gruppo e qualche numero.",
+   "panel": {
+    "ad": "Tipografia e foto di livello alto, la scia di luce è un effetto un po' di moda ma funziona.",
+    "ux": "Bello ma muto: il titolo non dice niente e l'azione principale quasi non si vede.",
+    "brand": "Il logo arancio-blu e la foto danno un'aria da gruppo solido; mancano i marchi che lo compongono."
+   },
+   "w": 4,
+   "wv": "Veste attuale e foto vera, ma titolo generico e mancanza di prove la fermano a un sito corretto, non oltre.",
+   "media": 3.38,
+   "cls": "Solido",
+   "e": "Veste attuale e foto vera, titolo generico e contenuti deboli"
+  }
+ ],
+ "cliente": {
+  "sintesi": "Giudicando tutta la home, i tre siti Massini sono tutti Solidi ma in punti diversi della classifica. MF TECNO è seconda su 17 (3,68, dopo IMA): foto vera della linea, la Trio Line è la più bella del gruppo, loghi di clienti e la fascia «Preventivo gratuito» più visibile del confronto; restano lo slider con frecce, le foto stock dei settori e nessun numero. MIAL è settima (3,41): primo schermo moderno ma con una resa 3D, senza pulsante di contatto né prove; sotto però lavora bene, con prodotti, oltre il 50% di energia risparmiata, processo in tre passi, gamma da 1 a 60 t/h e un caso con Monge. Massini Industries è nona (3,38): impostazione più attuale del gruppo e foto vera della linea, ma titolo generico, pulsante piccolo e sezioni sotto con frasi generiche, spazi vuoti e nessun caso cliente. Il riferimento è IMA (3,85), che guida per settori, tecnologie e macchine fino al contatto; Ottevanger (3,65) ha il percorso più ordinato.",
+  "mosse": [
+   [
+    "Su MF TECNO sostituire lo slider con frecce con un'immagine fissa a tutto schermo e una frase sul mestiere e sui settori",
+    "Oggi il titolo è il nome di un prodotto e lo slider è il tratto più datato di una home per il resto forte",
+    "basso"
+   ],
+   [
+    "Aggiungere a MIAL un pulsante «Chiedi un preventivo» sotto il titolo e una riga di prove (anni, impianti, paesi)",
+    "Il primo schermo non porta a nessuna azione e Prove e Azione hanno voto 1, mentre sotto la home è buona",
+    "basso"
+   ],
+   [
+    "Su Massini Industries mettere un titolo sul mestiere, un pulsante di contatto ben visibile e i marchi MIAL e MF TECNO in vista",
+    "Il titolo usa tre parole generiche e «Get in touch» è un link piccolo",
+    "basso"
+   ],
+   [
+    "Riempire le sezioni di Massini Industries con numeri e almeno un caso cliente al posto di frasi generiche e spazi vuoti",
+    "Contenuti ha voto 2, il più basso dei tre siti",
+    "medio"
+   ],
+   [
+    "Su MF TECNO aggiungere una riga di numeri sopra i loghi e foto di linee installate al posto delle foto stock dei settori",
+    "Nessuno dei tre siti mostra numeri come fanno Coperion, Fragola e Haver",
+    "basso"
+   ],
+   [
+    "Su MIAL affiancare o sostituire la resa 3D con foto vere di linee installate, trattate come quelle di MF TECNO",
+    "Le foto vere ben illuminate sono il punto più forte di MF TECNO",
+    "medio"
+   ]
+  ]
+ },
+ "pesi": {
+  "cosa": 1,
+  "ger": 1,
+  "img": 1.5,
+  "prova": 1,
+  "cta": 1,
+  "marca": 1.5,
+  "mob": 1,
+  "int": 1,
+  "pul": 1,
+  "vis": 2,
+  "mod": 2,
+  "perc": 1.5,
+  "cont": 1.5
+ },
+ "mondo": {
+  "n": "Scala mondiale 1-10 ancorata e severa. 10: le home migliori al mondo (Apple, Stripe); 9: gli altri riferimenti qui sotto. 8: i migliori industriali del mondo al loro meglio (livello Festo, Krones, Siemens, ABB). 7: ottimo marchio B2B globale, nettamente sopra ogni azienda di questo settore. 6: eccellente per un costruttore di macchine, come la pagina media di una grande multinazionale. 5: buon sito di settore, professionale, con pochi punti deboli. 4: corretto ma ordinario; 3: datato o debole in più punti; 2: chiaramente datato o trascurato; 1: da rifare. Nel settore delle macchine per mangimi, pet food e confezionamento la pagina tipica sta a 3-4 e nessuna supera 6. Il voto guarda tutta la home ed è un giudizio indicativo.",
+  "top": [
+   {
+    "nome": "Apple",
+    "u": "https://www.apple.com/",
+    "perche": "Un prodotto per schermo, foto perfette su fondo pulito, titoli grandi e due sole azioni: il modello che quasi tutti i siti di prodotto imitano.",
+    "lg": "apple"
+   },
+   {
+    "nome": "Stripe",
+    "u": "https://stripe.com/",
+    "perche": "Spiega un prodotto complesso in una frase, con tipografia curatissima, colore vivo e numeri e clienti visibili subito; è fra le home più citate dai designer.",
+    "lg": "stripe"
+   },
+   {
+    "nome": "Linear",
+    "u": "https://linear.app/",
+    "perche": "Fondo scuro, titolo netto, immagine del prodotto vero e niente di superfluo: riferimento dello stile software degli ultimi anni.",
+    "lg": "linear"
+   },
+   {
+    "nome": "Tesla",
+    "u": "https://www.tesla.com/",
+    "perche": "Immagine a tutto schermo del prodotto, nome e due pulsanti, menu ridotto all'essenziale.",
+    "lg": "tesla"
+   },
+   {
+    "nome": "Rivian",
+    "u": "https://rivian.com/",
+    "perche": "Foto e video del prodotto in uso di grande qualità, tono di marca riconoscibile e azioni chiare.",
+    "lg": "rivian"
+   },
+   {
+    "nome": "Vitra",
+    "u": "https://www.vitra.com/",
+    "perche": "Fotografia d'autore e griglia editoriale: un marchio di prodotto con una personalità visiva fortissima.",
+    "lg": "vitra"
+   },
+   {
+    "nome": "Festo",
+    "u": "https://www.festo.com/",
+    "perche": "Automazione industriale presentata con immagini curate, marchio coerente e un percorso chiaro verso prodotti e contatti.",
+    "lg": "festo"
+   },
+   {
+    "nome": "Hilti",
+    "u": "https://www.hilti.com/",
+    "perche": "Rosso di marca inconfondibile, prodotto vero in primo piano e accesso diretto a catalogo e contatto: B2B ordinato e riconoscibile.",
+    "lg": "hilti"
+   },
+   {
+    "nome": "Krones",
+    "u": "https://www.krones.com/",
+    "perche": "Il punto di riferimento delle macchine di linea: impianti veri ben fotografati, impostazione moderna e messaggio sul mestiere.",
+    "lg": "krones"
+   },
+   {
+    "nome": "Bosch Rexroth",
+    "u": "https://www.boschrexroth.com/",
+    "perche": "Grande gruppo industriale con home pulita, immagini di applicazioni reali e un sistema grafico rigoroso e coerente.",
+    "lg": "boschrexroth"
+   }
+  ]
+ }
+}

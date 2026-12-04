@@ -1,0 +1,867 @@
+{
+ "at": "19/11/2026",
+ "from": "Foglio «Massini Inventore · Catalogo dati», schede Trend e Normative (revisione 9)",
+ "trend": [
+  {
+   "t": "Produzione mondiale di mangimi in crescita, Europa quasi ferma",
+   "f": "Forte",
+   "set": "Mangimi",
+   "ev": "Alltech Outlook 2026: nel 2025 mangimi nel mondo +2,9% a circa 1,44 miliardi di t; Europa 274,06 Mt (+1,0%), Nord America -0,7%. FEFAC: UE-27 2025 a 147,5 Mt (+0,40%); pollame +1,5%, suini -0,5%, bovini stabili.",
+   "mac": "In Europa la domanda verrà da sostituzioni, retrofit e produttività più che da impianti nuovi; le linee complete servono soprattutto in Asia e America Latina, trainate dal pollame.",
+   "d": "21/04/2026; dicembre 2025",
+   "src": [
+    {
+     "u": "https://millingandgrain.com/alltech-agri-food-outlook-2026-feed-survey/",
+     "s": "dic"
+    },
+    {
+     "u": "https://fefac.eu/newsroom/news/eu-compound-feed-production-market-forecast-2025-2/",
+     "s": "ver"
+    }
+   ]
+  },
+  {
+   "t": "L'acquafeed è il segmento che cresce di più",
+   "f": "Forte",
+   "set": "Acquafeed",
+   "ev": "Alltech 2026: acquacoltura +4,7% nel 2025 a 55,47 Mt di mangimi. FAO SOFIA 2026: nel 2024 l'acquacoltura ha superato per la prima volta i 100 Mt (103 Mt).",
+   "mac": "Linee d'insacco e big bag per pellet estrusi grassi e fragili, con cadute ridotte e movimentazione delicata per limitare rotture e fini.",
+   "d": "21/04/2026; 16/06/2026",
+   "src": [
+    {
+     "u": "https://millingandgrain.com/alltech-agri-food-outlook-2026-feed-survey/",
+     "s": "dic"
+    },
+    {
+     "u": "https://www.fao.org/newsroom/detail/sofia-2026--global-fisheries-and-aquaculture-production-reaches-new-highs/en",
+     "s": "ver"
+    }
+   ]
+  },
+  {
+   "t": "Il pet food europeo cresce stabilmente",
+   "f": "Forte",
+   "set": "Pet food",
+   "ev": "FEDIAF (giugno 2026, dati 2024): 49% delle famiglie europee ha un animale; vendite di pet food 29,4 miliardi di euro, circa 8,6 Mt. Alltech 2026: pet food nel mondo +2,4% a 39,28 Mt nel 2025.",
+   "mac": "Conviene puntare su linee d'insacco e pallettizzazione dedicate al pet, più che sul mangime zootecnico, fermo nell'UE.",
+   "d": "giugno 2026; 21/04/2026",
+   "src": [
+    {
+     "u": "https://europeanpetfood.org/about/statistics/",
+     "s": "ver"
+    },
+    {
+     "u": "https://millingandgrain.com/alltech-agri-food-outlook-2026-feed-survey/",
+     "s": "dic"
+    }
+   ]
+  },
+  {
+   "t": "Premiumizzazione del pet food",
+   "f": "Forte",
+   "set": "Pet food",
+   "ev": "Euromonitor: vendite globali di pet care +5,9% a 197,6 miliardi di USD, trainate da prodotti premium. Packaged Facts: nel 2024 il pet food di fascia alta cresce a doppia cifra in unità.",
+   "mac": "Con un prodotto più caro conta di più la precisione di pesatura (ogni grammo regalato costa), la movimentazione delicata e l'aspetto del sacco.",
+   "d": "30/09/2024; 10/07/2025",
+   "src": [
+    {
+     "u": "https://www.euromonitor.com/press/press-releases/september-2024/pet-humanisation-and-premium-products-drive-global-pet-care-sales-up-by-5.9-to-usd197.6-billion-euromonitor-international",
+     "s": "dic"
+    },
+    {
+     "u": "https://www.petfoodindustry.com/blogs-columns/market-report/article/15745484/targeted-premiumization-strategies-in-pet-foods",
+     "s": "dic"
+    }
+   ]
+  },
+  {
+   "t": "Formati più piccoli, più referenze, cambi formato rapidi",
+   "f": "Forte",
+   "set": "Pet food",
+   "ev": "PAYPER (dichiarato dall'azienda): cresce la domanda di sacchi sotto i 5 kg. PMMI 2026: i produttori chiedono cambi formato più rapidi, lotti più corti e più referenze. Premier Tech al Pack Expo 2026: nuova CHRONOS OMK Series per buste preformate.",
+   "mac": "Insaccatrice a bocca aperta con cambio formato automatico da ricetta, senza attrezzi, da circa 1 a 25 kg; oppure un modulo per buste preformate per entrare nei formati piccoli.",
+   "d": "24/02/2026; 13/02/2026; 23/10/2026",
+   "src": [
+    {
+     "u": "https://en.allpetfood.net/entrada/trends-in-pet-food-bagging-innovation-precision-and-efficiency-for-a-growing-industry-56109",
+     "s": "dic"
+    },
+    {
+     "u": "https://www.pmmi.org/news/ai-automation-and-sustainability-lead-packaging-and-processing-trends",
+     "s": "dic"
+    },
+    {
+     "u": "https://www.ptchronos.com/blog/connecting-with-manufacturers-pack-expo-2026",
+     "s": "dic"
+    }
+   ]
+  },
+  {
+   "t": "Dalla plastica alla carta, anche con barriera",
+   "f": "Forte",
+   "set": "Trasversale",
+   "ev": "Innova (via Packaging Insights): il 39% dei consumatori preferisce sacchi di carta o cartoni, il 31% sacchi di plastica. Mondi re/cycle PaperPlus Bag Advanced: carta con film barriera da 20 µm, fino al 60% di plastica in meno (dichiarato dall'azienda).",
+   "mac": "La carta perdona meno della plastica: presa del sacco delicata, chiusura adatta a carta con film sottile, prove di compatibilità sui sacchi del cliente.",
+   "d": "30/04/2025; 12/06/2025",
+   "src": [
+    {
+     "u": "https://www.packaginginsights.com/news/pet-food-packaging-trends-2025.html",
+     "s": "dic"
+    },
+    {
+     "u": "https://www.mondigroup.com/news-and-insight/2025/mondi-launches-recycle-paperplus-bag-advanced-a-sustainable-high-barrier-paper-bag-for-humidity-sensitive-products/",
+     "s": "dic"
+    }
+   ]
+  },
+  {
+   "t": "PPWR: imballaggi tutti riciclabili dal 2030",
+   "f": "Forte",
+   "set": "Trasversale",
+   "ev": "Commissione UE: PPWR applicato dal 12/08/2026; etichette armonizzate dal 2028; dal 2030 limiti allo spazio vuoto, plastica riciclata obbligatoria e imballaggi tutti riciclabili.",
+   "mac": "Entro il 2030 ogni linea dovrà lavorare sacchi monomateriale o di carta; il limite allo spazio vuoto chiede dosaggio e compattazione più precisi. Dettagli nelle normative qui sotto.",
+   "d": "08/11/2026",
+   "src": [
+    {
+     "u": "https://environment.ec.europa.eu/news/new-eu-rules-packaging-enter-application-2026-08-11_en",
+     "s": "ver"
+    }
+   ]
+  },
+  {
+   "t": "Carenza di manodopera: si automatizza prima la pallettizzazione",
+   "f": "Forte",
+   "set": "Trasversale",
+   "ev": "Packaging World: il 65% dei produttori aggiungerà automazione o robot; motivi: costo del lavoro (61%), personale introvabile (33%). Fra chi aggiunge robot, il 39% li mette in pallettizzazione. Ostacoli: costo (50%), spazio (35%), mancanza di tecnici (31%), rigidità ai cambi di imballo (27%).",
+   "mac": "Pallettizzatore robotizzato compatto, programmabile senza tecnico specializzato, venduto con un calcolo chiaro del ritorno dell'investimento.",
+   "d": "05/02/2025; 13/02/2026",
+   "src": [
+    {
+     "u": "https://www.packworld.com/secondary-packaging/robotics/article/22929834/workforce-and-costs-driving-adoption-and-restraint",
+     "s": "dic"
+    },
+    {
+     "u": "https://www.pmmi.org/news/ai-automation-and-sustainability-lead-packaging-and-processing-trends",
+     "s": "dic"
+    }
+   ]
+  },
+  {
+   "t": "Macchine connesse: dashboard, assistenza da remoto, manutenzione predittiva",
+   "f": "Forte",
+   "set": "Trasversale",
+   "ev": "Haver QUAT2RO Connect, PAYPER Pulsar, STATEC BINDER data monitoring (dichiarati dalle aziende). PMMI 2026: la manutenzione predittiva riduce i fermi non pianificati.",
+   "mac": "Pacchetto di serie con OEE, assistenza da remoto e sensori di usura, vendibile anche in abbonamento sull'installato MF TECNO e MIAL. Da fare tenendo conto di Data Act e Cyber Resilience Act.",
+   "d": "marzo 2026; 21/04/2026; 13/02/2026",
+   "src": [
+    {
+     "u": "https://innovationsfood.com/haver-boecker-presents-cutting-edge-packing-technology-at-interpack-2026/",
+     "s": "dic"
+    },
+    {
+     "u": "https://en.allpetfood.net/entrada/payper-strengthens-its-leadership-presenting-its-bottom-up-filling-system-at-interpack-2026-56289",
+     "s": "dic"
+    },
+    {
+     "u": "https://www.pmmi.org/news/ai-automation-and-sustainability-lead-packaging-and-processing-trends",
+     "s": "dic"
+    }
+   ]
+  },
+  {
+   "t": "L'e-commerce è il primo canale del pet food negli USA",
+   "f": "Medio",
+   "set": "Pet food",
+   "ev": "PetfoodIndustry (16/11/2026): l'e-commerce è il primo canale di vendita del pet food negli USA. Packaged Facts prevede che continui a crescere.",
+   "mac": "Sacchi che reggono la spedizione in pacco: saldature più robuste e verificate in linea, sacchi più regolari, eventuale carico diretto in scatola.",
+   "d": "16/11/2026",
+   "src": [
+    {
+     "u": "https://www.petfoodindustry.com/blogs-columns/adventures-in-pet-food/blog/16541609/pet-food-ecommerce-reaches-new-highs",
+     "s": "dic"
+    }
+   ]
+  },
+  {
+   "t": "I sacchi in PE monomateriale sono difficili da saldare",
+   "f": "Medio",
+   "set": "Pet food",
+   "ev": "Packaging Dive: per il PE monomateriale servono nuove tecnologie di saldatura rispetto alla barra calda tradizionale. Mondi e Saga Nutrition: sacco monomateriale ad alta barriera da 3 kg in su (dichiarato dall'azienda).",
+   "mac": "Saldatrici con controllo fine di temperatura e pressione, ricette per ogni film e controllo in linea delle saldature. Buon tema anche per kit di retrofit sull'installato.",
+   "d": "28/05/2024; 05/06/2025",
+   "src": [
+    {
+     "u": "https://www.packagingdive.com/news/pet-food-bag-packaging-flexible-monomaterial-recycling/714587/",
+     "s": "dic"
+    },
+    {
+     "u": "https://www.mondigroup.com/news-and-insight/2025/happier-pets-smarter-packaging-mondi--saga-nutrition-launch-sustainable-solution/",
+     "s": "dic"
+    }
+   ]
+  },
+  {
+   "t": "Linee senza operatore, anche per i sacchi vuoti",
+   "f": "Medio",
+   "set": "Trasversale",
+   "ev": "Haver a Interpack 2026 (dichiarato dall'azienda): RADIMAT-PATHFINDER per la logistica dei sacchi vuoti, robot AMICUS DEPAL che preleva i sacchi vuoti dal pallet. Premier Tech e MG Tech: linee integrate dal primario al fine linea.",
+   "mac": "Modulo che prende i sacchi vuoti dal pallet e alimenta l'insaccatrice senza operatore: l'anello che manca per una linea davvero senza personale.",
+   "d": "marzo 2026; 23/04/2026",
+   "src": [
+    {
+     "u": "https://innovationsfood.com/haver-boecker-presents-cutting-edge-packing-technology-at-interpack-2026/",
+     "s": "dic"
+    },
+    {
+     "u": "https://www.ptchronos.com/news/premier-tech-and-mg-tech-taking-partnership-next-level-interpack-2026",
+     "s": "dic"
+    }
+   ]
+  },
+  {
+   "t": "Controllo qualità con visione e AI lungo la linea",
+   "f": "Medio",
+   "set": "Trasversale",
+   "ev": "Haver QUAT2RO (dichiarato dall'azienda): controlli automatici di tipo di sacco, valvola, perdite di prodotto e saldatura, con scarto prima del pallettizzatore.",
+   "mac": "Telecamere con software di analisi, anche in retrofit, che scartano i sacchi difettosi prima della pallettizzazione.",
+   "d": "marzo 2026; 13/02/2026",
+   "src": [
+    {
+     "u": "https://innovationsfood.com/haver-boecker-presents-cutting-edge-packing-technology-at-interpack-2026/",
+     "s": "dic"
+    },
+    {
+     "u": "https://www.pmmi.org/news/ai-automation-and-sustainability-lead-packaging-and-processing-trends",
+     "s": "dic"
+    }
+   ]
+  },
+  {
+   "t": "Gara di velocità su FFS e pallettizzatori",
+   "f": "Medio",
+   "set": "Mangimi, prodotti sfusi",
+   "ev": "STATEC BINDER STRATOSPAC: FFS fino a 2.800 sacchi/ora per 20-30 kg. AVENTUS TOPAS XL: 2.600 sacchi/ora. NEWTEC AURUM Rosso: pallettizzatore fino a 2.800 sacchi/ora (tutti dichiarati dalle aziende).",
+   "mac": "Per la gamma alta servono FFS e pallettizzatore nella fascia 2.500-2.800 sacchi/ora con cambio bobina automatico, per non restare fuori dalle gare dei grandi impianti.",
+   "d": "pagina non datata; marzo 2026",
+   "src": [
+    {
+     "u": "https://www.statec-binder.com/en/solutions/stratosline/stratospac",
+     "s": "dic"
+    },
+    {
+     "u": "https://innovationsfood.com/haver-boecker-presents-cutting-edge-packing-technology-at-interpack-2026/",
+     "s": "dic"
+    }
+   ]
+  },
+  {
+   "t": "Energia: meno aria compressa e meno kWh",
+   "f": "Medio",
+   "set": "Mangimi",
+   "ev": "Kraftblock: un mangimificio consuma circa 40-60 kWh per tonnellata, metà elettricità e metà calore; pellettatura fino a 25 kWh/t. Concorrenti con recupero di energia e macchine senza aria compressa (dichiarato dalle aziende).",
+   "mac": "MIAL: misura dei consumi per reparto, recupero di calore. MF TECNO: macchine senza aria compressa, azionamenti rigenerativi, kWh per sacco mostrati sul pannello.",
+   "d": "non datata; marzo 2026",
+   "src": [
+    {
+     "u": "https://www.kraftblock.com/blog/reducing-emissions-in-animal-feed-production",
+     "s": "dic"
+    },
+    {
+     "u": "https://innovationsfood.com/haver-boecker-presents-cutting-edge-packing-technology-at-interpack-2026/",
+     "s": "dic"
+    }
+   ]
+  },
+  {
+   "t": "Polveri e igiene",
+   "f": "Medio",
+   "set": "Trasversale",
+   "ev": "PAYPER a Interpack 2026: riempimento dal basso per polveri fini, telaio più facile da pulire (dichiarato). Premier Tech al Pack Expo 2026: pallettizzatore TOMA in inox per applicazioni igieniche.",
+   "mac": "Versione per polveri con riempimento dal basso e aspirazione integrata; versione in inox lavabile per pet food e alimentare.",
+   "d": "21/04/2026; 23/10/2026",
+   "src": [
+    {
+     "u": "https://en.allpetfood.net/entrada/payper-strengthens-its-leadership-presenting-its-bottom-up-filling-system-at-interpack-2026-56289",
+     "s": "dic"
+    },
+    {
+     "u": "https://www.ptchronos.com/blog/connecting-with-manufacturers-pack-expo-2026",
+     "s": "dic"
+    }
+   ]
+  },
+  {
+   "t": "Tracciabilità della soia con l'EUDR",
+   "f": "Medio",
+   "set": "Mangimi",
+   "ev": "FEFAC: con l'EUDR dal 30/12/2026 stima per il 2026/27 un ammanco di farina di soia nell'UE di almeno circa 5 Mt (circa 20%) e un costo extra fino a 1,05 miliardi di euro.",
+   "mac": "MIAL: silos e percorsi separati per materie prime conformi, lotto registrato in automatico. MF TECNO: codice lotto e QR su sacco e pallet.",
+   "d": "2026, data non indicata",
+   "src": [
+    {
+     "u": "https://fefac.eu/newsroom/news/eudr-implementation-fefac-feed-supply-chain-disruption-risk-assessment-economic-impact-for-soybean-meal/",
+     "s": "ver"
+    }
+   ]
+  },
+  {
+   "t": "Proteine da insetti: il settore rallenta",
+   "f": "Medio",
+   "set": "Nuove proteine",
+   "ev": "AgFunderNews: liquidazione giudiziaria di Ÿnsect (oltre 500 M$ raccolti); nel 2025 fallimenti o chiusure di Agronutris, ENORM, Inseco. Insect Institute: negli insetti per mangimi il costo è da 2 a 10 volte quello di soia o farina di pesce.",
+   "mac": "Non conviene progettare linee dedicate; al massimo pesatura e insacco di precisione per piccoli lotti di farine costose.",
+   "d": "12/03/2025",
+   "src": [
+    {
+     "u": "https://agfundernews.com/judicial-liquidation-for-ynsect-as-insect-farming-sector-struggles-to-become-competitive",
+     "s": "dic"
+    }
+   ]
+  }
+ ],
+ "norm": [
+  {
+   "t": "Regolamento Macchine (UE) 2023/1230",
+   "sc": [
+    [
+     "2027-01-20",
+     "si applica"
+    ]
+   ],
+   "p": "Alta",
+   "da": "20 gennaio 2027",
+   "req": "Nuovi requisiti di sicurezza: protezione da manomissioni e attacchi informatici del software e dei comandi di sicurezza, sistemi che apprendono da soli, istruzioni digitali, nuova dichiarazione di conformità.",
+   "imp": "Vale per ogni insaccatrice, pallettizzatore, trasportatore o linea venduta in UE dal 20/01/2027: fascicoli tecnici, analisi dei rischi e PLC di sicurezza protetti, con registro degli interventi sul software. Opportunità: quadri 'secure by design', manuali digitali, retrofit per chi modifica impianti esistenti.",
+   "u": "https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/machinery_en",
+   "ver": "Verificato sulla pagina della Commissione. Il testo originale su EUR-Lex riporta ancora 14/01/2027 (errore poi rettificato). L'industria chiede di rinviare i requisiti cyber a dicembre 2027: non ancora deciso.",
+   "s": "ver"
+  },
+  {
+   "t": "Regolamento imballaggi PPWR (UE) 2025/40",
+   "sc": [
+    [
+     "2030-01-01",
+     "obblighi principali"
+    ]
+   ],
+   "p": "Alta",
+   "da": "In vigore dal 12/08/2026; obblighi principali dal 1/1/2030",
+   "req": "Imballaggi riciclabili e ridotti al minimo; plastica con quota minima di riciclato (10% dal 2030 per gli imballaggi a contatto con mangimi e pet food, 35% per gli altri); spazio vuoto massimo 50%; 40% degli imballaggi da trasporto riutilizzabili, film e reggette compresi, dal 2030.",
+   "imp": "Il più forte per MF TECNO: sacchi monomateriale (PE o carta), film più sottili e riciclati, sacchi più pieni. Le insaccatrici dovranno gestire materiali meno rigidi, saldature su PE mono e carta, controllo di riempimento e volume. Pallettizzazione con meno film e interfalde riutilizzabili. Possibile linea 'PPWR-ready' e retrofit.",
+   "u": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R0040",
+   "ver": "Date e percentuali verificate su EUR-Lex. Molte date dipendono da atti di esecuzione non ancora adottati. Da rileggere l'art. 29 sull'esenzione dal riuso degli imballaggi flessibili per mangimi.",
+   "s": "ver"
+  },
+  {
+   "t": "Cyber Resilience Act (UE) 2024/2847",
+   "sc": [
+    [
+     "2027-12-11",
+     "tutti gli obblighi"
+    ]
+   ],
+   "p": "Alta",
+   "da": "Segnalazioni dall'11/09/2026; resto dall'11/12/2027",
+   "req": "PLC, HMI, gateway, software e teleassistenza devono essere sicuri fin dal progetto, ricevere aggiornamenti di sicurezza per almeno 5 anni e avere una gestione delle vulnerabilità. Vulnerabilità sfruttate e incidenti gravi vanno segnalati all'ENISA entro 24 e 72 ore.",
+   "imp": "Riguarda le macchine connesse (teleassistenza, collegamento a MES o ERP, richiesto anche per l'iperammortamento). Servono gestione delle vulnerabilità, distinta del software (SBOM) e aggiornamenti sicuri. Opportunità: servizio di aggiornamento in abbonamento.",
+   "u": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2847",
+   "ver": "Date verificate (art. 71). Da chiarire se le segnalazioni dal 2026 valgono anche per le macchine vendute prima del 2027.",
+   "s": "ver"
+  },
+  {
+   "t": "Nuovo Piano Transizione 5.0: iperammortamento (L. 199/2025)",
+   "sc": [
+    [
+     "2028-09-30",
+     "fine investimenti agevolati"
+    ]
+   ],
+   "p": "Alta",
+   "da": "Investimenti dal 1/1/2026 al 30/9/2028",
+   "req": "Deduzione maggiorata per beni strumentali nuovi 4.0 interconnessi: 180% fino a 2,5 M€, 100% fra 2,5 e 10 M€, 50% fra 10 e 20 M€. Pratiche sulla piattaforma GSE e perizia asseverata.",
+   "imp": "È la leva commerciale principale per i clienti italiani. Le macchine vanno vendute pronte per l'interconnessione e con la documentazione per la perizia. Conviene anticipare le offerte prima di settembre 2028.",
+   "u": "https://www.mimit.gov.it/it/incentivi/nuovo-piano-transizione-5-0-iperammortamento",
+   "ver": "Verificato sulla pagina MIMIT. Solo da fonti secondarie: tolto il vincolo di beni prodotti in UE (vale anche per i concorrenti extra-UE). La legge di bilancio 2027 potrebbe cambiare la misura.",
+   "s": "ver"
+  },
+  {
+   "t": "Data Act (UE) 2023/2854",
+   "sc": [],
+   "p": "Media",
+   "da": "Per le macchine vendute dopo il 12/09/2026",
+   "req": "Il cliente deve poter accedere facilmente ai dati generati dalla macchina, in formato leggibile, e passarli a terzi di sua scelta. Vietate le clausole abusive sui dati.",
+   "imp": "Insaccatrici, pallettizzatori e impianti connessi devono esporre i dati di produzione al cliente con interfacce documentate. Va rivisto il modello di teleassistenza basato sui dati in esclusiva. Opportunità: portale o API dati come argomento di vendita.",
+   "u": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2854",
+   "ver": "Date verificate (art. 50). Le piccole imprese sono esenti e le medie hanno un regime transitorio: da verificare la categoria di Massini.",
+   "s": "ver"
+  },
+  {
+   "t": "ATEX: Direttive 2014/34/UE e 1999/92/CE",
+   "sc": [],
+   "p": "Media",
+   "da": "In vigore; nuova guida (6a ed.) gennaio 2026",
+   "req": "Apparecchi usati con polveri esplosive (cereali, farine, mangimi) certificati per categoria; il cliente classifica le zone e valuta il rischio di esplosione.",
+   "imp": "Non è nuovo, ma è centrale per MIAL (elevatori, redler, macinazione, silos, aspirazione) e per l'insacco di prodotti polverulenti. Opportunità di retrofit: sfoghi e soppressione delle esplosioni, isolamento, sensori di velocità e disallineamento sugli elevatori.",
+   "u": "https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/equipment-potentially-explosive-atmospheres-atex_en",
+   "ver": "Verificato sulla fonte. Non controllati gli aggiornamenti delle norme armonizzate EN.",
+   "s": "ver"
+  },
+  {
+   "t": "USA: NFPA 660 (2025) sulle polveri combustibili, regole OSHA",
+   "sc": [],
+   "p": "Media",
+   "da": "Edizione 2025; revisione nel ciclo 2027",
+   "req": "Un unico standard che riunisce NFPA 61, 652, 654 e altri: analisi del rischio polveri e misure contro le esplosioni. OSHA applica norme generali e la 29 CFR 1910.272 per gli impianti cereali.",
+   "imp": "Requisito di fatto per esportare negli USA impianti per mangimi e insacco di polveri: isolamento e sfogo delle esplosioni, monitoraggio degli elevatori, documentazione in stile NFPA. Opportunità: pacchetti 'NFPA 660-ready'.",
+   "u": "https://www.nfpa.org/codes-and-standards/nfpa-660-standard-development/660",
+   "ver": "Verificato sul sito NFPA. Non verificata l'adozione da parte dei singoli stati.",
+   "s": "ver"
+  },
+  {
+   "t": "EUDR, Regolamento deforestazione (UE) 2023/1115, modificato dal 2025/2650",
+   "sc": [
+    [
+     "2026-12-30",
+     "grandi e medie imprese"
+    ],
+    [
+     "2027-06-30",
+     "piccole imprese"
+    ]
+   ],
+   "p": "Bassa",
+   "da": "30/12/2026 (grandi e medie imprese); 30/6/2027 (piccole)",
+   "req": "Chi immette sul mercato soia, palma e derivati deve dimostrare che non vengono da deforestazione, con geolocalizzazione.",
+   "imp": "Indiretto: i mangimifici che usano soia dovranno tracciare e separare i lotti. Opportunità per MIAL: silos e linee dedicate, tracciabilità dei lotti dal ricevimento all'insacco.",
+   "u": "https://eur-lex.europa.eu/eli/reg/2025/2650/oj/eng",
+   "ver": "Date verificate su EUR-Lex. Non verificato l'esito della revisione di maggio 2026, che potrebbe cambiare i prodotti coperti.",
+   "s": "ver"
+  },
+  {
+   "t": "AI Act (UE) 2024/1689, modificato dal Reg. (UE) 2026/1744",
+   "sc": [
+    [
+     "2028-08-02",
+     "si applica"
+    ]
+   ],
+   "p": "Bassa",
+   "da": "Dal 2 agosto 2028",
+   "req": "L'IA usata come componente di sicurezza di una macchina è ad alto rischio; i requisiti passano dentro il Regolamento Macchine tramite atti delegati.",
+   "imp": "Conta solo se si usa l'IA in funzioni di sicurezza (per esempio visione artificiale che ferma il robot pallettizzatore). Impatto basso per controllo qualità e ottimizzazione.",
+   "u": "https://eur-lex.europa.eu/legal-content/en/TXT/HTML/?uri=OJ:L_202601744",
+   "ver": "Verificato sulla fonte. Il contenuto degli atti delegati non è ancora noto.",
+   "s": "ver"
+  }
+ ],
+ "svil": {
+  "at": "2026-11-20",
+  "t": [
+   {
+    "k": "igiene",
+    "t": "Igiene, polveri e pulizia rapida",
+    "q": "Macchine in inox facili da lavare, chiuse alla polvere, con meno tempo di pulizia fra un prodotto e l'altro.",
+    "ln": [
+     "Nutrex 7 Series",
+     "ExMax S1021",
+     "Micro Dosing Unit (MDU)",
+     "Estrusore monovite PX190",
+     "Cavi rilevabili dal metal detector",
+     "CleanDrop e CleanTray",
+     "CHRONOS OMP-2090 B",
+     "CHRONOS VPF Series",
+     "Sistema di riempimento bottom-up",
+     "INTEGRA IVx",
+     "INTEGRA IV",
+     "Vegatronic 6400 ML",
+     "FM 400",
+     "HKE Series",
+     "BV Core 260",
+     "MechaTron Coni-Flex",
+     "MIAL CLEAN Tubular Chain Conveyor"
+    ],
+    "bm": [
+     [
+      "INTEGRA IV",
+      "Pulizia interna"
+     ],
+     [
+      "CleanDrop e CleanTray",
+      "Riduzione del trascinamento (CleanDrop, test su caffè macinato)"
+     ],
+     [
+      "FM 400",
+      "Protezione elettronica esterna"
+     ]
+    ],
+    "tr": [
+     "Polveri e igiene",
+     "Il pet food europeo cresce stabilmente"
+    ],
+    "nr": [
+     "ATEX: Direttive 2014/34/UE e 1999/92/CE",
+     "USA: NFPA 660 (2025) sulle polveri combustibili, regole OSHA"
+    ],
+    "mi": "Trasporti e macinazione chiusi alla polvere, con sfoghi e sensori ATEX già previsti, e versione NFPA 660 per gli USA.",
+    "mf": "Versione inox lavabile per pet food e alimentare, componenti sospesi e non a pavimento, riempimento dal basso per le polveri fini."
+   },
+   {
+    "k": "formato",
+    "t": "Cambi formato rapidi e più referenze",
+    "q": "Lotti più corti e più formati sulla stessa linea: cambio formato da ricetta, senza attrezzi, in pochi minuti.",
+    "ln": [
+     "MechaTron Coni-Flex",
+     "CHRONOS OMK Series",
+     "AMICUS DEPAL/PAL",
+     "MGS MatriX SL",
+     "ORBITA-L",
+     "FPC6",
+     "HKE Series",
+     "Termoformatrici TFX",
+     "Visual Pallet Design",
+     "BV Core 260",
+     "E-CO FLEX LIDDING",
+     "Vegatronic 6400 ML",
+     "Linea pet food minimamente processato"
+    ],
+    "bm": [
+     [
+      "MGS MatriX SL",
+      "Cambio formato"
+     ],
+     [
+      "HKE Series",
+      "Cambio formato preformate"
+     ],
+     [
+      "E-CO FLEX LIDDING",
+      "Formati gestiti"
+     ]
+    ],
+    "tr": [
+     "Formati più piccoli, più referenze, cambi formato rapidi",
+     "Carenza di manodopera: si automatizza prima la pallettizzazione"
+    ],
+    "nr": [],
+    "mf": "Insaccatrice a bocca aperta con cambio formato automatico da ricetta, da circa 1 a 25 kg; riconoscimento automatico di utensili e formati; modulo per buste preformate per entrare nei formati piccoli."
+   },
+   {
+    "k": "connessa",
+    "t": "Macchina connessa: dati, assistenza remota, predittiva",
+    "q": "Controllo da browser o cloud, OEE, assistenza da remoto, dati aperti al cliente e manutenzione predittiva.",
+    "ln": [
+     "Nutrex 7 Series",
+     "Fioccatrice OLFC",
+     "Estrusore monovite PX190",
+     "Essiccatoio continuo serie FR",
+     "Selezionatrice ponderale QW260",
+     "INTEGRA IV",
+     "MS 250",
+     "FM 400",
+     "HKE Series",
+     "Termoformatrici TFX",
+     "IMA Sandbox e AlgoMarket",
+     "Nuova generazione TLM"
+    ],
+    "bm": [],
+    "tr": [
+     "Macchine connesse: dashboard, assistenza da remoto, manutenzione predittiva"
+    ],
+    "nr": [
+     "Cyber Resilience Act (UE) 2024/2847",
+     "Data Act (UE) 2023/2854",
+     "Nuovo Piano Transizione 5.0: iperammortamento (L. 199/2025)"
+    ],
+    "mi": "Pacchetto dati di serie per mangimificio: consumi per reparto, OEE, sensori di usura su elevatori e mulini.",
+    "mf": "OEE, assistenza remota e sensori di usura di serie, anche in abbonamento sull'installato; interfaccia dati documentata per il Data Act e aggiornamenti sicuri per il Cyber Resilience Act."
+   },
+   {
+    "k": "autoreg",
+    "t": "Regolazione automatica e intelligenza artificiale",
+    "q": "La macchina corregge da sola i parametri in produzione: rulli, densità, peso, avvio e arresto.",
+    "ln": [
+     "Kubex 5",
+     "Maltomat IV",
+     "Nutrex 7 Series",
+     "ExMax S1021",
+     "EXPRO AI",
+     "Selezionatrice ponderale QW260",
+     "INTEGRA IVx",
+     "New Picking Station (NPS)",
+     "IMA Sandbox e AlgoMarket"
+    ],
+    "bm": [
+     [
+      "Nutrex 7 Series",
+      "Scarti evitati con StepFlow"
+     ]
+    ],
+    "tr": [
+     "Controllo qualità con visione e AI lungo la linea"
+    ],
+    "nr": [
+     "Regolamento Macchine (UE) 2023/1230",
+     "AI Act (UE) 2024/1689, modificato dal Reg. (UE) 2026/1744"
+    ],
+    "mi": "Regolazione automatica della distanza dei rulli su mulini e pellettatrici in base a corrente e portata.",
+    "mf": "Retroazione dal controllo peso alla pesatrice senza fermare la linea; visione che riconosce sacchi difettosi."
+   },
+   {
+    "k": "automazione",
+    "t": "Linee senza operatore",
+    "q": "Robot dal sacco vuoto al pallet pieno, programmabili senza un tecnico specializzato.",
+    "ln": [
+     "AMICUS DEPAL/PAL",
+     "CHRONOS VPF Series",
+     "CHRONOS OMP-2090 B",
+     "Incappucciatrice nVenia VSH",
+     "Insaccatrici a bocca aperta nVenia VLA, VBA, VLR",
+     "New Picking Station (NPS)",
+     "Nuova generazione TLM",
+     "SOMIC 202",
+     "lightline case packer",
+     "Visual Pallet Design"
+    ],
+    "bm": [
+     [
+      "AMICUS DEPAL/PAL",
+      "Produzione DEPAL (con insaccatrice e applicatore)"
+     ],
+     [
+      "CHRONOS OMP-2090 B",
+      "Capacità"
+     ]
+    ],
+    "tr": [
+     "Carenza di manodopera: si automatizza prima la pallettizzazione",
+     "Linee senza operatore, anche per i sacchi vuoti",
+     "Gara di velocità su FFS e pallettizzatori"
+    ],
+    "nr": [
+     "Regolamento Macchine (UE) 2023/1230"
+    ],
+    "mf": "Modulo che preleva i sacchi vuoti dal pallet e alimenta l'insaccatrice; pallettizzatore robotizzato compatto con calcolo del ritorno dell'investimento; FFS e pallettizzatori nella fascia 2.500-2.800 sacchi/h."
+   },
+   {
+    "k": "precisione",
+    "t": "Precisione di dosaggio e controllo in linea",
+    "q": "Meno grammi regalati, controllo del peso e dei difetti su ogni sacco, scarto prima del pallettizzatore.",
+    "ln": [
+     "Micro Dosing Unit (MDU)",
+     "CHRONOS OMP-2090 B",
+     "Selezionatrice ponderale QW260",
+     "DewTector",
+     "INTEGRA IV",
+     "INTEGRA IVx",
+     "ORBITA-L",
+     "Cavi rilevabili dal metal detector"
+    ],
+    "bm": [
+     [
+      "CHRONOS OMP-2090 B",
+      "Precisione"
+     ],
+     [
+      "Micro Dosing Unit (MDU)",
+      "Precisione su lotto da 5 kg"
+     ],
+     [
+      "ORBITA-L",
+      "Controllo peso"
+     ]
+    ],
+    "tr": [
+     "Premiumizzazione del pet food",
+     "Controllo qualità con visione e AI lungo la linea",
+     "PPWR: imballaggi tutti riciclabili dal 2030"
+    ],
+    "nr": [
+     "Regolamento imballaggi PPWR (UE) 2025/40"
+    ],
+    "mi": "Microdosaggio di additivi e premiscele per piccoli lotti.",
+    "mf": "Pesatura più precisa per il pet food premium; controllo del riempimento e del volume per il limite allo spazio vuoto del PPWR; telecamere anche in retrofit."
+   },
+   {
+    "k": "imballi",
+    "t": "Sacchi riciclabili: carta e monomateriale",
+    "q": "Lavorare carta e PE monomateriale, film più sottili, saldature controllate: dal 2030 è obbligatorio in UE.",
+    "ln": [
+     "MS 250",
+     "FPC6",
+     "BV Core 260",
+     "Termoformatrici TFX",
+     "HKE Series",
+     "E-CO FLEX LIDDING"
+    ],
+    "bm": [],
+    "tr": [
+     "PPWR: imballaggi tutti riciclabili dal 2030",
+     "Dalla plastica alla carta, anche con barriera",
+     "I sacchi in PE monomateriale sono difficili da saldare"
+    ],
+    "nr": [
+     "Regolamento imballaggi PPWR (UE) 2025/40"
+    ],
+    "mf": "Linea «PPWR-ready»: presa del sacco delicata per la carta, saldatrici con controllo fine di temperatura e pressione e ricette per ogni film, controllo in linea delle saldature; kit di retrofit sull'installato."
+   },
+   {
+    "k": "manut",
+    "t": "Meno manutenzione, più durata",
+    "q": "Meno parti mobili, niente bagni d'olio, componenti che durano di più e si cambiano in fretta.",
+    "ln": [
+     "Kubex 5",
+     "Fioccatrice OLFC",
+     "Pellettatrice PM30-6",
+     "Steam Mixer riprogettato",
+     "CHRONOS VPF Series",
+     "MS 250",
+     "MIAL CLEAN Tubular Chain Conveyor",
+     "Sistema di riempimento bottom-up"
+    ],
+    "bm": [
+     [
+      "Fioccatrice OLFC",
+      "Durata rulli"
+     ],
+     [
+      "CHRONOS VPF Series",
+      "Parti mobili"
+     ],
+     [
+      "Fioccatrice OLFC",
+      "Vibrazioni"
+     ]
+    ],
+    "tr": [
+     "Macchine connesse: dashboard, assistenza da remoto, manutenzione predittiva"
+    ],
+    "nr": [],
+    "mi": "Lubrificazione centralizzata, sollevatori e paranchi integrati per i cambi di filiera e rulli, alberi estraibili da entrambi i lati.",
+    "mf": "Meno parti mobili nelle insaccatrici e azionamenti senza bagno d'olio."
+   },
+   {
+    "k": "energia",
+    "t": "Meno energia e meno aria compressa",
+    "q": "Consumi più bassi della classe, recupero di calore, consumi misurati e mostrati.",
+    "ln": [
+     "Kubex 5",
+     "Fioccatrice OLFC",
+     "ExMax S1021",
+     "Forno-essiccatoio CBHD1200",
+     "Essiccatoio continuo serie FR",
+     "Termoformatrici TFX"
+    ],
+    "bm": [
+     [
+      "Fioccatrice OLFC",
+      "Consumo energetico"
+     ]
+    ],
+    "tr": [
+     "Energia: meno aria compressa e meno kWh"
+    ],
+    "nr": [
+     "Nuovo Piano Transizione 5.0: iperammortamento (L. 199/2025)"
+    ],
+    "mi": "Misura dei consumi per reparto e recupero di calore; la pellettatura arriva fino a 25 kWh/t.",
+    "mf": "Macchine senza aria compressa, azionamenti rigenerativi, kWh per sacco sul pannello."
+   },
+   {
+    "k": "delicato",
+    "t": "Prodotto delicato e pet food meno lavorato",
+    "q": "Carne fresca, cotture delicate, pellet fragili: meno cadute e movimentazione più dolce.",
+    "ln": [
+     "Linea pet food minimamente processato",
+     "Estrusore monovite PX190",
+     "Forno-essiccatoio CBHD1200",
+     "MIAL CLEAN Tubular Chain Conveyor",
+     "Sistema di riempimento bottom-up"
+    ],
+    "bm": [
+     [
+      "Estrusore monovite PX190",
+      "Carne fresca in formula"
+     ]
+    ],
+    "tr": [
+     "L'acquafeed è il segmento che cresce di più",
+     "Premiumizzazione del pet food",
+     "Il pet food europeo cresce stabilmente"
+    ],
+    "nr": [],
+    "mi": "Trasporti delicati per estrusi e pellet fragili, meno rotture e fini.",
+    "mf": "Insacco e big bag con cadute ridotte per pellet estrusi grassi e fragili."
+   },
+   {
+    "k": "retrofit",
+    "t": "Retrofit e moduli sugli impianti esistenti",
+    "q": "In Europa si sostituisce e si aggiorna più che costruire nuovo: moduli che si montano su ciò che c'è.",
+    "ln": [
+     "Cavi rilevabili dal metal detector",
+     "CleanDrop e CleanTray",
+     "Steam Mixer riprogettato",
+     "Portable Chain-Vey",
+     "Incappucciatrice nVenia VSH"
+    ],
+    "bm": [],
+    "tr": [
+     "Produzione mondiale di mangimi in crescita, Europa quasi ferma",
+     "I sacchi in PE monomateriale sono difficili da saldare",
+     "Controllo qualità con visione e AI lungo la linea"
+    ],
+    "nr": [
+     "Regolamento Macchine (UE) 2023/1230",
+     "Regolamento imballaggi PPWR (UE) 2025/40",
+     "ATEX: Direttive 2014/34/UE e 1999/92/CE"
+    ],
+    "mi": "Kit ATEX (sfoghi, sensori di velocità e disallineamento sugli elevatori) e aggiornamenti di produttività per mangimifici esistenti.",
+    "mf": "Kit di saldatura per carta e PE mono, telecamere di controllo e connettività da montare sull'installato."
+   },
+   {
+    "k": "tracc",
+    "t": "Tracciabilità dei lotti",
+    "q": "Lotto registrato in automatico dal ricevimento al pallet, per audit e per l'EUDR sulla soia.",
+    "ln": [
+     "Selezionatrice ponderale QW260",
+     "Estrusore monovite PX190",
+     "Nutrex 7 Series"
+    ],
+    "bm": [],
+    "tr": [
+     "Tracciabilità della soia con l'EUDR"
+    ],
+    "nr": [
+     "EUDR, Regolamento deforestazione (UE) 2023/1115, modificato dal 2025/2650"
+    ],
+    "mi": "Silos e percorsi separati per materie prime conformi, lotto registrato in automatico.",
+    "mf": "Codice lotto e QR su sacco e pallet, log di tracciabilità sul pannello."
+   },
+   {
+    "k": "ingresso",
+    "t": "Macchine semplici d'ingresso gamma",
+    "q": "Versioni compatte ed economiche per chi automatizza per la prima volta: costo e spazio sono i primi ostacoli.",
+    "ln": [
+     "BV Core 260",
+     "SOMIC 202",
+     "lightline case packer",
+     "CHRONOS OMK Series"
+    ],
+    "bm": [
+     [
+      "SOMIC 202",
+      "Produttività"
+     ],
+     [
+      "BV Core 260",
+      "Velocità"
+     ]
+    ],
+    "tr": [
+     "Carenza di manodopera: si automatizza prima la pallettizzazione"
+    ],
+    "nr": [],
+    "mf": "Insaccatrice e pallettizzatore in versione base, compatti e standardizzati, per clienti piccoli e mercati sensibili al prezzo."
+   }
+  ]
+ }
+}

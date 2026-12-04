@@ -1,0 +1,2188 @@
+{
+ "n": "siti ufficiali letti il 20/11/2026 (la fonte è in ogni cella)",
+ "assi": [
+  [
+   "tub",
+   "Tubolare a catena"
+  ],
+  [
+   "red",
+   "Catena (redler)"
+  ],
+  [
+   "ele",
+   "Elevatori a tazze"
+  ],
+  [
+   "coc",
+   "Coclee"
+  ],
+  [
+   "nas",
+   "Nastri"
+  ],
+  [
+   "spi",
+   "Spirale flessibile"
+  ],
+  [
+   "pne",
+   "Pneumatico"
+  ],
+  [
+   "sil",
+   "Silos"
+  ],
+  [
+   "imm",
+   "Impianti mangimi"
+  ],
+  [
+   "ipf",
+   "Impianti pet food"
+  ],
+  [
+   "ins",
+   "Insaccatrici"
+  ],
+  [
+   "ver",
+   "Verticali VFFS"
+  ],
+  [
+   "flo",
+   "Flow pack"
+  ],
+  [
+   "big",
+   "Big bag"
+  ],
+  [
+   "pes",
+   "Pesatrici"
+  ],
+  [
+   "chi",
+   "Chiusura sacchi"
+  ],
+  [
+   "car",
+   "Incartonatrici"
+  ],
+  [
+   "far",
+   "Fardellatrici"
+  ],
+  [
+   "pck",
+   "Pick & place"
+  ],
+  [
+   "pal",
+   "Pallettizzatori"
+  ],
+  [
+   "avv",
+   "Avvolgitori"
+  ]
+ ],
+ "div": {
+  "mial": [
+   "tub",
+   "red",
+   "ele",
+   "coc",
+   "nas",
+   "spi",
+   "pne",
+   "sil",
+   "imm",
+   "ipf"
+  ],
+  "mf": [
+   "ins",
+   "ver",
+   "flo",
+   "big",
+   "pes",
+   "chi",
+   "car",
+   "far",
+   "pck",
+   "pal",
+   "avv"
+  ]
+ },
+ "az": {
+  "massini": {
+   "tub": [
+    1,
+    "Trasportatore tubolare a catena",
+    "https://www.mialtecno.com/trasporto-tubolare-a-catena/"
+   ],
+   "red": [
+    1,
+    "Trasportatore a catena redler e a palette",
+    "https://www.mialtecno.com/trasportatore-a-catena-redler/"
+   ],
+   "ele": [
+    1,
+    "Elevatore a tazze e a tazze basculanti",
+    "https://www.mialtecno.com/elevatore-a-tazze/"
+   ],
+   "coc": [
+    1,
+    "Estrattore e trasportatori a coclea",
+    "https://www.mialtecno.com/trasportatore-a-coclea-tubolare/"
+   ],
+   "nas": [
+    1,
+    "Trasportatore a nastro con Bandebord",
+    "https://www.mialtecno.com/trasportatore-a-nastro-con-bandebord/"
+   ],
+   "spi": [
+    1,
+    "Trasportatore a spirale flessibile",
+    "https://www.mialtecno.com/trasportatore-a-spirale-flessibile-o-45-60-90-125/"
+   ],
+   "pne": [
+    1,
+    "Trasportatore pneumatico",
+    "https://www.mialtecno.com/trasportatore-pneumatico/"
+   ],
+   "sil": [
+    1,
+    "Silos e sistemi, silos in vetroresina",
+    "https://www.mialtecno.com/silos-sistemi/"
+   ],
+   "imm": [
+    1,
+    "Impianti produzione mangimi",
+    "https://www.mialtecno.com/impianti-produzione-mangimi/"
+   ],
+   "ipf": [
+    1,
+    "Impianti produzione pet food",
+    "https://www.mialtecno.com/impianti-produzione-per-pet-food/"
+   ],
+   "ins": [
+    1,
+    "Insaccatrici",
+    "https://www.mftecno.com/en/bagging-machines/"
+   ],
+   "ver": [
+    1,
+    "Confezionatrici verticali",
+    "https://www.mftecno.com/en/vertical-packaging-machines/"
+   ],
+   "flo": [
+    1,
+    "Flow pack",
+    "https://www.mftecno.com/en/flow-pack/"
+   ],
+   "big": [
+    1,
+    "Big bag",
+    "https://www.mftecno.com/en/big-bag/"
+   ],
+   "pes": [
+    1,
+    "Pesatrici elettroniche e alimentatori",
+    "https://www.mftecno.com/en/electronic-weighing-machines/"
+   ],
+   "chi": [
+    1,
+    "Sistemi di chiusura",
+    "https://www.mftecno.com/en/closing-systems/"
+   ],
+   "car": [
+    1,
+    "Incartonatrici",
+    "https://www.mftecno.com/en/case-packers/"
+   ],
+   "far": [
+    1,
+    "Fardellatrici",
+    "https://www.mftecno.com/en/shrink-wrappers/"
+   ],
+   "pck": [
+    1,
+    "Pick & place",
+    "https://www.mftecno.com/en/pick-place-systems/"
+   ],
+   "pal": [
+    1,
+    "Pallettizzatori",
+    "https://www.mftecno.com/en/palletisers/"
+   ],
+   "avv": [
+    1,
+    "Avvolgipallet",
+    "https://www.mftecno.com/en/pallet-wrappers/"
+   ]
+  },
+  "concetti": {
+   "ins": [
+    1,
+    "IGF / IMF / Starpack (bocca aperta); Continua, FFS-E (FFS da tubolare)",
+    "https://www.concetti.com/weighing-bagging-closing-palletising-machinery/open-mouth-bagging-machines"
+   ],
+   "ver": [
+    0
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    1,
+    "Bulk Bag Filling Systems (peso lordo e netto)",
+    "https://www.concetti.com/weighing-bagging-closing-palletising-machinery/big-bag-filling-systems"
+   ],
+   "pes": [
+    1,
+    "Weighing Systems: pesatrici nette/lorde a gravità, coclea, nastro, doppia alimentazione",
+    "https://www.concetti.com/weighing-bagging-closing-palletising-machinery/weighing-systems"
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    0
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    1,
+    "Bags De-Palletising Systems (robot antropomorfo con testa di presa sacchi fino a 25 kg)",
+    "https://www.concetti.com/weighing-bagging-closing-palletising-machinery/palletising-systems/depalletiser"
+   ],
+   "pal": [
+    1,
+    "Pallettizzatori high/low level, robot a colonna, antropomorfo, portale, bag-in-box, Lampo, Compacto",
+    "https://www.concetti.com/weighing-bagging-closing-palletising-machinery/palletising-systems"
+   ],
+   "avv": [
+    0,
+    "avvolgitori di fornitori terzi, non macchine Concetti"
+   ],
+   "u0": "https://www.concetti.com/weighing-bagging-closing-palletising-machinery",
+   "v1_extra": "linee complete chiavi in mano per settore (pet food, mangimi, farine, lettiera)",
+   "v1_note": "Concorrente diretto di MF TECNO su insacco 5-50 kg, big bag e pallettizzazione, con in più l'FFS da tubolare. Chiusura sacchi solo integrata nelle insaccatrici, nessuna confezionatrice per buste piccole; fine linea avvolgimento comprato da terzi.",
+   "v1_at": "2026-11-20"
+  },
+  "statec": {
+   "ins": [
+    1,
+    "PRINCIPAC, CERTOPAC, ACROPAC, CIRCUPAC (bocca aperta); SYSTEM-T, STRATOSPAC (FFS da tubolare)",
+    "https://www.statec-binder.com/en/solutions/bagging-systems"
+   ],
+   "ver": [
+    1,
+    "SYSTEM-F: VFFS da film piano, ma per sacchi 5-50 kg (non buste piccole)",
+    "https://www.statec-binder.com/en/system-f"
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    1,
+    "Big Bag Filling Station",
+    "https://www.statec-binder.com/en/big-bag-filling-station"
+   ],
+   "pes": [
+    1,
+    "Net weigher (alimentazione a gravità, nastro o coclea)",
+    "https://www.statec-binder.com/en/net-weigher"
+   ],
+   "chi": [
+    1,
+    "Tape Over Sealer; Bag closing systems (cucitrice)",
+    "https://www.statec-binder.com/en/tape-over-sealer"
+   ],
+   "car": [
+    0
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    0
+   ],
+   "pal": [
+    1,
+    "PRINCIPAL-H, PRINCIPAL-R (robot), PRINCIPAL-P (portale), STRATOSPAL",
+    "https://www.statec-binder.com/en/solutions/palletizing-systems"
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.statec-binder.com/en/solutions",
+   "v1_extra": "nessuno: solo insacco, pesatura, chiusura e pallettizzazione sacchi",
+   "v1_note": "Sovrapposizione quasi totale con MF TECNO sull'insacco sacchi pesanti e pallettizzazione, ma posizionato sull'alta velocità (fino a 2800 sacchi/h). Non fa avvolgipallet, cartoni né buste piccole.",
+   "v1_at": "2026-11-20"
+  },
+  "premiertech": {
+   "ins": [
+    1,
+    "OML-1080/1140, BFL (bocca aperta); valvola 511; FSH/FST (FFS)",
+    "https://www.ptchronos.com/products/bag-packaging-equipment"
+   ],
+   "ver": [
+    0
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    1,
+    "FBL-2235, BG-931, FBL-1515",
+    "https://www.ptchronos.com/products/bag-packaging-equipment/fibc-baggers"
+   ],
+   "pes": [
+    1,
+    "WSN-3000 / WSN-4000 (pesatrici nette), alimentatori FSHC/FSHH",
+    "https://www.ptchronos.com/products/weighing-and-feeding-equipment"
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "CPD, CPW (wrap-around), CPC, CPA, CPB, CPS, RPB; formatrici cartoni e vassoi",
+    "https://www.ptchronos.com/products/case-packing"
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    1,
+    "RPB / CPC (case packer robotizzati pick & place)",
+    "https://www.ptchronos.com/products/case-packing"
+   ],
+   "pal": [
+    1,
+    "Pallettizzatori robot, convenzionali, cobot; TOMA PAL-30MP",
+    "https://www.ptchronos.com/products/palletizing"
+   ],
+   "avv": [
+    1,
+    "LSH-0060-E, LSH-1100-N (stretch hood); 300/200 Series, WCA-150, QL-Automatic (avvolgitori)",
+    "https://www.ptchronos.com/products/load-securing"
+   ],
+   "u0": "https://www.ptchronos.com/products",
+   "v1_extra": "riempitrici per buste preformate (OMK), insaccatrici a compressione e baler EA-450, sottovuoto VPV, depallettizzatori",
+   "v1_note": "Copre tutta la linea MF TECNO dal sacco al pallet avvolto, più l'imballo secondario in cartone che MF TECNO non ha. Non ha VFFS per buste né fardellatrici termoretraibili.",
+   "v1_at": "2026-11-20"
+  },
+  "payper": {
+   "ins": [
+    1,
+    "Open mouth bagging, valve bag filling, form fill seal bagging",
+    "https://www.payper.com/products/bagging/"
+   ],
+   "ver": [
+    0
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    1,
+    "Big Bag FIBC filling stations",
+    "https://www.payper.com/products/bagging/big-bag-fibc-filling-stations/"
+   ],
+   "pes": [
+    0,
+    "solo selezionatrice ponderale, nessuna pesatrice dosatrice"
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    0
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    0
+   ],
+   "pal": [
+    1,
+    "PPAL, GPAL, RPAL; Scara robot palletizer",
+    "https://www.payper.com/products/bag-palletizing/"
+   ],
+   "avv": [
+    1,
+    "Stretch hooding; avvolgitori ad anello rotante e a tavola rotante",
+    "https://www.payper.com/products/stretch-hooding-and-stretch-wrapping/"
+   ],
+   "u0": "https://www.payper.com/",
+   "v1_extra": "linee complete di insacco chiavi in mano",
+   "v1_note": "Stessa gamma di fine linea sacchi di MF TECNO (insacco, big bag, pallettizzazione, stretch hood). Chiusura sacchi solo come opzione in linea, niente buste piccole né cartoni.",
+   "v1_at": "2026-11-20"
+  },
+  "paglierani": {
+   "ins": [
+    1,
+    "Insaccatrici per sacchi a valvola, a giostra, a coclea verticale, bocca aperta, FFS per sacchi grandi",
+    "https://www.paglierani.com/en/products/automatic-bagging-machines-systems/"
+   ],
+   "ver": [
+    1,
+    "Packaging machine for small plastic bags Form Fill and Seal (VFFS)",
+    "https://www.paglierani.com/en/products/automatic-packaging-machines-systems-lines/"
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    1,
+    "Weighing-filling machine for big bags",
+    "https://www.paglierani.com/en/products/big-bag-filling-machines/"
+   ],
+   "pes": [
+    1,
+    "Process control weighers, bagging weighers, multi-head micro-doser, Flow Meter",
+    "https://www.paglierani.com/en/products/automatic-weighing-machines-systems-scales/"
+   ],
+   "chi": [
+    1,
+    "Open mouth bag closing lines",
+    "https://www.paglierani.com/en/products/accessories/"
+   ],
+   "car": [
+    0
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    0
+   ],
+   "pal": [
+    1,
+    "Pallettizzatore convenzionale e robot antropomorfo per sacchi, scatole, fardelli",
+    "https://www.paglierani.com/en/products/palletizing-robots-palletizer-machines/"
+   ],
+   "avv": [
+    1,
+    "Stretch film wrapping machine; Stretch hooding machine",
+    "https://www.paglierani.com/en/products/pallet-wrapping-stretch-hood-machines/"
+   ],
+   "u0": "https://www.paglierani.com/en/products/",
+   "v1_extra": "caricatori telescopici per sfuso su camion/cisterne, nastri telescopici di carico sacchi, unità di insacco mobili in container, controllo peso e metal detector",
+   "v1_note": "È il concorrente più completo su tutti gli assi MF TECNO: insacco, VFFS per buste, chiusura, big bag, pallettizzazione e avvolgimento. Manca solo il secondario (cartoni, fardellatrici).",
+   "v1_at": "2026-11-20"
+  },
+  "haver": {
+   "ins": [
+    1,
+    "ROTO-PACKER, INTEGRA, ELEMENTRA (valvola), ADAMS (sacchi in film); Behn+Bates TOPAS SF, FFS 600, INTEGRA ISF (FFS da tubolare)",
+    "https://www.haverboecker.com/en/products/machine-and-plant-engineering/machines/roto-packer/"
+   ],
+   "ver": [
+    0
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    1,
+    "ELEMENTRA EGF (marchio Behn+Bates)",
+    "https://www.behnbates.com/en/product-solutions/packing-machines-for-big-bags/"
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    0
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    1,
+    "AMICUS DEPAL Edition (robot di presa e depallettizzazione sacchi)",
+    "https://www.haverboecker.com/en/products/machine-and-plant-engineering/machines/amicusr/"
+   ],
+   "pal": [
+    1,
+    "AMICUS PAL Edition (robot); Behn+Bates TERRAM, ARCUS, G300, G600",
+    "https://www.behnbates.com/en/product-solutions/palletizing-machines-for-bags/"
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.haverboecker.com/en/products/machine-and-plant-engineering/machines/",
+   "v1_extra": "applicatori automatici di sacchi a valvola RADIMAT, FRONTLINE, COMPACT; insaccatrici a turbina e pneumatiche",
+   "v1_note": "Specialista dell'insacco in sacchi a valvola (cemento, minerali, chimica; alimentare con Behn+Bates), dove MF TECNO è meno presente. Su pesatrici a catalogo, chiusura, cartoni e avvolgimento non compete.",
+   "v1_at": "2026-11-20"
+  },
+  "technipes": {
+   "ins": [
+    1,
+    "PURA, FUTURA, ADVANTA, ASTRO (bocca aperta); valve packer; TECNO TB (FFS da tubolare 5-50 kg)",
+    "https://technipes.com/en/machinery/open-mouth-packer/"
+   ],
+   "ver": [
+    0
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    1,
+    "Big bag",
+    "https://technipes.com/en/machinery/big-bag/"
+   ],
+   "pes": [
+    1,
+    "Weighers (alimentazione GTE, TTE, CTE, CCTE, NTE, VTE)",
+    "https://technipes.com/en/machinery/weighers/"
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    0
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    0
+   ],
+   "pal": [
+    1,
+    "WINTECH (robot), RUNNER-A, RUNNER-B (convenzionali)",
+    "https://technipes.com/en/machinery/palletizers-and-wrappers/"
+   ],
+   "avv": [
+    1,
+    "MYTOO (avvolgitore automatico)",
+    "https://technipes.com/en/machinery/palletizers-and-wrappers/"
+   ],
+   "u0": "https://technipes.com/en/",
+   "v1_extra": "nessuno",
+   "v1_note": "Gamma molto simile a quella MF TECNO sui sacchi 5-50 kg: pesatrici, bocca aperta, valvola, FFS, big bag, pallettizzatori e avvolgitore. Niente buste piccole, cartoni o chiusure a catalogo separato.",
+   "v1_at": "2026-11-20"
+  },
+  "umbra": {
+   "ins": [
+    1,
+    "UP 1000, UP 1000 PRO, UP 1200, UP TWIN, UP COMBI, UPD EVO PRO, UP HYGENIC, UPS EVO (sacchi preformati bocca aperta)",
+    "https://www.umbrapackaging.it/prodotto/up-1000/"
+   ],
+   "ver": [
+    0
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    0
+   ],
+   "far": [
+    1,
+    "UPF (fardellatrice con film termoretraibile)",
+    "https://www.umbrapackaging.it/prodotto/upf/"
+   ],
+   "pck": [
+    0
+   ],
+   "pal": [
+    1,
+    "UPR (pallettizzatore robotizzato)",
+    "https://www.umbrapackaging.it/prodotto/upr/"
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.umbrapackaging.it/categoria/macchinari/",
+   "v1_extra": "UPS MINI 30/60: insaccatrici pet food per sacchetti preformati 300 g-5 kg con multitesta",
+   "v1_note": "Concorrente diretto di MF TECNO sul pet food: insacco in sacchi preformati anche piccoli (da 300 g) con multitesta, più fardellatrice e robot. Non fa VFFS da bobina, big bag né avvolgipallet.",
+   "v1_at": "2026-11-20"
+  },
+  "duravant": {
+   "ins": [
+    1,
+    "nVenia/Hamer Model 3597 Open Mouth Bagging Machine (anche FFS Hamer)",
+    "https://www.nvenia.com/equipment/model-3597-open-mouth-bagging-machine/"
+   ],
+   "ver": [
+    1,
+    "nVenia Optima Series VFFS (bagging)",
+    "https://www.nvenia.com/equipment/nvenia/vertical-form-fill-seal-bagging/"
+   ],
+   "flo": [
+    1,
+    "Mespack HFFS (sachet 3-4 lati, stand-up pouch)",
+    "https://mespack.com/flexible-packaging/"
+   ],
+   "big": [
+    1,
+    "Pattyn Stand-alone FIBC & Octabin filling stations",
+    "https://www.pattyn.com/en/packaging-machines/bulk-machines/standalone-fibc-octabin-filling-stations"
+   ],
+   "pes": [
+    1,
+    "nVenia/Hamer Model 600NW+ Net Weigh Bagging Scale",
+    "https://www.nvenia.com/equipment/model-600nw-net-weigh-bagging-scale/"
+   ],
+   "chi": [
+    1,
+    "nVenia/Fischbein bag sewing e bag sealing",
+    "https://www.nvenia.com/equipment/fischbein/bag-sewing/"
+   ],
+   "car": [
+    1,
+    "nVenia/Arpac Case Packers",
+    "https://www.nvenia.com/equipment/arpac/case-packers/"
+   ],
+   "far": [
+    1,
+    "nVenia/Arpac Shrink Bundlers / Multipackers",
+    "https://www.nvenia.com/equipment/arpac/shrink-bundlers-multipackers/"
+   ],
+   "pck": [
+    1,
+    "Pattyn ArgoRobot 41 (pick & place con visione)",
+    "https://www.pattyn.com/en/packaging-machines/robotic-filling/argorobot41"
+   ],
+   "pal": [
+    1,
+    "nVenia/Hamer Fully Automatic Robotic Bag Palletizer (anche Arpac Arbot, T-TEK convenzionali)",
+    "https://www.nvenia.com/equipment/fully-automatic-robotic-bag-palletizers/"
+   ],
+   "avv": [
+    1,
+    "Wulftec stretch wrappers; Votech stretch hood",
+    "https://www.wulftec.com/product-category/stretch-wrappers"
+   ],
+   "u0": "https://www.duravant.com/solutions/packaging-automation/",
+   "v1_extra": "lavorazione proteine, selezione/ispezione alimenti, material handling e smistamento pacchi, bag-in-box Pattyn, reggiatrici Wulftec, nastri Hamer",
+   "v1_note": "Il concorrente più diretto di MF TECNO: Hamer/Fischbein/Votech fanno insacco a bocca aperta, bilance, cucitura e pallettizzazione sacchi per mangimi, sementi e pet food. In più copre tutto il resto (FIBC, VFFS, HFFS, fardellatrici, avvolgipallet) con marchi diversi; tocca MIAL solo con i nastri Hamer.",
+   "v1_at": "2026-11-20"
+  },
+  "coesia": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    1,
+    "Enflex PHS Series vertical multilane (stick pack farmaceutici)",
+    "https://www.enflex.es/en/solutions/products/technology/stick-pack"
+   ],
+   "flo": [
+    1,
+    "ACMA FP PRO flow wrapper (anche HFFS buste Volpak)",
+    "https://www.acma.it/en/solutions/products?industry=376"
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "ACMA CP-TL top loading case packer / CP-WA wrap-around",
+    "https://www.acma.it/en/solutions/products?industry=376"
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    1,
+    "ACMA Carousel pick & place robotico (anche PWR robotic packaging)",
+    "https://www.acma.it/en/solutions/products?industry=376"
+   ],
+   "pal": [
+    1,
+    "FlexLink RI20 / CentralPal pallettizzatori robot",
+    "https://www.flexlink.com/en/portfolio/cobots-and-robots/palletizing"
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.coesia.com/en/group/companies-and-partners",
+   "v1_extra": "macchine tabacco (G.D, Sasib, Molins), riempitubetti Norden, cosmetica Citus Kalix, astucciatrici R.A Jones, packaging lusso Emmeci, trasportatori FlexLink, impianti ceramica",
+   "v1_note": "Nessuna sovrapposizione con MIAL. Con MF TECNO solo sul confezionamento di piccolo formato e fine linea robotizzato (ACMA, FlexLink); niente sacchi pesanti, big bag, bilance o avvolgipallet.",
+   "v1_at": "2026-11-20"
+  },
+  "ima": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    1,
+    "IMA Ilapak VEGATRONIC 2000",
+    "https://imagroup.com/technologies/vertical-form-fill-and-seal/"
+   ],
+   "flo": [
+    1,
+    "IMA Ilapak DELTA 3000 / CARRERA (anche Record, Eurosicma)",
+    "https://imagroup.com/technologies/horizontal-form-fill-and-seal/"
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    1,
+    "IMA Ilapak WA PRO 16 multiteste",
+    "https://imagroup.com/technologies/weighing-and-counting/"
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "IMA BFB CP Series case packer",
+    "https://imagroup.com/technologies/case-packing/"
+   ],
+   "far": [
+    1,
+    "IMA BFB MS260 Series shrink wrapping",
+    "https://imagroup.com/technologies/shrink-wrapping-and-stretch-banding/"
+   ],
+   "pck": [
+    1,
+    "IMA Robotic Cell (robot delta/antropomorfi con visione)",
+    "https://imagroup.com/technologies/robotic-cell/"
+   ],
+   "pal": [
+    1,
+    "IMA RP Series",
+    "https://imagroup.com/technologies/palletizing/"
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://imagroup.com/technologies/",
+   "v1_extra": "farmaceutico (capsule, blister, compresse, asettico), caffè (capsule, tostatura), tè, astucciatrici, tissue, tabacco, processo liquidi e polveri",
+   "v1_note": "Nessuna sovrapposizione con MIAL. Con MF TECNO si incrocia su VFFS, multiteste e flow pack Ilapak per alimentari in busta piccola, oltre che su fine linea; non fa sacchi pesanti (il suo 'bagging' è rete e sacchetti wicket), big bag, cucitrici o avvolgipallet.",
+   "v1_at": "2026-11-20"
+  },
+  "marchesini": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    1,
+    "MT Series stickpack form-fill-seal (solo stick farmaceutici)",
+    "https://www.marchesini.com/en/machines-lines/primary-packaging/stickpack-form-fill-seal"
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "MC Series case packer",
+    "https://www.marchesini.com/en/machines-lines/secondary-packaging/case-packing"
+   ],
+   "far": [
+    1,
+    "FA / MF / FARPLUS wrapping (gamma con shrink wrap e stretch band)",
+    "https://www.marchesini.com/en/machines-lines/secondary-packaging/wrapping"
+   ],
+   "pck": [
+    1,
+    "VEGA Series robotic feeding system",
+    "https://www.marchesini.com/en/machines-lines/secondary-packaging/robotic-feeding-system"
+   ],
+   "pal": [
+    1,
+    "MP 830 / C-Fly pallettizzatori",
+    "https://www.marchesini.com/en/machines-lines/secondary-packaging/palletizing-and-depalletizing"
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.marchesini.com/en/machines-lines",
+   "v1_extra": "asettico (fiale, flaconi, siringhe), blister, astucciatrici, riempitrici flaconi e tubetti, ispezione, serializzazione, cosmetica",
+   "v1_note": "Solo farmaceutico e cosmetico: nessuna sovrapposizione con MIAL e minima con MF TECNO (fine linea a bassa cadenza, 5-20 casse/min).",
+   "v1_at": "2026-11-20"
+  },
+  "tavil": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    0
+   ],
+   "flo": [
+    1,
+    "Tavil HFFS H220 (buste piatte e stand-up)",
+    "https://tavil.com/en/machines/packaging-flexible-solutions"
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "Multiformat box forming machines (formatrici cartoni multiformato)",
+    "https://tavil.com/en/machines/multiformat-trainers"
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    1,
+    "Automatic Loading Systems (pick & place con visione)",
+    "https://tavil.com/en/machines/automatic-charge-systems"
+   ],
+   "pal": [
+    1,
+    "Palletizing systems / Max Pallet",
+    "https://tavil.com/en/machines/palletizing-systems"
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.tavil.com/en",
+   "v1_extra": "astucciatrici multiformato, chiudicartoni e coperchiatrici, trasportatori multiformato, AMR per trasferimento pallet",
+   "v1_note": "Si sovrappone a MF TECNO sul fine linea cartoni (formatura, incassamento, pallettizzazione), con il cambio formato automatico come argomento di vendita. Niente sacchi pesanti né trasporto sfuso, quindi nessun contatto con MIAL.",
+   "v1_at": "2026-11-20"
+  },
+  "ulma": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    1,
+    "VTI 400",
+    "https://www.ulmapackaging.com/en/packaging-machines/vertical-vffs/vti-400"
+   ],
+   "flo": [
+    1,
+    "ATLANTA (flow pack HFFS)",
+    "https://www.ulmapackaging.com/en/packaging-machines/flow-pack-hffs"
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    0
+   ],
+   "far": [
+    1,
+    "SVA-90 / SVAGT (linea shrink-sleeve)",
+    "https://www.ulmapackaging.com/en/packaging-machines/shrink-sleeve-wrapping-shrink-tunnels"
+   ],
+   "pck": [
+    0
+   ],
+   "pal": [
+    0
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.ulmapackaging.com/en",
+   "v1_extra": "termoformatrici, termosigillatrici per vaschette, avvolgitrici film estensibile per vaschette (non pallet), linee complete per carne, formaggi, panetteria, medicale",
+   "v1_note": "Confezionamento primario di alimenti freschi: si incrocia con MF TECNO solo su VFFS e flow pack. Incassamento e pallettizzazione compaiono solo dentro le linee complete, non come macchine a catalogo.",
+   "v1_at": "2026-11-20"
+  },
+  "bpa": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    0
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "Gravity 100 / CubeMaster 200 case packer, Wraparound 100",
+    "https://www.blueprintautomation.com/product/secondary-packaging/gravity-100"
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    1,
+    "Spider 300 (robot spider guidato da visione)",
+    "https://www.blueprintautomation.com/product/secondary-packaging/spider-300"
+   ],
+   "pal": [
+    0
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.blueprintautomation.com/solutions/secondary-packaging",
+   "v1_extra": "bag-in-bag Jongerius Hanco, macchina strip sachet, astucciatrici Cartoner 100, scuotitore-compattatore-chiudicartoni SCS, collatori semiautomatici",
+   "v1_note": "Specialista del secondario per buste flessibili (snack, surgelati, pet food): si sovrappone a MF TECNO solo su incassamento e pick & place a valle della VFFS. Niente pallettizzazione né MIAL.",
+   "v1_at": "2026-11-20"
+  },
+  "cama": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    0
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "Wrap Around / RSC Case Packing (case packer, case erector)",
+    "https://camagroup.com/packaging-machines-wrap-around-machines/"
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    1,
+    "Pick & Place Machines (robot delta Triaflex)",
+    "https://camagroup.com/packaging-machines-pick-place-machines/"
+   ],
+   "pal": [
+    0
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://camagroup.com/packaging-machines/",
+   "v1_extra": "astucciatrici side-load, sleeving in cartoncino, lidding/SRP, monoblocchi forma-carica-chiudi",
+   "v1_note": "Solo secondario: si sovrappone a MF TECNO su incartonatrici e pick & place, con un livello alto su robot delta, visione e linee flessibili. Niente sacchi, niente fardellatrici, nessun pallettizzatore a catalogo (il testo cita il palletizing ma senza prodotto).",
+   "v1_at": "2026-11-20"
+  },
+  "mad": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    0
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "Incartonatrici Superfast / tWrap / EasyWrap",
+    "https://www.madautomation.it/it/prodotti/incartonatrici/"
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    0
+   ],
+   "pal": [
+    1,
+    "Isola di pallettizzazione con robot / pallettizzatore ad assi cartesiani",
+    "https://www.madautomation.it/it/prodotti/isole-di-pallettizzazione/"
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.madautomation.it/it/",
+   "v1_extra": "astucciatrici per capsule autoprotette, navette LGV, software Brain 4.0",
+   "v1_note": "Fine linea compatto: incartonatrici wrap-around e isole di pallettizzazione (anche sacchi) in concorrenza diretta con MF TECNO. Non fa confezionamento primario né avvolgipallet; in più ha LGV per la logistica interna.",
+   "v1_at": "2026-11-20"
+  },
+  "mespack": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    1,
+    "Multilane VFFS serie MS / ML (stick pack, sachet)",
+    "https://mespack.com/flexible-packaging/"
+   ],
+   "flo": [
+    1,
+    "HFFS per buste e stand-up pouch (orizzontali roll-stock, UHS)",
+    "https://mespack.com/sachets-3-side-seals-stand-up-pouches/"
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "Astucciatrici CS/CL, case packer RSC EF100/MCP, wrap around serie W",
+    "https://mespack.com/cartoners-boxes/"
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    0
+   ],
+   "pal": [
+    1,
+    "Gantry / Robotic / Collaborative Palletizer",
+    "https://mespack.com/palletizer-wrapping/"
+   ],
+   "avv": [
+    1,
+    "Avvolgipallet a tavola rotante, braccio rotante, anello rotante",
+    "https://mespack.com/palletizer-wrapping/"
+   ],
+   "u0": "https://mespack.com/",
+   "v1_extra": "macchine per capsule idrosolubili Hydroforma, buste preformate, linee chiavi in mano (gruppo Duravant)",
+   "v1_note": "Forte sul flessibile piccolo formato (stick, sachet, doypack), non sui sacchi pesanti. Si sovrappone a MF TECNO su verticali, incartonamento, pallettizzazione e avvolgimento come fornitore di linea completa.",
+   "v1_at": "2026-11-20"
+  },
+  "meurer": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    0
+   ],
+   "flo": [
+    0,
+    "HHS è una fardellatrice a film, non un flow pack primario"
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "HTW / TP Tray and Wrap-Around Packers",
+    "https://itwmeurer.com/solutions/carton-packaging/?lang=en"
+   ],
+   "far": [
+    1,
+    "FL Filmline / HEM High-Speed Wrapping Machine (film termoretraibile)",
+    "https://itwmeurer.com/solutions/film-packaging/?lang=en"
+   ],
+   "pck": [
+    0
+   ],
+   "pal": [
+    0
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://itwmeurer.com/?lang=en",
+   "v1_extra": "imballi in carta (HBP, PHM paper hood, CSP carton sleeve), buffer e convogliatori",
+   "v1_note": "Secondario per beverage e food: vassoi, wrap-around, fardellatrici e alternative in carta. Si sovrappone a MF TECNO su incartonatrici e fardellatrici; niente sacchi, pallettizzatori o avvolgipallet.",
+   "v1_at": "2026-11-20"
+  },
+  "miele": {
+   "ins": [
+    1,
+    "Olimpia 5000 (VFFS per confezioni 2-60 kg, marchio Miele)",
+    "https://www.selematicgroup.com/olimpia-5000/"
+   ],
+   "ver": [
+    1,
+    "Maxima 400 / Smart 400 / Euro Twin (marchio Miele)",
+    "https://www.selematicgroup.com/maxima-400/"
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    1,
+    "Bilancia multitesta 24 teste, bilance lineari (marchio Miele)",
+    "https://www.selematicgroup.com/bilancia-multitesta-24-teste/"
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "Incartonatrici a gravità / robotizzate (Selematic, stesso gruppo)",
+    "https://www.selematicgroup.com/gravita/"
+   ],
+   "far": [
+    1,
+    "Fardello aperto / chiuso in film termoretraibile (Selematic, stesso gruppo)",
+    "https://www.selematicgroup.com/fardello-aperto/"
+   ],
+   "pck": [
+    1,
+    "Pick&Place 1P120RC con robot cartesiano (Selematic, stesso gruppo)",
+    "https://www.selematicgroup.com/pick-place/"
+   ],
+   "pal": [
+    1,
+    "Impianti di pallettizzazione automatica (Selematic, stesso gruppo)",
+    "https://www.selematicgroup.com/pallettizzazione/"
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.selematicgroup.com/",
+   "v1_extra": "doppio fondo quadro (DFQ), cavallottatrice, dosatori a coclea/tazze/volumetrici, palbox, linee pasta lunga",
+   "v1_note": "Miele fa solo primario (verticali e multiteste), il secondario e la pallettizzazione arrivano da Selematic nello stesso gruppo: insieme coprono quasi tutta la linea MF TECNO tranne sacchi a bocca aperta/valvola, big bag e avvolgipallet. Forte su pasta e food in busta.",
+   "v1_at": "2026-11-20"
+  },
+  "newtecbag": {
+   "ins": [
+    1,
+    "TOPLINE / ORIS (bocca aperta), ROTO-PACKER (valvola), TOPAS (FFS)",
+    "https://www.newtecbag.com/en/solutions/bagging-machines/"
+   ],
+   "ver": [
+    0
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    0
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    0
+   ],
+   "pal": [
+    1,
+    "ARCUS / TERRAM / AURUM (pallettizzatori per sacchi)",
+    "https://www.newtecbag.com/en/solutions/bag-palletizers/"
+   ],
+   "avv": [
+    1,
+    "AMBITUS (avvolgipallet), PROTECTIO (stretch hood e incappucciatrice termoretraibile)",
+    "https://www.newtecbag.com/en/solutions/load-securing/"
+   ],
+   "u0": "https://www.newtecbag.com/en/",
+   "v1_extra": "linee complete sacco-pallet con metal detector/bilancia di controllo, dispenser film su pallet vuoto",
+   "v1_note": "Concorrente più diretto sul fine linea sacchi (gruppo Haver & Boecker): insaccatrici 5-50 kg, pallettizzatori a strati, avvolgimento e incappucciamento, anche per mangimi e pet food. Niente bilance a parte, chiusure stand-alone, big bag o secondario in cartone.",
+   "v1_at": "2026-11-20"
+  },
+  "pfm": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    1,
+    "Polar, Comet, Zenith, Vetta, Azimuth Evo (VFFS)",
+    "https://www.pfm.it/en/vertical/"
+   ],
+   "flo": [
+    1,
+    "Pearl, Bora, Falcon, Scirocco (flow wrap orizzontali)",
+    "https://www.pfm.it/en/horizontal/"
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    1,
+    "Multiteste MBP serie C0-C4, PL (marchio MBP del gruppo)",
+    "https://www.pfm.it/en/weighers/"
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    0
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    0
+   ],
+   "pal": [
+    0
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.pfm.it/en/",
+   "v1_extra": "linee bakery integrate con alimentazione robotizzata (biscotti, wafer), sistemi di saldatura",
+   "v1_note": "Specialista del primario flessibile: verticali, flow pack e multiteste in casa. Si sovrappone a MF TECNO solo su VFFS, HFFS e pesatura; nessun secondario, sacco o pallet sul sito.",
+   "v1_at": "2026-11-20"
+  },
+  "ricciarelli": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    1,
+    "Vertical packaging machine mod. VS150 (e VS70-VS100, VSGS)",
+    "https://www.ricciarellispa.it/en/Machinery/Vertical_Packaging_Machinery/index.html"
+   ],
+   "flo": [
+    1,
+    "Horizontal Packaging Machine Form-Fill-Seal Q2000 (pasta lunga)",
+    "https://www.ricciarellispa.it/en/Machinery/Horizontal_packaging_machine_for_long_goods_/Horizontal_Packaging_Machine_Form-Fill-Seal_Q2000.html"
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    1,
+    "Multihead combination weigher FCBS24 (e FCBS10-28, dosatore volumetrico)",
+    "https://www.ricciarellispa.it/en/Machinery/Multihead_weigher_and_volumetric_fillers/index.html"
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "Automatic casepacker IWR22 / IR / RAN",
+    "https://www.ricciarellispa.it/en/Machinery/Casepackers/index.html"
+   ],
+   "far": [
+    1,
+    "Wrapping machine mod. FAT74 (fardelli termoretraibili)",
+    "https://www.ricciarellispa.it/en/Machinery/Shrink_Wrapping_Machines/Wrapping_machine_mod._FAT74.html"
+   ],
+   "pck": [
+    0
+   ],
+   "pal": [
+    1,
+    "EASY SYSTEM / MULTI SYSTEM (pallettizzazione robotizzata)",
+    "https://www.ricciarellispa.it/gestione/view.php3?DB1_lingua=ENG&DB1_categoria1=Pallettizzazione&DB1_categoria2=Robotic%20palletizing&pagout=categorie_pallettizzazione_2019_ENG.html"
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.ricciarellispa.it/en/Machinery/automatic_packaging_systems.html",
+   "v1_extra": "pesatrici per pasta lunga, astucciatrici, checkweigher, sistemi di alimentazione, applicatore cavallotto",
+   "v1_note": "Linea completa per pasta e granulari in busta, dal peso al pallet: si sovrappone a MF TECNO su verticali, pesatura, incartonamento, fardellaggio e pallettizzazione. Non fa sacchi pesanti, big bag né avvolgipallet.",
+   "v1_at": "2026-11-20"
+  },
+  "rovema": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    1,
+    "BVC 180/260/400 (VFFS continue)",
+    "https://www.rovema.com/en/packaging-machines/form-fill-and-seal-machines/bvc-180-260-400/"
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    1,
+    "SDH-W (bilancia a coclea), SDH, VDD",
+    "https://www.rovema.com/en/packaging-machines/dosing-systems/sdh-w/"
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "ETI-WA, EF, ELD, EC (fine linea / case packer)",
+    "https://www.rovema.com/en/packaging-machines/final-packaging-machines/"
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    1,
+    "Picker EPU",
+    "https://www.rovema.com/en/packaging-machines/final-packaging-machines/picker-epu/"
+   ],
+   "pal": [
+    0
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.rovema.com/en/packaging-machines/",
+   "v1_extra": "astucciatrici CMH/CMV (bag-in-box), linee turnkey dosaggio+VFFS+fine linea",
+   "v1_note": "Si sovrappone a MF TECNO su verticali, dosatori e incartonatrici, ma resta su buste consumer (formato max 400 mm): niente sacchi pesanti, big bag né pallettizzazione a catalogo.",
+   "v1_at": "2026-11-20"
+  },
+  "schubert": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    0
+   ],
+   "flo": [
+    1,
+    "Flowpacker / lightline Flowpacker",
+    "https://www.schubert.group/en/packaging-solution/schubert-lightline/lightline-flowpacker/"
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "Case packer TLM, lightline Cartonpacker",
+    "https://www.schubert.group/en/packaging-solution/schubert-lightline/lightline-cartonpacker/"
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    1,
+    "Pick & place machines, lightline Pickerline",
+    "https://www.schubert.group/en/packaging-solution/pick-and-place-machine/"
+   ],
+   "pal": [
+    0
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.schubert.group/en/packaging-solution/packaging-machines/",
+   "v1_extra": "astucciatrici (cartoner), riempitrici liquidi/polveri in contenitori, termoformatrici, macchine beverage Innopack TLM; pharma su schubert-pharma.com",
+   "v1_note": "Tocca MF TECNO solo su flow pack, case packer e pick & place, con macchine modulari robotizzate TLM per prodotti confezionati; nessuna macchina per sacchi o prodotti sfusi industriali.",
+   "v1_at": "2026-11-20"
+  },
+  "theegarten": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    0
+   ],
+   "flo": [
+    1,
+    "FPC5 / FPC6 / FPW5 (flow pack ad alta velocità)",
+    "https://www.theegarten-pactec.de/en/packaging_machines/fpc5/"
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    0,
+    "BLM è un'astucciatrice, non un'incartonatrice"
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    0
+   ],
+   "pal": [
+    0
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.theegarten-pactec.de/en/packaging_machines/",
+   "v1_extra": "incartatrici per caramelle/cioccolato (doppio twist, fold wrap), formatura e taglio, dadi da brodo e tabs",
+   "v1_note": "Nicchia dolciaria e dadi da brodo: incarto primario ad altissima velocità. Unico contatto con MF TECNO sono i flow pack orizzontali; BLM è un'astucciatrice, non un case packer.",
+   "v1_at": "2026-11-20"
+  },
+  "somic": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    0
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "SOMIC 202 / 323 / 434 (case packer tray, wraparound, RSC)",
+    "https://www.somic-packaging.com/en/packaging-solutions/somic-434/"
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    0
+   ],
+   "pal": [
+    0
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.somic-packaging.com/en/packaging-solutions/",
+   "v1_extra": "solo incartonatrici fine linea, nessun'altra famiglia",
+   "v1_note": "Monoprodotto: case packer in cartone ondulato, anche per pet food (pouch, lattine). Si sovrappone a MF TECNO solo sull'incartonamento; non fa sacchi, pesatura né pallettizzazione.",
+   "v1_at": "2026-11-20"
+  },
+  "tecnopack": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    1,
+    "FV 015/016, FV 025, FV 210",
+    "https://www.tecnopackspa.it/confezionatrici-verticali/"
+   ],
+   "flo": [
+    1,
+    "Serie FP (FP 015 S … FP 220 E)",
+    "https://www.tecnopackspa.it/confezionatrici-orizzontali/"
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "FC 663 S formatrice cartoni, Incartonatrice IC 550",
+    "https://www.tecnopackspa.it/linee-di-confezionamento/incartonatrice-automatica-ic-550/"
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    1,
+    "Robot Pick and Place (isola robotizzata riempimento cartoni)",
+    "https://www.tecnopackspa.it/linee-di-confezionamento/robot-pick-and-place/"
+   ],
+   "pal": [
+    1,
+    "Sistema di pallettizzazione (pagina nelle linee, senza descrizione)",
+    "https://www.tecnopackspa.it/linee-di-confezionamento/sistema-di-pallettizzazione/"
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.tecnopackspa.it/mappa-del-sito/",
+   "v1_extra": "astucciatrici, linee complete per biscotti/merendine/salumi/formaggi, versioni full inox wash-down",
+   "v1_note": "Forte su flow pack orizzontali e verticali per alimentare confezionato, con linee fino al cartone. Sovrapposizione con MF TECNO su verticali e fine linea, ma niente sacchi pesanti né pesatrici proprie.",
+   "v1_at": "2026-11-20"
+  },
+  "tiberpack": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    0
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "Incartonatrici cassa americana, Multi-Wrap, Multi-Flex, Multi-Flat; formatore cassa americana",
+    "https://tiberpack.com/cat_impianto/incartonatrici-per-cassa-americana/"
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    1,
+    "Soluzioni di riempimento con Robot 6-assi",
+    "https://tiberpack.com/impianto/soluzioni-di-riempimento-con-robot-6-assi/"
+   ],
+   "pal": [
+    1,
+    "Pallettizzatori con Robot Antropomorfo",
+    "https://tiberpack.com/impianto/pallettizzatori-con-robot-antropomorfo/"
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://tiberpack.com/i-nostri-impianti/",
+   "v1_extra": "astucciatrice orizzontale, chiuditrici e coperchiatrici per cartoni, imballo senza colla Nicetuck",
+   "v1_note": "Solo secondario e terziario: incartonamento, robot e pallettizzazione. Si sovrappone a MF TECNO dal cartone al pallet, senza confezionatrici primarie né sacchi.",
+   "v1_at": "2026-11-20"
+  },
+  "tmg": {
+   "ins": [
+    0
+   ],
+   "ver": [
+    0
+   ],
+   "flo": [
+    0
+   ],
+   "big": [
+    0
+   ],
+   "pes": [
+    0
+   ],
+   "chi": [
+    0
+   ],
+   "car": [
+    1,
+    "PACK16, META, Flexpacker, serie Formec/TM (formatori), Combi",
+    "https://www.tmgimpianti.com/categorie-prodotti/incartonatrici-automatiche/"
+   ],
+   "far": [
+    0
+   ],
+   "pck": [
+    0
+   ],
+   "pal": [
+    1,
+    "Automa, Autopal, Master500, Powerpaq, Sirio, Flexrobot; pallettizzatore per sacchi a strato",
+    "https://www.tmgimpianti.com/categorie-prodotti/palettizzazione/"
+   ],
+   "avv": [
+    0
+   ],
+   "u0": "https://www.tmgimpianti.com/prodotti-tmg/",
+   "v1_extra": "depallettizzatori, chiudicartoni, inseritori alveari, monoblocchi di incartonamento",
+   "v1_note": "Concorrente diretto di MF TECNO sulla pallettizzazione di sacchi (divisione sacchi: farina, pellet, inerti, pet care) e sul fine linea; non fa insaccatrici, pesatura né avvolgitori a catalogo (l'avvolgitura compare solo dentro case history).",
+   "v1_at": "2026-11-20"
+  },
+  "buhler": {
+   "tub": [
+    1,
+    "TUBO tubular push conveyor LBGA (a spinta di elementi, non catena/cavo)",
+    "https://www.buhlergroup.com/global/en/products/tubular_push_conveyor.html"
+   ],
+   "red": [
+    1,
+    "Trough chain conveyor LBCB / AHKA / AHKG Heavy-Duty",
+    "https://www.buhlergroup.com/global/en/products/trough_chain_conveyor.html"
+   ],
+   "ele": [
+    1,
+    "Belt and bucket elevator LBEB",
+    "https://www.buhlergroup.com/global/en/products/belt_and_bucket_elevator.html"
+   ],
+   "coc": [
+    1,
+    "Trough screw conveyor NFAT / Tubular screw conveyor MNSH",
+    "https://www.buhlergroup.com/global/en/products/trough_screw_conveyor.html"
+   ],
+   "nas": [
+    1,
+    "Trough belt conveyor LBBA / Roller trough belt conveyor LBAB",
+    "https://www.buhlergroup.com/global/en/products/trough_belt_conveyor.html"
+   ],
+   "spi": [
+    0
+   ],
+   "pne": [
+    0
+   ],
+   "sil": [
+    1,
+    "Steel storage bin / Flat storage system",
+    "https://www.buhlergroup.com/global/en/products/steel_storage_bin.html"
+   ],
+   "imm": [
+    1,
+    "Animal feed solutions (dal ricevimento all'insacco)",
+    "https://www.buhlergroup.com/global/en/industries/Animal-feed.html"
+   ],
+   "ipf": [
+    1,
+    "Complete solutions for premium pet foods",
+    "https://www.buhlergroup.com/global/en/industries/Extrusion-solutions/Pet-food.html"
+   ],
+   "u0": "https://www.buhlergroup.com/global/en/process-technologies/Handling/Conveying-and-Transportation.html",
+   "v1_extra": "mulini a martelli Granulex, pellettatrici Kubex, estrusori, essiccatoi Solis, miscelatori, selezione ottica, pulitura cereali",
+   "v1_note": "Copre quasi tutto il trasporto MIAL più impianti mangimi e pet food completi; ha anche insacco/pallettizzazione (lato MF). Nel pneumatico vende solo componenti (rotocelle, valvole), non sistemi a catalogo.",
+   "v1_at": "2026-11-20"
+  },
+  "andritz": {
+   "tub": [
+    0
+   ],
+   "red": [
+    1,
+    "Transport Equipment Drag conveyor (divisione Feed & Biofuel)",
+    "https://www.andritz.cn/resource/blob/294732/93e4a69065d455e2b72cac3966ad93c3/fb-transportequipment-dragconv-datasheet-data.pdf"
+   ],
+   "ele": [
+    1,
+    "Transport Equipment Bucket elevator",
+    "https://www.andritz.com/resource/blob/294728/715a38637c0380bd100f7a051eb018a8/fb-transportequipment-bucketelevator-datasheet-data.pdf"
+   ],
+   "coc": [
+    1,
+    "Screw conveyor single/double/triple/quad, Shanghai Screw Feeder",
+    "https://www.andritz.com/resource/blob/294744/4d9846a45e476f55319cbee168f97f14/fb-transportequipment-screw-conveyor-single-data.pdf"
+   ],
+   "nas": [
+    0
+   ],
+   "spi": [
+    0
+   ],
+   "pne": [
+    0
+   ],
+   "sil": [
+    0
+   ],
+   "imm": [
+    1,
+    "Building a new plant (feed mill chiavi in mano)",
+    "https://www.andritz.com/feed-and-biofuel-en/plant-solutions/building-a-new-plant"
+   ],
+   "ipf": [
+    1,
+    "Impianto pet food greenfield chiavi in mano (caso Nutrimax)",
+    "https://www.andritz.com/feed-and-biofuel-en/media/success-stories/nutrimax"
+   ],
+   "u0": "https://www.andritz.com/feed-and-biofuel-en/product-search",
+   "v1_extra": "pellettatrici Paladin/Feedmax/Sprout, mulini a martelli, estrusori ExMax, condizionatori, essiccatoi, raffreddatori, coater sottovuoto, miscelatori",
+   "v1_note": "Sovrapposizione con MIAL su redler, elevatori, coclee e impianti mangimi/pet food completi; niente tubolari, nastri, pneumatico o silos nella divisione F&B. Forte sul processo (pellet, estrusione), non sul fine linea.",
+   "v1_at": "2026-11-20"
+  },
+  "wenger": {
+   "tub": [
+    0
+   ],
+   "red": [
+    0
+   ],
+   "ele": [
+    0
+   ],
+   "coc": [
+    0
+   ],
+   "nas": [
+    0
+   ],
+   "spi": [
+    0
+   ],
+   "pne": [
+    0
+   ],
+   "sil": [
+    0
+   ],
+   "imm": [
+    0
+   ],
+   "ipf": [
+    1,
+    "Process Lines – Pet Foods & Treats (linea di estrusione) + progettazione stabilimento CPS",
+    "https://www.wenger.com/industries/pet-food"
+   ],
+   "u0": "https://www.wenger.com/extruders-dryers/extruders/magnum-st-series",
+   "v1_extra": "estrusori mono/bivite (Magnum, Thermal Twin, PetFLEX, AquaFLEX), essiccatoi/raffreddatori, precondizionatori, coating",
+   "v1_note": "Nessuna macchina di trasporto o stoccaggio a catalogo: tocca MIAL solo sulla linea pet food, che però è la linea di estrusione (precondizionatore → estrusore → essiccatoio → coating), non l'impianto dal ricevimento all'insacco. La progettazione dello stabilimento è un servizio (CPS).",
+   "v1_at": "2026-11-20"
+  },
+  "clextral": {
+   "tub": [
+    0
+   ],
+   "red": [
+    0
+   ],
+   "ele": [
+    0
+   ],
+   "coc": [
+    0
+   ],
+   "nas": [
+    0
+   ],
+   "spi": [
+    0
+   ],
+   "pne": [
+    0
+   ],
+   "sil": [
+    0
+   ],
+   "imm": [
+    0
+   ],
+   "ipf": [
+    1,
+    "Linee complete chiavi in mano di estrusione per premium pet food",
+    "https://www.clextral.com/app/uploads/2016/08/Clextral-Excellence-in-extrusion.pdf"
+   ],
+   "u0": "https://www.clextral.com/our-offer/",
+   "v1_extra": "estrusori bivite Evolum e BC, essiccatoi Evolum, kit di coestrusione, coating, precondizionatori",
+   "v1_note": "Come Wenger: solo estrusione, essiccazione e coating, nessun trasporto o silos a catalogo. La linea pet food è una linea di estrusione, non un impianto completo stile MIAL.",
+   "v1_at": "2026-11-20"
+  },
+  "ottevanger": {
+   "tub": [
+    0
+   ],
+   "red": [
+    1,
+    "Chain Conveyor / Hexagon Conveyor / Flight Conveyor",
+    "https://www.ottevanger.com/equipment/chain-conveyor/"
+   ],
+   "ele": [
+    1,
+    "Bucket Elevator",
+    "https://www.ottevanger.com/equipment/bucket-elevator/"
+   ],
+   "coc": [
+    1,
+    "Screw Conveyor / Feeder Screw",
+    "https://www.ottevanger.com/equipment/screw-conveyor/"
+   ],
+   "nas": [
+    0
+   ],
+   "spi": [
+    0
+   ],
+   "pne": [
+    0
+   ],
+   "sil": [
+    1,
+    "Round Silos / Square Silos",
+    "https://www.ottevanger.com/equipment/round-silos/"
+   ],
+   "imm": [
+    1,
+    "Complete, automated feed mills",
+    "https://www.ottevanger.com/"
+   ],
+   "ipf": [
+    1,
+    "Complete processing systems for pet nutrition",
+    "https://www.ottevanger.com/industries/pet-food/"
+   ],
+   "u0": "https://www.ottevanger.com/equipment/",
+   "v1_extra": "mulini a martelli e a rulli, miscelatori, pellettatrici Progress, estrusori AXT/AL, expander, essiccatoi/raffreddatori, coater, dosaggio liquidi",
+   "v1_note": "È il concorrente più diretto di MIAL: redler (anche Hexagon chiuso), elevatori, coclee, silos e impianti mangimi/pet food completi. Mancano tubolari, nastri e pneumatico; dal 2026 il marchio unificato dichiara anche l'insacco (lato MF).",
+   "v1_at": "2026-11-20"
+  },
+  "coperion": {
+   "tub": [
+    0
+   ],
+   "red": [
+    0
+   ],
+   "ele": [
+    0
+   ],
+   "coc": [
+    1,
+    "K-Tron single/twin screw feeders (dosatori gravimetrici)",
+    "https://coperion.com/en/products-services/process-equipment/feeders/twin-screw-feeders"
+   ],
+   "nas": [
+    0
+   ],
+   "spi": [
+    0
+   ],
+   "pne": [
+    1,
+    "Pneumatic Conveying Systems (fase diluita/densa, sottovuoto)",
+    "https://www.coperion.com/en/products-services/plants-systems/pneumatic-conveying-systems"
+   ],
+   "sil": [
+    1,
+    "Silos – marchio Shick Esteve (gruppo Coperion)",
+    "https://shickesteve.com/capabilities/bulk"
+   ],
+   "imm": [
+    0
+   ],
+   "ipf": [
+    1,
+    "Complete pet food/fish feed/treat systems, dal ricevimento all'insacco, fino a 15 t/h",
+    "https://www.coperion.com/en/industries/food-pet-food/pet-food-pet-treats-fish-feed"
+   ],
+   "u0": "https://www.coperion.com/en/products-services/process-equipment",
+   "v1_extra": "estrusori bivite ZSK, pellettizzatori, valvole rotative/deviatrici, dosatori K-Tron, mulini (Kemutec), impianti plastica",
+   "v1_note": "Si sovrappone a MIAL sul pneumatico, sui silos (via Shick Esteve) e sugli impianti pet food completi; niente redler, elevatori, tubolari o nastri. La coclea è un dosatore, non un trasportatore; nel pet food dichiara il ciclo fino all'insacco.",
+   "v1_at": "2026-11-20"
+  },
+  "vanaarsen": {
+   "tub": [
+    0
+   ],
+   "red": [
+    1,
+    "Chain Conveyors",
+    "https://vanaarsen.com/products/transport-equipment/"
+   ],
+   "ele": [
+    1,
+    "Bucket Elevators",
+    "https://vanaarsen.com/products/transport-equipment/"
+   ],
+   "coc": [
+    0
+   ],
+   "nas": [
+    1,
+    "Belt Conveyors",
+    "https://vanaarsen.com/products/transport-equipment/"
+   ],
+   "spi": [
+    0
+   ],
+   "pne": [
+    0
+   ],
+   "sil": [
+    1,
+    "Storage equipment (bins, bunkers)",
+    "https://vanaarsen.com/products/storage-equipment/"
+   ],
+   "imm": [
+    1,
+    "Turnkey feed mills",
+    "https://vanaarsen.com/turnkey-feed-mills/"
+   ],
+   "ipf": [
+    0
+   ],
+   "u0": "https://vanaarsen.com/products/",
+   "v1_extra": "mulini a martelli, miscelatori, condizionatori, expander, pellettatrici, raffreddatori, coater, sbriciolatori, vagli, dosaggio, carico rinfuse, automazione",
+   "v1_note": "Si sovrappone a MIAL su redler, elevatori, nastri, stoccaggio e mangimifici chiavi in mano. Diverso: fa anche tutto il processo (macinazione, pellettatura, coating), niente tubolari, spirali o pneumatico.",
+   "v1_at": "2026-11-20"
+  },
+  "famsun": {
+   "tub": [
+    0
+   ],
+   "red": [
+    1,
+    "TGSP Chain Conveyor",
+    "https://en.famsun.com/technology_products/TGSP_Chain_Conveyor.html"
+   ],
+   "ele": [
+    1,
+    "T-Series Elevator",
+    "https://en.famsun.com/technology_products/T-Series_Elevator.html"
+   ],
+   "coc": [
+    1,
+    "LSUS Screw Conveyor",
+    "https://en.famsun.com/technology_products/LSUS_Screw_Conveyor.html"
+   ],
+   "nas": [
+    0
+   ],
+   "spi": [
+    0
+   ],
+   "pne": [
+    1,
+    "Pressure Dilute Phase Pneumatic Conveying",
+    "https://en.famsun.com/technology_products/Pressure_Dilute_Phase_Pneumatic_Conveying.html"
+   ],
+   "sil": [
+    null,
+    "nessuna pagina prodotto silos su en.famsun.com (technology/storage 404); citata solo una divisione Grain Storage in una news"
+   ],
+   "imm": [
+    1,
+    "Pig Feed solution (mangimificio completo)",
+    "https://en.famsun.com/solutions-livestock/pig_feed.html"
+   ],
+   "ipf": [
+    1,
+    "Pet Food production line",
+    "https://en.famsun.com/solutions-petfood/pet_food.html"
+   ],
+   "u0": "https://en.famsun.com/technology/conveying.html",
+   "v1_extra": "mulini a martelli e a rulli, pellettatrici, estrusori, essiccatori, miscelatori, coater, raffreddatori, vagli, fioccatura, insacco e pallettizzazione",
+   "v1_note": "Copre quasi tutti gli assi MIAL (redler, elevatori, coclee, pneumatico, impianti mangimi e pet food chiavi in mano) e tocca anche MF TECNO con insacco e pallettizzazione. Diverso: scala da gruppo industriale cinese con processo completo incluso estrusione; niente tubolari né spirali.",
+   "v1_at": "2026-11-20"
+  },
+  "cablevey": {
+   "tub": [
+    1,
+    "Cablevey tubular cable & disc conveyor (2-8\")",
+    "https://cablevey.com/features-and-benefits/"
+   ],
+   "red": [
+    0
+   ],
+   "ele": [
+    0
+   ],
+   "coc": [
+    0
+   ],
+   "nas": [
+    0
+   ],
+   "spi": [
+    0
+   ],
+   "pne": [
+    0
+   ],
+   "sil": [
+    0
+   ],
+   "imm": [
+    0
+   ],
+   "ipf": [
+    0
+   ],
+   "u0": "https://cablevey.com/features-and-benefits/",
+   "v1_extra": "accessori di pulizia/ispezione (Clearvey, Cleanvey), cavo metal-detectable, servizi",
+   "v1_note": "Si sovrappone a MIAL solo sul tubolare, a cavo e dischi. Diverso: monoprodotto, spinto su food delicato (caffè, snack, frutta secca), nessun impianto completo.",
+   "v1_at": "2026-11-20"
+  },
+  "fragola": {
+   "tub": [
+    0
+   ],
+   "red": [
+    1,
+    "Chain Conveyor (anche Paddle Conveyor)",
+    "https://www.fragolaspa.com/en/machinery/chain-conveyor/"
+   ],
+   "ele": [
+    1,
+    "Bucket elevator",
+    "https://www.fragolaspa.com/en/machinery/bucket-elevator/"
+   ],
+   "coc": [
+    1,
+    "Screw Conveyor",
+    "https://www.fragolaspa.com/en/machinery/screw-conveyor/"
+   ],
+   "nas": [
+    0
+   ],
+   "spi": [
+    0
+   ],
+   "pne": [
+    0
+   ],
+   "sil": [
+    1,
+    "Circular plan silos (anche square silos)",
+    "https://www.fragolaspa.com/en/machinery/circular-plan-silos/"
+   ],
+   "imm": [
+    1,
+    "New turnkey feed production plant 40 t/h",
+    "https://www.fragolaspa.com/en/impianti/new-turnkey-feed-production-plant-40-tons-h/"
+   ],
+   "ipf": [
+    1,
+    "Pet food production plant 10 t/h",
+    "https://www.fragolaspa.com/en/impianti/pet-food-production-plant-capacity-10-ton-h/"
+   ],
+   "u0": "https://www.fragolaspa.com/en/machinery/",
+   "v1_extra": "mulini a martelli, verticali e a rulli, miscelatori, condizionatori, pellettatrice, raffreddatori/essiccatori, vacuum coater, vagli, dosaggio premix e liquidi, filtri",
+   "v1_note": "Concorrente italiano diretto di MIAL su redler, elevatori, coclee, silos e mangimifici chiavi in mano. Diverso: costruisce anche le macchine di processo (mulini, pellettatrice, coater); niente tubolari, nastri, spirali o pneumatico.",
+   "v1_at": "2026-11-20"
+  },
+  "schrage": {
+   "tub": [
+    1,
+    "CLASSIC tube chain conveyor (tipi 115-270; anche MOBILE e CUSTOM)",
+    "https://www.schrage.de/en/products/classic"
+   ],
+   "red": [
+    0
+   ],
+   "ele": [
+    0
+   ],
+   "coc": [
+    0
+   ],
+   "nas": [
+    0
+   ],
+   "spi": [
+    0
+   ],
+   "pne": [
+    0
+   ],
+   "sil": [
+    0
+   ],
+   "imm": [
+    0
+   ],
+   "ipf": [
+    0
+   ],
+   "u0": "https://www.schrage.de/en/",
+   "v1_extra": "stazioni svuota big bag e sacchi, rotovalvole, set di carico, deviatori a 2 vie, serrande a ghigliottina",
+   "v1_note": "Si sovrappone a MIAL solo sul tubolare a catena. Diverso: specialista puro del tube chain con periferiche di carico/scarico, nessun impianto.",
+   "v1_at": "2026-11-20"
+  },
+  "mpe": {
+   "tub": [
+    1,
+    "Chain-Vey tubular drag conveyor",
+    "https://www.mpechicago.com/chain-vey/"
+   ],
+   "red": [
+    0
+   ],
+   "ele": [
+    0
+   ],
+   "coc": [
+    0
+   ],
+   "nas": [
+    0
+   ],
+   "spi": [
+    0
+   ],
+   "pne": [
+    1,
+    "Pneu-Vey pneumatic conveying (PPD/PVD), via MPE Systems Group",
+    "https://www.mpechicago.com/process-systems-integration/equipment-and-systems-engineering-specialties/pneumatic-transport/"
+   ],
+   "sil": [
+    0
+   ],
+   "imm": [
+    0
+   ],
+   "ipf": [
+    0
+   ],
+   "u0": "https://www.mpechicago.com/",
+   "v1_extra": "macinacaffè industriali, granulatori Gran-U-Lizer, mulini FCM e a rulli, integrazione di sistemi di processo (miscelatori, svuota big bag, pesatura di terzi)",
+   "v1_note": "Si sovrappone a MIAL su tubolare a catena (Chain-Vey) e pneumatico. Diverso: nasce dalla macinazione caffè, offre retrofit da cavo a catena per tubolari tipo Cablevey; nessun impianto mangimi o pet food completo.",
+   "v1_at": "2026-11-20"
+  }
+ },
+ "an": [
+  "MIAL · <b>Il tubolare a catena, il prodotto di punta, ha quattro rivali:</b> Bühler (il suo TUBO spinge elementi senza catena), Cablevey (a cavo), Schrage e MPE. Tre su quattro sono specialisti di una sola macchina: si scontrano con MIAL sul tubolare, ma non hanno l'impianto da vendergli intorno.",
+  "MIAL · <b>Redler, elevatori, coclee e mangimifici sono il terreno più conteso:</b> Bühler, Andritz, Ottevanger, Van Aarsen, Famsun e Fragola li hanno tutti. Qui la macchina da sola non distingue MIAL; contano servizio, tempi e referenze. Fragola è il rivale di casa (Assisi).",
+  "MIAL · <b>Spirale flessibile e nastri sono quasi solo di MIAL:</b> nessuno ha la spirale, solo Bühler e Van Aarsen i nastri. Sono macchine piccole, ma permettono di chiudere tutto il trasporto con un solo fornitore.",
+  "MIAL · <b>Il rischio è nell'altra direzione:</b> Bühler, Ottevanger, Famsun e Fragola costruiscono anche le macchine di processo (mulini, pellettatrici, estrusori), che sul sito MIAL non sono a catalogo. In una gara per un mangimificio completo partono con il cuore dell'impianto in casa.",
+  "MF TECNO · <b>Pallettizzatori (21 su 30) e incartonatrici (19) sono i tipi più affollati:</b> su queste macchine MF TECNO è uno dei tanti.",
+  "MF TECNO · <b>Il sacco pesante ha un gruppo di rivali ristretto e preciso:</b> insacco, big bag e chiusura li fanno Concetti, Statec Binder, Premier Tech, Payper, Paglierani, Haver, Technipes e Duravant. Solo Statec, Paglierani e Duravant vendono la chiusura sacchi come macchina a sé. Concetti è a pochi chilometri, a Bastia Umbra.",
+  "MF TECNO · <b>Duravant è l'unico con tutti gli 11 tipi, ma sommando marchi diversi</b> (Hamer, Fischbein, Arpac, Mespack e altri). Tra le aziende con un marchio solo i più completi sono Paglierani e Premier Tech, con 7 tipi su 11: a Paglierani manca il secondario in cartone, a Premier Tech le verticali e le fardellatrici.",
+  "MF TECNO · <b>I grandi del confezionamento (IMA, Coesia, Marchesini, ULMA, Rovema) incrociano MF TECNO solo su buste piccole e fine linea in cartone:</b> sono concorrenti quando il cliente vuole il pet food in busta, non per il mangime in sacco."
+ ]
+}

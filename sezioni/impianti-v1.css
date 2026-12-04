@@ -1,0 +1,27 @@
+/* Mappa macchine (sezioni/impianti-v1.js): impianti installati e aree commerciali */
+#tip{white-space:pre-line}
+.immf{display:inline-block;background:rgba(245,165,36,.12);border:1px solid #f5a524;border-radius:6px;padding:6px 10px;margin:0 0 12px;font-size:13px}.immf b{color:#f5a524}
+.imlay{display:grid;grid-template-columns:minmax(0,3fr) minmax(260px,1fr);gap:12px;align-items:stretch;margin-bottom:12px}
+.imfp{contain:size;overflow-y:auto;scrollbar-width:thin}
+@media(max-width:900px){.imlay{grid-template-columns:1fr}.imfp{contain:none;overflow:visible}}
+.imct{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}.imct h3{margin:0}.imct .sp{flex:1}.imct .seg{margin:0}
+.imuk{font-size:11px;color:var(--mut)}
+.imf{display:grid;grid-template-columns:78px 1fr;align-items:start;gap:6px;margin-top:7px}.imf>.imuk{padding-top:4px;font-size:10.5px}.imf:last-child{grid-template-columns:1fr}
+.imf .seg{margin:0;flex-wrap:wrap}.imf .seg button{font-size:11px;padding:2px 7px}
+.imf select{width:100%;background:var(--p2);color:var(--tx);border:1px solid var(--ln);border-radius:6px;padding:3px 4px;font:inherit;font-size:12px}
+.imbt{background:var(--p2);border:1px solid var(--ln);color:var(--tx);border-radius:6px;padding:4px 10px;font:inherit;font-size:12px;cursor:pointer}.imbt:hover{border-color:#f5a524}
+#imMap svg,#arMap svg{display:block;width:100%;height:auto;background:var(--p2);border-radius:8px}
+#imMap svg{cursor:grab;touch-action:none;user-select:none}
+.imnav{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:4px}.imnav button{width:28px;height:28px;border-radius:6px;border:1px solid var(--ln);background:var(--p2);color:var(--tx);font:inherit;font-size:15px;cursor:pointer}.imnav button:hover{border-color:#f5a524}
+.imlg{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:12px;color:var(--mut);margin-top:8px}.imlg .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:middle}
+.imsc{display:inline-flex;align-items:center;gap:6px}.imsc i{display:inline-block;width:120px;height:10px;border-radius:5px}
+.img3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:12px}@media(max-width:900px){.img3{grid-template-columns:1fr}}
+.imyb,.imrow{display:grid;grid-template-columns:70px 1fr 34px;gap:8px;align-items:center;width:100%;background:none;border:0;border-radius:6px;padding:4px;color:var(--tx);font:inherit;font-size:12.5px;cursor:pointer;text-align:left}
+.imyb:hover,.imrow:hover{background:var(--p2)}.imyb.on,.imrow.on{background:var(--p2);box-shadow:inset 2px 0 0 var(--me)}
+.imyb>div,.imrow>div{display:flex;height:14px;border-radius:3px;overflow:hidden;background:rgba(128,140,155,.16);gap:1px}.imyb i,.imrow i{display:block;height:100%}.imrow i{background:#f5a524}
+.imyb b,.imrow b{text-align:right;font-weight:600;white-space:nowrap}.imrow{grid-template-columns:minmax(0,150px) 1fr auto}.imrow span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.immx{display:grid;grid-template-columns:110px minmax(0,1fr);gap:6px 12px;align-items:center;font-size:12px;margin:6px 0}
+.immx>div{display:flex;height:22px;border-radius:5px;overflow:hidden}
+.immx i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:11px;color:#06101a;font-weight:600;white-space:nowrap;overflow:hidden;cursor:pointer}
+.imarg{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}.imar{border-top:1px solid var(--ln);padding-top:8px;font-size:12.5px}.imar>div{margin-top:4px}
+.imar a{color:var(--tx)}

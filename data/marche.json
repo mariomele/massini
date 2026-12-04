@@ -1,0 +1,1501 @@
+{
+ "at": "2026-11-20",
+ "co": {
+  "massini": {
+   "nota": "Massini Industries unisce due marchi complementari: MIAL per produzione e trasporto, MF TECNO per confezionamento e fine linea, presentati come un'unica offerta 'dal prodotto grezzo al pallet' con firma Massini Industries.",
+   "marchi": [
+    {
+     "nome": "MIAL",
+     "cosa": "Progetta, costruisce e installa sistemi di trasporto e impianti industriali, dai mangimifici (da 1 a 60 t/h) agli impianti pet food e alle attrezzature per allevamento.",
+     "per": "mangimi, pet food, zootecnia, industria chimica e alimentare",
+     "sede": "Tordandrea di Assisi (PG), Italia",
+     "dal": "oltre 50 anni di attività (anno di fondazione non indicato)",
+     "sito": "https://www.mialtecno.com/",
+     "firma": "marchio con logo proprio, presentato come brand di Massini Industries; copyright 'MASSINI INDUSTRIES' nel footer e link al sito del gruppo",
+     "u": [
+      "https://www.massiniindustries.com/brands/",
+      "https://www.mialtecno.com/"
+     ]
+    },
+    {
+     "nome": "MF TECNO",
+     "cosa": "Macchine e linee complete per pesare, insaccare, pallettizzare e avvolgere prodotti sfusi: insaccatrici, FFS tubolari, flow pack, pallettizzatori, avvolgitori.",
+     "per": "alimentare, cereali e sementi, chimica, mangimi, pet food, minerali e inerti, lettiere per gatti",
+     "sede": "Bastia Umbra (PG), Italia",
+     "dal": "attivo nel packaging da oltre 20 anni (anno non indicato); filiale MF TECNO USA a Hughson, California",
+     "sito": "https://www.mftecno.com/",
+     "firma": "logo proprio e claim 'Manufacturers of Packaging Technologies'; il suo sito non cita Massini Industries, il legame appare solo sul sito del gruppo",
+     "u": [
+      "https://www.massiniindustries.com/brands/",
+      "https://www.mftecno.com/"
+     ]
+    }
+   ]
+  },
+  "buhler": {
+   "nota": "Bühler usa il proprio nome come marchio principale e integra le società acquisite sotto la sua identità, come 'Bühler Leybold Optics' con logo e sito Bühler.",
+   "marchi": [
+    {
+     "nome": "Bühler",
+     "cosa": "Gruppo svizzero che sviluppa soluzioni di processo per alimenti, mangimi e materiali avanzati: molitura, cioccolato, caffè, pellettatura, selezione ottica, pressofusione, rivestimenti.",
+     "per": "alimentare, mangimi, dolciario, materiali avanzati (automotive, rivestimenti, ottica, batterie)",
+     "sede": "Uzwil, Svizzera",
+     "dal": "azienda familiare svizzera alla quinta generazione (anno di fondazione non indicato)",
+     "sito": "https://www.buhlergroup.com/",
+     "firma": "marchio della capogruppo",
+     "u": [
+      "https://www.buhlergroup.com/global/en/about-us.html"
+     ]
+    },
+    {
+     "nome": "Leybold Optics",
+     "cosa": "Impianti di rivestimento sottovuoto a film sottile per ottiche, vetro, semiconduttori, fari auto ed elettronica flessibile.",
+     "per": "semiconduttori, ottica di precisione e oftalmica, automotive, vetro, elettronica e imballaggi flessibili",
+     "sede": "Alzenau, Germania",
+     "dal": "acquisito nel 2012 da Bühler (ceduto da EQT III)",
+     "sito": "https://www.buhlergroup.com/leyboldoptics",
+     "firma": "nome 'Bühler Leybold Optics', logo e tagline Bühler, sito dentro buhlergroup.com",
+     "u": [
+      "https://www.buhlergroup.com/leyboldoptics",
+      "https://eqtgroup.com/news/eqt-iii-sells-leybold-optics-2012-04-04"
+     ]
+    }
+   ]
+  },
+  "andritz": {
+   "nota": "Andritz porta i marchi sotto il proprio nome: Schuler dal 2025 opera come ANDRITZ Schuler e il digitale è raccolto nel marchio tecnologico 'Metris – ANDRITZ Digital Solutions'.",
+   "marchi": [
+    {
+     "nome": "ANDRITZ Schuler",
+     "cosa": "Presse e sistemi di formatura dei metalli per carrozzerie auto, lattine, monete, lavelli, tubi e parti di motori elettrici.",
+     "per": "automotive e fornitori, elettrodomestici, elettrico, forgiatura, energia, aerospazio, ferroviario, zecche",
+     "sede": "Göppingen, Germania",
+     "dal": "fondata nel 1839; acquisita da Andritz nel 2012-2013; rinominata ANDRITZ Schuler nel 2025",
+     "sito": "https://www.schulergroup.com/",
+     "firma": "prefisso 'ANDRITZ' nel nome dal 2025",
+     "u": [
+      "https://en.wikipedia.org/wiki/Schuler_Group"
+     ]
+    },
+    {
+     "nome": "Metris",
+     "cosa": "Soluzioni digitali e di Industrial IoT di Andritz per digitalizzare e collegare in rete macchine e impianti.",
+     "per": null,
+     "sede": "Austria",
+     "dal": null,
+     "sito": "https://www.andritz.com/metris-en",
+     "firma": "marchio tecnologico 'Metris – ANDRITZ Digital Solutions'",
+     "u": [
+      "https://www.andritz.com/metris-en/about-metris"
+     ]
+    }
+   ]
+  },
+  "wenger": {
+   "nota": "Wenger, acquisita da Marel nel 2022 e passata a JBT Marel con la fusione chiusa nel 2025, viene presentata insieme a Extru-Tech come offerta di estrusione JBT Marel, ma il sito wenger.com mantiene logo e nome propri.",
+   "marchi": [
+    {
+     "nome": "JBT Marel Wenger",
+     "cosa": "Sistemi di cottura per estrusione: estrusori, essiccatori e forni, precondizionatori e controlli, ricambi.",
+     "per": "alimentare, pet food, mangimi per acquacoltura, industriale",
+     "sede": "Sabetha, Kansas, USA",
+     "dal": "acquisita da Marel nel 2022; nel gruppo JBT Marel dopo la fusione chiusa a gennaio 2025",
+     "sito": "https://www.wenger.com/",
+     "firma": "logo Wenger proprio con link a marel.com; JBT Marel la presenta insieme a Extru-Tech senza nome combinato",
+     "u": [
+      "https://www.wenger.com/",
+      "https://jbtmarel.com/en/pet-food/dry-pet-food/extrusion/",
+      "https://en.wikipedia.org/wiki/Marel"
+     ]
+    }
+   ]
+  },
+  "clextral": {
+   "nota": null,
+   "marchi": [
+    {
+     "nome": "Clextral",
+     "cosa": "Macchine per estrusione bivite, per esempio per corn flakes e per la pasta di carta delle banconote.",
+     "per": null,
+     "sede": "Firminy, Francia",
+     "dal": "tecnologia bivite su licenza dal 1956; nel gruppo Legris Industries dal 2007",
+     "sito": "https://www.clextral.com/",
+     "firma": null,
+     "u": [
+      "https://ecole.org/en/session/1008-clextral-being-small-and-conquering-the-world"
+     ]
+    }
+   ]
+  },
+  "ottevanger": {
+   "nota": "Dal 1° gennaio 2026 le società feed di Triott (Ottevanger, PTN, Almex, IVS, Inteqnion) operano con un solo nome, Ottevanger; Triott resta holding e TSC Silos rimane separata.",
+   "marchi": [
+    {
+     "nome": "Ottevanger",
+     "cosa": "Mangimifici chiavi in mano e modulari, linee di lavorazione e software di automazione, con macchine per macinare, miscelare, pellettare, estrudere ed essiccare.",
+     "per": "mangimi composti, pet food, acquacoltura, premix, lavorazione cereali, soia integrale",
+     "sede": "Moerkapelle, Paesi Bassi",
+     "dal": "fondata nel 1909; nome unico per le società feed di Triott dal 2026",
+     "sito": "https://www.ottevanger.com/",
+     "firma": "nome e logo Ottevanger soli, claim 'From grain to feed' e 'One name. One aim.'; Triott non compare nel logo",
+     "u": [
+      "https://www.ottevanger.com/",
+      "https://millingmea.com/triott-group-to-rebrand-as-ottevanger-unifying-global-feed-technology-operations/"
+     ]
+    }
+   ]
+  },
+  "coperion": {
+   "nota": "Coperion elenca i marchi sotto 'Brands' con siti propri (ktron.com, herbold.com); K-Tron è stato rinominato Coperion K-Tron (prefisso), mentre Kemutec e Mucon sono presentati come 'a brand of Coperion' sul portale Food, Health & Nutrition di Hillenbrand.",
+   "marchi": [
+    {
+     "nome": "Coperion K-Tron",
+     "cosa": "Dosatori gravimetrici, sistemi di dosaggio e trasporto pneumatico per materiali sfusi secchi.",
+     "per": "Industrie di processo (plastica, chimica, farmaceutica, alimentare, minerali)",
+     "sede": null,
+     "dal": "di Hillenbrand dal 2010; opera col marchio Coperion K-Tron dal 1° ottobre 2013",
+     "sito": "https://www.ktron.com",
+     "firma": "prefisso 'Coperion' nel nome",
+     "u": [
+      "https://www.coperion.com/en/about-us",
+      "https://www.powderbulksolids.com/feeders/k-tron-operate-under-coperion-k-tron-brand"
+     ]
+    },
+    {
+     "nome": "Herbold Meckesheim",
+     "cosa": "Macchine e impianti per il riciclo della plastica: trituratori, granulatori, mulini, lavaggio, separazione, essiccazione e agglomerazione.",
+     "per": "Riciclo materie plastiche",
+     "sede": "Meckesheim, Germania",
+     "dal": null,
+     "sito": "https://www.herbold.com",
+     "firma": "logo e sito propri; menu con link a Coperion GmbH, social coperion.global, compliance Hillenbrand",
+     "u": [
+      "https://www.herbold.com/",
+      "https://www.coperion.com/en/about-us"
+     ]
+    },
+    {
+     "nome": "Kemutec",
+     "cosa": "Mulini conici, setacci centrifughi, mulini classificatori e miscelatori per la lavorazione delle polveri.",
+     "per": "Pet food, ingredienti alimentari, panificazione, snack, farmaceutico",
+     "sede": null,
+     "dal": null,
+     "sito": "https://fhn.coperion.com/brands/kemutec/",
+     "firma": "'a brand of Coperion', 'part of Coperion's process technology portfolio', sotto Hillenbrand Food, Health & Nutrition",
+     "u": [
+      "https://fhn.coperion.com/brands/kemutec/",
+      "https://fhn.coperion.com/"
+     ]
+    },
+    {
+     "nome": "Mucon",
+     "cosa": "Valvole e dispositivi di controllo del flusso e di scarico per polveri e materiali sfusi.",
+     "per": "Alimentare, farmaceutico, chimico (cereali, dolciario, panificazione)",
+     "sede": null,
+     "dal": "origini negli anni '40; 'now part of Coperion'",
+     "sito": "https://fhn.coperion.com/brands/mucon/",
+     "firma": "'a brand of Coperion', 'Now part of Coperion'",
+     "u": [
+      "https://fhn.coperion.com/brands/mucon/",
+      "https://fhn.coperion.com/"
+     ]
+    }
+   ]
+  },
+  "vanaarsen": {
+   "nota": null,
+   "marchi": [
+    {
+     "nome": "Van Aarsen",
+     "cosa": "Macchine e mangimifici completi: condizionatori, dosatori, mulini a martelli, miscelatori e pellettatrici, con assistenza e ricambi.",
+     "per": "mangimi, acquacoltura, premix, pet food, biocombustibili",
+     "sede": "Panheel, Paesi Bassi",
+     "dal": "fondata nel 1949",
+     "sito": "https://vanaarsen.com/",
+     "firma": null,
+     "u": [
+      "https://www.vanaarsen.com/",
+      "https://vanaarsen.com/en/about-us"
+     ]
+    }
+   ]
+  },
+  "famsun": {
+   "nota": "Muyang ha lanciato nel 2014 il marchio FAMSUN per presentarsi come fornitore di soluzioni integrate oltre le sole macchine per mangimi.",
+   "marchi": [
+    {
+     "nome": "FAMSUN",
+     "cosa": "Macchine e impianti per mangimi, più attrezzature per allevamento di suini e avicoli, stoccaggio cereali e lavorazione alimentare.",
+     "per": "agricoltura e zootecnia, mangimi, alimentare",
+     "sede": "Yangzhou, Cina",
+     "dal": "marchio lanciato nel 2014 da Muyang (origini fine anni '60)",
+     "sito": "https://www.famsungroup.com/",
+     "firma": "nuovo nome del gruppo Muyang",
+     "u": [
+      "https://www.famsungroup.com/",
+      "https://feedmachinery.com/news/asia/muyang-launches-new-brand-famsun-2846",
+      "https://en.famsun.com/about-us.html"
+     ]
+    }
+   ]
+  },
+  "cablevey": {
+   "nota": "Akona Process Solutions (nata a inizio 2025 dalla fusione di AMP e AHS, fondo May River Capital, sede Charlotte NC) mantiene i quattro marchi storici, ciascuno presentato come 'A Division of Akona'.",
+   "marchi": [
+    {
+     "nome": "Cablevey",
+     "cosa": "Trasportatori tubolari a catena/cavo con dischi (tubular drag) in tubo chiuso, senza aria.",
+     "per": "Alimentare e bevande (frutta secca, cereali, caffè, snack), farmaceutico, chimica speciale, pet food",
+     "sede": "Oskaloosa, Stati Uniti",
+     "dal": null,
+     "sito": "https://cablevey.com",
+     "firma": "'A Division of Akona'",
+     "u": [
+      "https://akonasolutions.com/brands/who-is-cablevey-conveyors/",
+      "https://cablevey.com/"
+     ]
+    },
+    {
+     "nome": "Kason",
+     "cosa": "Setacci e vagli per selezione granulometrica e controllo qualità, e letti vibranti per raffreddare, scaldare o umidificare materiali sfusi.",
+     "per": "Alimentare e bevande, farmaceutico, chimico, materiali speciali",
+     "sede": null,
+     "dal": "nato nel Regno Unito come Kason Europe Ltd",
+     "sito": "https://akonasolutions.com/brands/who-is-kason/",
+     "firma": "'A Division of Akona Solutions'",
+     "u": [
+      "https://akonasolutions.com/brands/who-is-kason/"
+     ]
+    },
+    {
+     "nome": "Marion",
+     "cosa": "Miscelatori e mescolatori industriali (orizzontali, a V, a doppio cono) e tecnologia WaveMix a microonde per essiccare o scaldare.",
+     "per": "Alimentare, farmaceutico, chimico, plastica, minerali",
+     "sede": "Marion, Stati Uniti",
+     "dal": null,
+     "sito": "https://akonasolutions.com/brands/marion-process-solutions/",
+     "firma": "'a central part of Akona Process Solutions' (divisione Akona)",
+     "u": [
+      "https://akonasolutions.com/brands/marion-process-solutions/"
+     ]
+    },
+    {
+     "nome": "Spiroflow",
+     "cosa": "Coclee flessibili, trasportatori aeromeccanici, scaricatori e riempitori di big bag, stazioni svuotasacchi e sistemi di dosaggio e pesatura.",
+     "per": "Alimentare e bevande, farmaceutico, chimico, biomassa",
+     "sede": "Monroe, Stati Uniti",
+     "dal": "nato nel Regno Unito come Spiroflow Ltd; 'now part of Akona Process Solutions'",
+     "sito": "https://akonasolutions.com/brands/who-is-spiroflow/",
+     "firma": "'A Division of Akona Solutions'",
+     "u": [
+      "https://akonasolutions.com/brands/who-is-spiroflow/"
+     ]
+    }
+   ]
+  },
+  "concetti": {
+   "nota": null,
+   "marchi": [
+    {
+     "nome": "Concetti",
+     "cosa": "Macchine per il confezionamento di prodotti sfusi: pesatura, insaccatrici a bocca aperta e FFS, riempimento big bag, pallettizzatori e linee complete.",
+     "per": "cereali e sementi, fertilizzanti, mangimi, pet food, farine, zucchero, materiali da costruzione, plastica, lettiere",
+     "sede": "Bastia Umbra (PG), Italia",
+     "dal": null,
+     "sito": "https://www.concetti.com/",
+     "firma": null,
+     "u": [
+      "https://www.concetti.com/"
+     ]
+    }
+   ]
+  },
+  "statec": {
+   "nota": "Statec Binder è una joint venture controllata per oltre il 50% da Binder+Co, che la elenca tra i propri marchi; le macchine sono vendute con nomi di linea propri (…PAC per le insaccatrici, PRINCIPAL per i pallettizzatori).",
+   "marchi": [
+    {
+     "nome": "PRINCIPAC",
+     "cosa": "Insaccatrice automatica ad alte prestazioni per sacchi a bocca aperta in PE, PP tessuto e carta da 5 a 50 kg.",
+     "per": "Materiali sfusi scorrevoli, dal settore alimentare al petrolchimico",
+     "sede": "Gleisdorf, Austria",
+     "dal": null,
+     "sito": null,
+     "firma": "linea di macchine a marchio STATEC BINDER",
+     "u": [
+      "https://www.advantageaustria.org/th/news/STATEC_BINDER_Company_Profile.pdf",
+      "https://www.binder-co.com/en/products/bagging-/-palletizing/statec-binder-bagging/"
+     ]
+    },
+    {
+     "nome": "ACROPAC",
+     "cosa": "Insaccatrice automatica per sacchi a bocca aperta in PE, PP tessuto e carta da 5 a 50 kg.",
+     "per": "Materiali sfusi scorrevoli, dal settore alimentare al petrolchimico",
+     "sede": "Gleisdorf, Austria",
+     "dal": null,
+     "sito": null,
+     "firma": "linea di macchine a marchio STATEC BINDER",
+     "u": [
+      "https://www.advantageaustria.org/th/news/STATEC_BINDER_Company_Profile.pdf"
+     ]
+    },
+    {
+     "nome": "CERTOPAC",
+     "cosa": "Insaccatrice automatica per sacchi a bocca aperta in PE, PP tessuto e carta da 5 a 50 kg.",
+     "per": "Materiali sfusi scorrevoli, dal settore alimentare al petrolchimico",
+     "sede": "Gleisdorf, Austria",
+     "dal": null,
+     "sito": null,
+     "firma": "linea di macchine a marchio STATEC BINDER",
+     "u": [
+      "https://www.advantageaustria.org/th/news/STATEC_BINDER_Company_Profile.pdf"
+     ]
+    },
+    {
+     "nome": "PRINCIPAL",
+     "cosa": "Pallettizzatori per sacchi: versioni ad alto livello (PRINCIPAL-H), robotizzata (PRINCIPAL-R) e a portale (PRINCIPAL-P).",
+     "per": "Materiali sfusi insaccati, dal settore alimentare al petrolchimico",
+     "sede": "Gleisdorf, Austria",
+     "dal": null,
+     "sito": null,
+     "firma": "linea di macchine a marchio STATEC BINDER",
+     "u": [
+      "https://www.advantageaustria.org/th/news/STATEC_BINDER_Company_Profile.pdf"
+     ]
+    }
+   ]
+  },
+  "premiertech": {
+   "nota": "Premier Tech (Rivière-du-Loup, Québec) è organizzata in gruppi d'affari (Growers and Consumers, Systems and Automation, Water and Environment, Digital), ognuno con un proprio portafoglio di marchi, in gran parte arrivati da acquisizioni e mantenuti con nome e logo propri. Il legame con la capogruppo è dato dal prefisso PT/Premier Tech sui gruppi e sulle unità (PT Chronos, Premier Tech Aqua) e dal footer '© Premier Tech Ltd.' con link ai 'related Premier Tech brands' sui siti dei singoli marchi.",
+   "marchi": [
+    {
+     "nome": "PT Chronos",
+     "cosa": "Macchine per il fine linea dell'imballaggio industriale: pesatrici, insaccatrici, pallettizzatori, incappucciatrici/avvolgitrici e movimentazione materiali. Fornisce linee di confezionamento in sacchi complete e su misura.",
+     "per": "Industria minerale e del cemento, alimentare e chimica (polveri e granuli)",
+     "sede": "Rivière-du-Loup, Canada",
+     "dal": "nato dall'acquisizione di Chronos Richardson (Regno Unito, fondata nel 1881) nel 2002",
+     "sito": "https://www.ptchronos.com",
+     "firma": "Nome 'Premier Tech Chronos' con prefisso PT; il sito oggi si presenta come Premier Tech Systems and Automation",
+     "u": [
+      "https://www.cemnet.com/b2b/company/4413/premier-tech-chronos.html",
+      "https://www.bakeryandsnacks.com/Article/2002/12/03/Premier-Tech-buys-up-Chronos-Richardson/",
+      "https://web.archive.org/web/2025/https://www.ptchronos.com/about-us"
+     ]
+    },
+    {
+     "nome": "TOMA",
+     "cosa": "Linea di automazione 'facile' basata su cobot FANUC: il primo prodotto è un pallettizzatore (serie PAL) configurabile online con il software MOVN, senza programmazione.",
+     "per": "Produttori piccoli e grandi con operazioni di imballaggio e pallettizzazione",
+     "sede": null,
+     "dal": "lanciato da Premier Tech nel settembre 2024",
+     "sito": "https://www.tomarobots.com",
+     "firma": "'TOMA | User-friendly automation by Premier Tech'; marchio proprio TOMA™ con payoff 'Friendustrial'",
+     "u": [
+      "https://www.tomarobots.com",
+      "https://www.roboticstomorrow.com/news/2024/09/30/a-new-product-line-to-accelerate-the-automation-of-companies/23232/"
+     ]
+    },
+    {
+     "nome": "PRO-MIX",
+     "cosa": "Substrati di coltivazione pronti all'uso a base di torba (anche con fibra di cocco e biologici AGTIV) per far crescere piante ornamentali, orticole e medicinali.",
+     "per": "Coltivatori professionali (serre, vivai) e giardinieri amatoriali",
+     "sede": null,
+     "dal": null,
+     "sito": "https://www.pthorticulture.com",
+     "firma": "Marchio di Premier Tech Horticulture / PT Growers and Consumers",
+     "u": [
+      "https://www.greenhousegrower.com/production/crop-inputs/pro-mix-is-now-on-social-media/",
+      "https://web.archive.org/web/2025/https://www.pthorticulture.com/en-ca/about-us"
+     ]
+    },
+    {
+     "nome": "C-I-L",
+     "cosa": "Prodotti per prato e giardino: concimi per prato, sementi d'erba, concimi per piante, terricci, compost, pacciame e pietre decorative (linee IRON+, RESTORE, SO-GREEN).",
+     "per": "Consumatori e giardinieri domestici in Canada",
+     "sede": null,
+     "dal": "acquisito nel 2010 da Premier Tech con Sure-Gro (ceduta da Clarke Inc.)",
+     "sito": "https://www.cillawnandgarden.com",
+     "firma": "Logo proprio; il sito rimanda ai 'Premier Tech Home & Garden related brands' (PRO-MIX, Alaskan, Wilson)",
+     "u": [
+      "https://web.archive.org/web/2025/https://www.cilgardening.com/",
+      "https://www.grainews.ca/daily/peat-maker-premier-tech-buys-sure-gro"
+     ]
+    },
+    {
+     "nome": "Wilson",
+     "cosa": "Prodotti anti-parassiti per casa e giardino: insetticidi, erbicidi e rodenticidi in spray, esche e polveri (sotto-marchi ANT OUT, WASP OUT, WEED OUT, MOUSE OUT).",
+     "per": "Consumatori, casa e giardino",
+     "sede": null,
+     "dal": "marchio attivo dal 1880; acquisito nel 2010 da Premier Tech con Sure-Gro",
+     "sito": "https://www.wilsoncontrol.com",
+     "firma": "Logo proprio; footer '© Premier Tech Ltd.' e link About Premier Tech",
+     "u": [
+      "https://web.archive.org/web/2025/https://wilsoncontrol.com/",
+      "https://www.grainews.ca/daily/peat-maker-premier-tech-buys-sure-gro"
+     ]
+    },
+    {
+     "nome": "Alaskan",
+     "cosa": "Sciogli-ghiaccio e antighiaccio per vialetti e superfici (premium, liquido, per animali domestici, de-icer multiuso).",
+     "per": "Consumatori, protezione invernale della casa",
+     "sede": null,
+     "dal": "acquisito nel 2010 da Premier Tech con Sure-Gro (allora 'Alaskan Ice Melter')",
+     "sito": "https://www.alaskan.ca",
+     "firma": "Logo proprio (orso polare); footer '© Premier Tech Ltd.' e 'Related Premier Tech Home & Garden brands'",
+     "u": [
+      "https://web.archive.org/web/2025/https://alaskan.ca/",
+      "https://www.grainews.ca/daily/peat-maker-premier-tech-buys-sure-gro"
+     ]
+    },
+    {
+     "nome": "Agtiv",
+     "cosa": "Inoculanti biologici per le colture: micorrize, rizobi, Bacillus e Serendipita (linee REACH, THRIVE, IGNITE, FUEL, STIMULATE, ENRICH) che migliorano assorbimento di nutrienti e rese.",
+     "per": "Agricoltura in pieno campo, colture in serra, tappeti erbosi e verde",
+     "sede": null,
+     "dal": "marchio Premier Tech; identità rafforzata nel 2022 e nel 2025 ha assorbito MYKE PRO",
+     "sito": "https://www.pthorticulture.com",
+     "firma": "Marchio AGTIV® di Premier Tech Growers and Consumers",
+     "u": [
+      "https://www.canadianmanufacturing.com/manufacturing/premier-tech-announces-that-it-is-reinforcing-its-agtiv-brand-283309/",
+      "https://web.archive.org/web/2025/https://www.pthorticulture.com/en-ca/training-center/myke-pro-now-agtiv"
+     ]
+    },
+    {
+     "nome": "Van der Knaap",
+     "cosa": "Terricci, substrati, prodotti per radicazione, growbag in cocco e sistemi di coltivazione sostenibili per l'orticoltura.",
+     "per": "Orticoltura professionale",
+     "sede": null,
+     "dal": "entrato in Premier Tech nel 2025 (partnership strategica, integrato nel Growers and Consumers Group)",
+     "sito": "https://www.vanderknaap.info",
+     "firma": "Nome e logo propri; il logo sarà aggiornato per mostrare il legame con Premier Tech",
+     "u": [
+      "https://www.hortidaily.com/article/9874150/premier-tech-and-van-der-knaap-take-next-step-in-partnership/",
+      "https://web.archive.org/web/2025/https://www.vanderknaap.info/"
+     ]
+    },
+    {
+     "nome": "Ecoflo",
+     "cosa": "Sistema di depurazione per scarichi domestici (fossa settica + biofiltro) che usa un filtro di frammenti di cocco e funziona senza energia.",
+     "per": "Abitazioni, case vacanza, complessi residenziali, condomini, campeggi, uffici, scuole, campi di lavoro",
+     "sede": null,
+     "dal": null,
+     "sito": "https://www.premiertechaqua.com/septic-system/ecoflo",
+     "firma": "Marchio di Premier Tech Water and Environment (ex Premier Tech Aqua); footer '© Premier Tech Ltd.'",
+     "u": [
+      "https://web.archive.org/web/2024/https://www.premiertechaqua.com/our-brands",
+      "https://web.archive.org/web/2025/https://www.premiertechaqua.com/septic-system/ecoflo"
+     ]
+    },
+    {
+     "nome": "Rewatec",
+     "cosa": "Gestione decentrata di acqua e reflui: impianti di depurazione, sistemi di recupero dell'acqua piovana, cisterne interrate e serbatoi.",
+     "per": "Case, giardini e progetti residenziali/commerciali",
+     "sede": "Amburgo, Germania",
+     "dal": "acquisito nell'ottobre 2014 (Rewatec GmbH e Rota GmbH, uffici ad Amburgo e Berlino, stabilimento a Boizenburg)",
+     "sito": null,
+     "firma": "Commercializzato come 'PREMIER TECH Rewatec', marchio di Premier Tech Water and Environment",
+     "u": [
+      "https://www.prnewswire.co.uk/news-releases/another-european-acquisition-for-premier-techs-environmental-technologies-group-280661822.html",
+      "https://www.heinze.de/firma/premier-tech-rewatec/64468/",
+      "https://web.archive.org/web/2024/https://www.premiertechaqua.com/our-brands"
+     ]
+    },
+    {
+     "nome": "Ecoprocess",
+     "cosa": "Soluzioni ingegnerizzate chiavi in mano per depurazione delle acque reflue (es. reattori MBBR) e gestione dei rifiuti organici, con servizi EPC.",
+     "per": "Progetti municipali e industriali",
+     "sede": null,
+     "dal": null,
+     "sito": null,
+     "firma": "Marchio di Premier Tech Water and Environment (prodotti 'Premier Tech Aqua Ecoprocess')",
+     "u": [
+      "https://web.archive.org/web/2024/https://www.premiertechaqua.com/our-brands",
+      "https://www.onsiteinstaller.com/g/product-focus/2015/04/aerobic_systems_premier_tech_aqua_ecoprocess_mbbr"
+     ]
+    },
+    {
+     "nome": "Calona",
+     "cosa": "Serbatoi per liquidi corrosivi, silos per mangimi e abbeveratoi per aziende agricole, e stazioni per il riciclo dei materiali.",
+     "per": "Case, imprese, aziende agricole e comunità",
+     "sede": null,
+     "dal": "Calona Purflo (Francia) fusa con l'unità francese di Premier Tech Aqua il 1 luglio 2015",
+     "sito": null,
+     "firma": "Marchio di Premier Tech Water and Environment con logo proprio",
+     "u": [
+      "https://web.archive.org/web/2024/https://www.premiertechaqua.com/our-brands",
+      "https://web.archive.org/web/2024/https://www.premiertechaqua.com/blog/premier-tech-calona-purflo-merger"
+     ]
+    },
+    {
+     "nome": "Mirego",
+     "cosa": "Team multidisciplinare di strategia, design e sviluppo che crea prodotti digitali (app mobile, web, piattaforme IA) per la trasformazione digitale delle aziende.",
+     "per": "Aziende di vari settori (es. Air Transat, Bell, IGA, BRP, Bombardier)",
+     "sede": "Québec City, Canada",
+     "dal": "Premier Tech ne è diventata azionista di maggioranza nel marzo 2021",
+     "sito": "https://www.mirego.com",
+     "firma": "Nome e marchio propri; Premier Tech compare tra i clienti, nessun prefisso",
+     "u": [
+      "https://www.mirego.com",
+      "https://newswire.ca/news-releases/premier-tech-and-mirego-join-forces-to-accelerate-the-digital-transformation-of-businesses-876072962.html"
+     ]
+    },
+    {
+     "nome": "Liveline",
+     "cosa": "Software per creare in pochi minuti layout 3D di linee di produzione da usare nelle offerte commerciali, con libreria gratuita di macchine (DIREQ).",
+     "per": "Costruttori di macchine e integratori industriali (vendite tecniche)",
+     "sede": null,
+     "dal": "lanciato nel marzo 2021 come LivelineMC, primo prodotto digitale di Premier Tech Digital",
+     "sito": "https://liveline.digital",
+     "firma": "Marchio Liveline® con logo proprio; footer '© Premier Tech Ltd.'",
+     "u": [
+      "https://www.liveline.digital",
+      "https://www.newswire.ca/news-releases/premier-tech-is-launching-its-first-digital-product-857647040.html"
+     ]
+    }
+   ]
+  },
+  "payper": {
+   "nota": null,
+   "marchi": [
+    {
+     "nome": "Payper",
+     "cosa": "Linee di insacco: dosaggio e pesatura, insaccatrici per sacchi a bocca aperta, a valvola, FFS e big bag, pallettizzazione e incappucciatura.",
+     "per": "chimica, petrolchimica, edilizia, minerario, fertilizzanti, mangimi, pet food, alimentare, agricoltura",
+     "sede": "Bell-lloc d'Urgell (Lleida), Spagna",
+     "dal": "oltre 50 anni di esperienza (anno non indicato)",
+     "sito": "https://www.payper.com/",
+     "firma": null,
+     "u": [
+      "https://www.payper.com/"
+     ]
+    }
+   ]
+  },
+  "fragola": {
+   "nota": null,
+   "marchi": [
+    {
+     "nome": "Fragola",
+     "cosa": "Progetta e installa macchine e impianti chiavi in mano per mangimi, premix, pet food e acquacoltura: mulini, miscelatori, presse, raffreddatori, silos.",
+     "per": "mangimi, premix, pet food, acquacoltura, chimica, fertilizzanti, pellet di legno, stoccaggio cereali",
+     "sede": "Santa Maria degli Angeli, Assisi (PG), Italia",
+     "dal": "fondata nel 1961",
+     "sito": "https://www.fragolaspa.com/",
+     "firma": null,
+     "u": [
+      "https://www.fragolaspa.com/"
+     ]
+    }
+   ]
+  },
+  "paglierani": {
+   "nota": "Paglierani mantiene nome e sito propri, ma compare nella sezione Azienda di Ocrim come 'Insacco e confezionamento' e mostra i loghi Ocrim nel proprio sito.",
+   "marchi": [
+    {
+     "nome": "Paglierani",
+     "cosa": "Macchine per pesare, insaccare, confezionare, pallettizzare e avvolgere, oltre a caricatori di sacchi e prodotto sfuso.",
+     "per": "molitoria, mangimi, cemento, chimica, fertilizzanti, sale, zucchero, lattiero-caseario, plastica, pet food, riso, caffè",
+     "sede": "Poggio Torriana (RN), Italia",
+     "dal": "fondata nel 1926",
+     "sito": "https://www.paglierani.com/",
+     "firma": "logo proprio; loghi Ocrim e Biostone nell'intestazione del sito e pagina dedicata sul sito Ocrim",
+     "u": [
+      "https://www.paglierani.com/",
+      "https://www.ocrim.com/",
+      "https://www.ocrim.com/azienda/insacco-e-confezionamento-paglierani/"
+     ]
+    }
+   ]
+  },
+  "duravant": {
+   "nota": "Duravant presenta i marchi come 'family of operating companies' raggruppate per soluzione (packaging, food processing, material handling): ogni società tiene nome, logo e sito propri, ma i siti condividono lo stesso tema web Duravant, la fascia 'The Duravant family of operating companies…' e i servizi comuni 'Duravant Lifecycle Services'. Alcuni marchi storici sono stati accorpati: Arpac, Hamer e Fischbein (con Ohlson) vivono come marchi di prodotto dentro nVenia, mentre Fischbein internazionale confluisce in Votech.",
+   "marchi": [
+    {
+     "nome": "nVenia",
+     "cosa": "Società di macchine per l'imballaggio che unisce i marchi Arpac, Fischbein, Hamer e Ohlson: confezionamento primario, secondario e di fine linea (insacco, chiusura sacchi, fasciatura termoretraibile, incassettamento, pallettizzazione).",
+     "per": "Alimentare, snack e dolciumi, farmaceutico, stampa ed editoria, polveri, pellet combustibile",
+     "sede": "Wood Dale (Illinois), Stati Uniti",
+     "dal": "creata da Duravant nel gennaio 2021 unendo Arpac, Hamer-Fischbein e Ohlson",
+     "sito": "https://www.nvenia.com/",
+     "firma": "titolo del sito 'nVenia - a Duravant Company'; fascia 'The Duravant family of operating companies'; logo nVenia proprio, i quattro marchi restano come brand di prodotto sulle macchine",
+     "u": [
+      "https://www.duravant.com/our-brands/",
+      "https://www.nvenia.com/",
+      "https://www.powderbulksolids.com/packaging-bagging/duravant-launches-nvenia-packaging-company"
+     ]
+    },
+    {
+     "nome": "Hamer",
+     "cosa": "Macchine per l'insacco automatico: dosatori, riempitrici, chiusura e saldatura sacchi, form-fill-seal e pallettizzatori robotizzati.",
+     "per": "Industria che confeziona prodotti in sacchi (in origine molini da farina)",
+     "sede": "Plymouth (Minnesota), Stati Uniti (al momento dell'acquisizione); oggi dentro nVenia a Wood Dale (Illinois)",
+     "dal": "acquisito nel 2015 da Duravant (da Hanover Partners e Tuckerman Capital)",
+     "sito": null,
+     "firma": "non ha più un sito proprio: è un marchio di prodotto di nVenia, citato come 'Hamer' nel menu Equipment Brands di nvenia.com",
+     "u": [
+      "https://www.snackandbakery.com/articles/87976-duravant-acquires-hamer-llc",
+      "https://odysseyinvestment.com/Home/PressRelease/69",
+      "https://www.nvenia.com/"
+     ]
+    },
+    {
+     "nome": "Fischbein",
+     "cosa": "Macchine per cucire e saldare la chiusura dei sacchi.",
+     "per": "Agricoltura, mangimi, pet food, ingredienti, industria",
+     "sede": null,
+     "dal": "già società operativa Duravant prima del 2021; nel 2021 Fischbein International si unisce a Votech, e Fischbein Americas confluisce in nVenia",
+     "sito": null,
+     "firma": "marchio di prodotto senza sito proprio: fischbein.com reindirizza a votech.com; presente come brand sia in nVenia sia nel portafoglio Votech",
+     "u": [
+      "https://www.nvenia.com/",
+      "https://votech.com/",
+      "https://www.dutchnews.nl/businesswire/duravant-acquires-votech-european-based-bagging-automation-equipment-provider/"
+     ]
+    },
+    {
+     "nome": "Arpac",
+     "cosa": "Macchine di fine linea: fardellatrici e fasciatrici termoretraibili, formatrici di casse e vassoi, pallettizzatori, avvolgitori; anche integrazione di linee complete.",
+     "per": "Beni di consumo e prodotti industriali",
+     "sede": "Wood Dale (Illinois), Stati Uniti (dentro nVenia)",
+     "dal": "acquisito da Duravant nel novembre 2016",
+     "sito": null,
+     "firma": "arpac.com reindirizza a nvenia.com; resta come 'ARPAC Brand' (es. linea EXTREME) all'interno di nVenia",
+     "u": [
+      "https://www.snackandbakery.com/articles/89470-duravant-acquires-arpac",
+      "https://packagingeurope.com/duravant-acquires-arpac/",
+      "https://www.nvenia.com/"
+     ]
+    },
+    {
+     "nome": "Mespack",
+     "cosa": "Macchine per imballaggi flessibili: form-fill-seal orizzontali, stick pack, buste stand-up preformate e capsule solubili.",
+     "per": "Alimentare, bevande, cura persona, farmaceutico, pet food, cura casa",
+     "sede": "Santa Perpetua de Mogoda (Barcellona), Spagna",
+     "dal": "acquisito da Duravant nel giugno 2015",
+     "sito": "https://mespack.com/",
+     "firma": "logo Mespack proprio; footer con link 'Duravant Global' e frase su Duravant; sito costruito sul tema web comune Duravant",
+     "u": [
+      "https://mespack.com/",
+      "https://www.dairyreporter.com/Article/2015/06/26/Duravant-acquires-Mespack-in-Spain/",
+      "https://www.duravant.com/our-brands/"
+     ]
+    },
+    {
+     "nome": "Pattyn",
+     "cosa": "Automazione per imballaggio bag-in-box: formatura casse, inserimento sacchi, pesatura e riempimento, chiusura e pallettizzazione, anche linee chiavi in mano.",
+     "per": "Oli e grassi, panificazione, cioccolato, frutta e verdura, chimica e petrolchimica, frutta secca, burro, polveri e ingredienti, carne e pollame, pesce, tabacco",
+     "sede": "Bruges, Belgio",
+     "dal": "fondata nel 1952 da Jean Pattyn; acquisita da Duravant nel 2025 (annuncio 7 febbraio 2025)",
+     "sito": "https://www.pattyn.com/en",
+     "firma": "logo e sito Pattyn propri; Duravant citato solo in news/eventi ('Join Pattyn and Duravant')",
+     "u": [
+      "https://www.pattyn.com/en",
+      "https://www.provisioneronline.com/articles/118282-duravant-acquires-pattyn-group",
+      "https://www.duravant.com/our-brands/"
+     ]
+    },
+    {
+     "nome": "Wulftec",
+     "cosa": "Fasciatrici con film estensibile semi e completamente automatiche, reggiatrici e movimentazione pallet.",
+     "per": "Alimentare e prodotti freschi, lavorazione pollame, stampa, bobine e rotoli pesanti, coils metallici",
+     "sede": "Ayer's Cliff (Québec), Canada",
+     "dal": "fondata nel 1990; acquisita da Duravant nel dicembre 2018",
+     "sito": "https://www.wulftec.com/",
+     "firma": "logo Wulftec proprio; fascia 'The Duravant family of operating companies' e sezione Duravant Lifecycle Services sul sito",
+     "u": [
+      "https://www.wulftec.com/",
+      "https://en.wikipedia.org/wiki/Wulftec_International"
+     ]
+    },
+    {
+     "nome": "T-TEK",
+     "cosa": "Pallettizzatori, depallettizzatori, nastri e linee automatiche di fine linea su misura, più revisioni di macchine esistenti.",
+     "per": "Grandi produttori di alimenti confezionati, bevande e beni di consumo",
+     "sede": "Montgomery (Alabama), Stati Uniti",
+     "dal": "fondata nel 1996; acquisita da Duravant nell'agosto 2024",
+     "sito": "https://t-tek.com/",
+     "firma": "logo e sito T-TEK propri; Duravant compare solo nel video 'About T-TEK Duravant'",
+     "u": [
+      "https://t-tek.com/",
+      "https://packaginginsights.com/news/duravant-grows-food-processing-and-packaging-capacities-in-t-tek-material-handling-acquisition.html"
+     ]
+    },
+    {
+     "nome": "Marlen",
+     "cosa": "Macchine per la lavorazione degli alimenti: pompe, affettatrici, cubettatrici, griglie e sistemi di cottura termica.",
+     "per": "Carne, pollame e pesce, pet food, snack, frutta e verdura, prodotti vegetali, panificazione e dolciaria",
+     "sede": "Riverside (Missouri), Stati Uniti",
+     "dal": null,
+     "sito": "https://marlen.com/",
+     "firma": "'Marlen is a Duravant Company' nella pagina About; logo Marlen proprio con Duravant Lifecycle Services",
+     "u": [
+      "https://marlen.com/about/",
+      "https://marlen.com/",
+      "https://www.duravant.com/our-brands/"
+     ]
+    },
+    {
+     "nome": "Foodmate",
+     "cosa": "Macchine per la lavorazione del pollame: sezionamento, disossatura, pesatura e selezione con visione artificiale.",
+     "per": "Macelli e trasformatori di pollame",
+     "sede": "Numansdorp, Paesi Bassi (doppia sede con Ball Ground, Georgia, Stati Uniti)",
+     "dal": "acquisito da Duravant nel maggio 2021",
+     "sito": "https://www.foodmateglobal.com/",
+     "firma": "titolo del sito 'Foodmate | … | Duravant'; footer con elenco 'THE DURAVANT FAMILY'",
+     "u": [
+      "https://foodmateglobal.com/",
+      "https://www.dutchnews.nl/businesswire/duravant-acquires-foodmate/"
+     ]
+    },
+    {
+     "nome": "FMH",
+     "cosa": "Nastri trasportatori per carico e scarico camion (telescopici, flessibili a rulli) e sistemi di smistamento.",
+     "per": "Pacchi, distribuzione ed e-commerce, retail",
+     "sede": "Jonesboro (Arkansas), Stati Uniti",
+     "dal": "marchio FMH Conveyors nato nel 2015 dall'unione di Flexible Material Handling e Best Conveyors",
+     "sito": "https://www.fmhconveyors.com/",
+     "firma": "logo FMH proprio; fascia 'The Duravant family of operating companies'; si definisce 'part of the Duravant family of operating companies'",
+     "u": [
+      "https://fmhconveyors.com/",
+      "https://fmhconveyors.com/blog/the-story-of-fmh-conveyors/"
+     ]
+    },
+    {
+     "nome": "Votech",
+     "cosa": "Insacco automatico e semiautomatico (riempimento, cucitura, saldatura, incollaggio sacchi), pallettizzazione, incappucciamento e fasciatura pallet; riunisce i marchi Fischbein e Saxon.",
+     "per": "Polveri, pet food, mangimi, agricoltura, sementi, fertilizzanti",
+     "sede": "Reusel, Paesi Bassi",
+     "dal": "acquisito da Duravant nel febbraio 2021, unito a Fischbein International",
+     "sito": "https://www.votech.com/",
+     "firma": "logo Votech proprio; fascia 'The Duravant family of operating companies' sul sito",
+     "u": [
+      "https://votech.com/",
+      "https://www.dutchnews.nl/businesswire/duravant-acquires-votech-european-based-bagging-automation-equipment-provider/"
+     ]
+    },
+    {
+     "nome": "Pyramid",
+     "cosa": "Software e controlli per magazzini automatici: WES/WCS (NEXUS), sistemi pick-to-light (Lightning Pick) e integrazione.",
+     "per": "Centri di produzione, distribuzione e fulfillment",
+     "sede": null,
+     "dal": "ex Matthews Automation Solutions, acquisita da Duravant nel 2025 e rinominata Pyramid nel 2026",
+     "sito": "http://www.pyramidsoftware.com/",
+     "firma": "nuovo nome scelto da Duravant dopo l'acquisizione; logo Pyramid proprio sulla pagina brand Duravant",
+     "u": [
+      "https://www.duravant.com/our-brands/",
+      "https://www.controldesign.com/industry-news/news/55375226/duravant-renames-matthews-automation-solutions-company-pyramid"
+     ]
+    }
+   ]
+  },
+  "coesia": {
+   "nota": "Coesia è una holding che mantiene i marchi storici delle aziende acquisite (\"l'identità di ogni azienda rafforza il valore del Gruppo\"), ma li unifica sotto un'unica piattaforma web e grafica corporate comune.",
+   "marchi": [
+    {
+     "nome": "G.D",
+     "cosa": "Macchine ad alta tecnologia per fabbricare e confezionare sigarette.",
+     "per": "Tabacco",
+     "sede": "Bologna, Italia",
+     "dal": "fondata nel 1923 (produttore di moto), capostipite del gruppo",
+     "sito": "https://www.gidi.it",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.gidi.it"
+     ]
+    },
+    {
+     "nome": "ACMA",
+     "cosa": "Macchine per confezionare dolciumi, saponi, tè, caffè e prodotti liquidi.",
+     "per": "Dolciario, saponi, tè, caffè, liquidi",
+     "sede": "Bologna, Italia",
+     "dal": "acquisita nei primi anni 80",
+     "sito": "https://www.acma.it",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.acma.it"
+     ]
+    },
+    {
+     "nome": "AMACO",
+     "cosa": "Tecnologie di stampa in linea e servizi di supporto per dispositivi medici.",
+     "per": "Dispositivi medici",
+     "sede": "Lustenau, Austria",
+     "dal": "acquisita al 100% nel 2022 tramite HAPA",
+     "sito": "https://www.amaco-solutions.com/",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.amaco-solutions.com"
+     ]
+    },
+    {
+     "nome": "AMC",
+     "cosa": "Sistemi di trasporto (conveyor) modulari e personalizzabili per prodotti fino a 3.000 kg.",
+     "per": null,
+     "sede": "Davisburg, Michigan, USA",
+     "dal": "entrata nel gruppo nel 2024 tramite FlexLink",
+     "sito": "https://amcautomation.com",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.amcautomation.com"
+     ]
+    },
+    {
+     "nome": "Atlantic Zeiser",
+     "cosa": "Sistemi di stampa digitale near-line e in-line e di personalizzazione di carte.",
+     "per": "Imballaggi beni di consumo, carte (card personalization)",
+     "sede": "Emmingen-Liptingen, Germania",
+     "dal": "acquisita nel 2018",
+     "sito": "https://www.atlanticzeiser.com/",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.atlanticzeiser.com"
+     ]
+    },
+    {
+     "nome": "Cerulean",
+     "cosa": "Strumenti di controllo processo e misura, e macchine di confezionamento e collaudo per produttori di tubi.",
+     "per": "Tabacco, produttori di tubi",
+     "sede": "Milton Keynes, Regno Unito",
+     "dal": "acquisita nel 2017",
+     "sito": "http://www.cerulean.com/",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.cerulean.com"
+     ]
+    },
+    {
+     "nome": "CIMA",
+     "cosa": "Trasmissioni e ingranaggi ad alte prestazioni, fornitore di molte scuderie da corsa.",
+     "per": "Motorsport",
+     "sede": "Bologna, Italia",
+     "dal": "attiva dal 1942; acquisita nei primi anni 80",
+     "sito": "http://www.cimaingranaggi.it",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.cimaingranaggi.it"
+     ]
+    },
+    {
+     "nome": "Citus Kalix",
+     "cosa": "Riempitrici per rossetti, creme, fondotinta e deodoranti, macchine hot-filling, astucciatrici e alimentatori.",
+     "per": null,
+     "sede": "Courcouronnes, Francia",
+     "dal": "fondata in Francia nel 1928; Citus e Kalix acquisite nel 2001-2010, fuse nel 2012",
+     "sito": "http://www.citus-kalix.fr/en/home",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.citus-kalix.fr"
+     ]
+    },
+    {
+     "nome": "COMAS",
+     "cosa": "Macchine e linee per prodotti a base di nicotina tradizionali e di nuova generazione; si espande nel converting e negli elettrodi per accumulo di energia.",
+     "per": "Nicotina, accumulo di energia",
+     "sede": "Silea (Treviso), Italia",
+     "dal": "attiva dal 1971; acquisita nel 2018",
+     "sito": "http://www.comasitaly.com/",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.comasitaly.com"
+     ]
+    },
+    {
+     "nome": "Emmeci",
+     "cosa": "Macchine automatiche e confezioni per prodotti premium e di lusso.",
+     "per": "Beni premium e di lusso",
+     "sede": "Cerreto Guidi, Italia",
+     "dal": "acquisita nel 2016",
+     "sito": "https://www.emmeci.it",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.emmeci.it"
+     ]
+    },
+    {
+     "nome": "Errelle",
+     "cosa": "Macchine per riempire capsule/cup, avvolgere cartoni, astucciatrici e incassatrici; anche automazione e robotica industriale.",
+     "per": "Caffè, bevande, food, pet food, cura casa e persona",
+     "sede": "Bologna, Italia",
+     "dal": "fondata nel 1997; Coesia la presenta come collaborazione, anno ingresso non trovato",
+     "sito": "https://www.errelle.net/",
+     "firma": "Elencata tra le aziende e partner Coesia, ma il sito ha grafica propria e non usa il template Coesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.errelle.net"
+     ]
+    },
+    {
+     "nome": "FlexLink",
+     "cosa": "Sistemi di trasporto, movimentazione materiali, alimentatori e automazione chiavi in mano con controlli e robotica.",
+     "per": "Automazione di fabbrica",
+     "sede": "Göteborg, Svezia",
+     "dal": "acquisita nel 2011",
+     "sito": "http://www.flexlink.com",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.flexlink.com"
+     ]
+    },
+    {
+     "nome": "GDM",
+     "cosa": "Soluzioni di converting e confezionamento per prodotti igienici monouso.",
+     "per": "Igiene (pannolini, incontinenza, assorbenti)",
+     "sede": "Offanengo, Italia",
+     "dal": "acquisita nei primi anni 80",
+     "sito": "http://www.gdm-spa.com",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia; link \"Discover Coesia Group\"",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.gdm-spa.com"
+     ]
+    },
+    {
+     "nome": "HAPA",
+     "cosa": "Tecnologie di stampa on-demand conformi GMP e personalizzazione in fase finale.",
+     "per": "Life sciences / farmaceutico",
+     "sede": "vicino a Zurigo, Svizzera",
+     "dal": "acquisita nel 2010",
+     "sito": "http://www.hapa.ch",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.hapa.ch"
+     ]
+    },
+    {
+     "nome": "MGS",
+     "cosa": "Automazione per imballaggio secondario e movimentazione prodotti.",
+     "per": "Farmaceutico, life sciences, food, cura persona, beni industriali",
+     "sede": "Maple Grove, Minnesota, USA",
+     "dal": "acquisita nel 2017",
+     "sito": "http://www.mgsmachine.com/",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.mgsmachine.com"
+     ]
+    },
+    {
+     "nome": "Molins",
+     "cosa": "Macchine per la lavorazione secondaria del tabacco: produttrici e impacchettatrici di sigarette, movimentazione.",
+     "per": "Tabacco",
+     "sede": "Princes Risborough, Regno Unito",
+     "dal": "acquisita nel 2017",
+     "sito": "https://www.molins.com/",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.molins.com"
+     ]
+    },
+    {
+     "nome": "Norden",
+     "cosa": "Sistemi di riempimento tubetti ad alte prestazioni a ogni velocità.",
+     "per": "Cosmetica, farmaceutico, dentifrici, food",
+     "sede": "Kalmar, Svezia",
+     "dal": "primo tubetto riempito nel 1934; acquisita nel 2001-2010",
+     "sito": "http://www.nordenmachinery.com",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.nordenmachinery.com"
+     ]
+    },
+    {
+     "nome": "R.A Jones",
+     "cosa": "Macchine per imballaggio primario e secondario.",
+     "per": "Bevande, chimica, beni di consumo, lattiero-caseario, food, farmaceutico, industria",
+     "sede": "Covington, Kentucky, USA",
+     "dal": "acquisita nel 2012 come Oystar North America, poi rinominata R.A Jones",
+     "sito": "http://www.rajones.com",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.rajones.com"
+     ]
+    },
+    {
+     "nome": "Sasib",
+     "cosa": "Linee di produzione e confezionamento per l'industria del tabacco.",
+     "per": "Tabacco",
+     "sede": "Castel Maggiore, Italia",
+     "dal": "acquisita nel 2011",
+     "sito": "http://www.sasib.com",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.sasib.com"
+     ]
+    },
+    {
+     "nome": "System Ceramics",
+     "cosa": "Sistemi di lavorazione per l'industria delle piastrelle ceramiche.",
+     "per": "Ceramica (piastrelle)",
+     "sede": "Fiorano Modenese, Italia",
+     "dal": "acquisizione avviata nel 2019, completata nel 2021",
+     "sito": "https://www.systemceramics.com/en",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia; si presenta come \"a company of Coesia Group\"",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.systemceramics.com"
+     ]
+    },
+    {
+     "nome": "Volpak",
+     "cosa": "Linee di confezionamento orizzontale form-fill-seal (HFFS) per buste/pouch.",
+     "per": "Food, bevande, cura persona e casa",
+     "sede": "Barcellona, Spagna",
+     "dal": "attiva dal 1979; acquisita nei primi anni 80",
+     "sito": "http://www.volpak.com",
+     "firma": "Sito sul template web comune Coesia (\"coesia_corporate\"), con link al gruppo e area MyCoesia",
+     "u": [
+      "https://www.coesia.com/en/group/companies-and-partners",
+      "https://www.coesia.com/en/group/history",
+      "https://www.volpak.com"
+     ]
+    }
+   ]
+  },
+  "ima": {
+   "nota": "IMA riporta quasi tutti i marchi sotto il prefisso IMA (IMA Gima, IMA Corazza, IMA Petroncini, IMA Hassia, IMA Erca, IMA Teknoweb, IMA TMC, IMA Eurosicma) e li presenta come pagine 'brand' dentro imagroup.com; le aziende acquisite conservano la ragione sociale storica (es. Hassia Verpackungsmaschinen GmbH, Erca S.A.S., Petroncini Impianti S.p.A.) ma comunicano con il nome IMA davanti, mentre le grandi aree (IMA Active, IMA Life, IMA Safe, IMA Coffee, IMA Automation) sono divisioni nate dentro il gruppo.",
+   "marchi": [
+    {
+     "nome": "IMA Active",
+     "cosa": "Macchine per lavorare le forme solide farmaceutiche: granulazione, compressione, riempimento capsule, controllo peso, rivestimento, movimentazione e lavaggio.",
+     "per": "Industria farmaceutica (solid dose), anche prodotti altamente attivi (HAPI)",
+     "sede": "Bologna, Italia",
+     "dal": "business area creata nel 2008 con la nuova struttura organizzativa del gruppo",
+     "sito": "https://imagroup.com/brands/ima-active/",
+     "firma": "Prefisso IMA nel nome; divisione di IMA S.p.A. (IMA S.p.A. – Active Division)",
+     "u": [
+      "https://imagroup.com/brands/ima-active/",
+      "https://imagroup.com/corporate/mission-and-history/"
+     ]
+    },
+    {
+     "nome": "IMA Life",
+     "cosa": "Linee per il processo asettico: lavatrici, tunnel di depirogenazione, riempitrici di liquidi e polveri, isolatori, liofilizzatori, carico/scarico automatico, etichettatrici e tracciabilità.",
+     "per": "Industria farmaceutica (iniettabili, prodotti sterili)",
+     "sede": null,
+     "dal": "business area creata nel 2008 (IMA Life S.r.l.), lo stesso anno in cui IMA acquisì il business liofilizzatori di BOC Edwards",
+     "sito": "https://imagroup.com/brands/ima-life/",
+     "firma": "Prefisso IMA nel nome; area di business del gruppo con sei siti produttivi",
+     "u": [
+      "https://imagroup.com/brands/ima-life/",
+      "https://imagroup.com/corporate/mission-and-history/"
+     ]
+    },
+    {
+     "nome": "IMA Safe",
+     "cosa": "Linee complete di confezionamento primario e secondario: blister, astucciatrici, tubetti, stick pack, conteggio, supposte, monodose, tray packing.",
+     "per": "Farmaceutico, nutraceutico, cosmetico",
+     "sede": null,
+     "dal": "business area creata nel 2008; prima blisteratrice IMA nel 1976",
+     "sito": "https://imagroup.com/brands/ima-safe/",
+     "firma": "Prefisso IMA nel nome; area che raggruppa più marchi specializzati del gruppo",
+     "u": [
+      "https://imagroup.com/brands/ima-safe/",
+      "https://imagroup.com/corporate/mission-and-history/"
+     ]
+    },
+    {
+     "nome": "IMA Ilapak",
+     "cosa": "Macchine per imballaggio flessibile, in particolare flowpack orizzontali HFFS anche in atmosfera modificata, sia singole sia in linee complete.",
+     "per": "Alimentare fresco e surgelato, salviette umidificate, farmaceutico e medicale",
+     "sede": "Collina d'Oro (Lugano), Svizzera",
+     "dal": "fondata nel 1970; IMA entra nel 2013 (40%, poi 51%) e sale all'81% nel 2014",
+     "sito": "https://imagroup.com/brands/ilapak-international-sa/",
+     "firma": "Prefisso IMA (IMA Ilapak); società Ilapak International SA; comunicata anche sotto l'ombrello IMA FLEXSPHERE",
+     "u": [
+      "https://imagroup.com/brands/ilapak-international-sa/",
+      "https://www.slideshare.net/imacorporate/the-ima-group-march-2017"
+     ]
+    },
+    {
+     "nome": "IMA Automation",
+     "cosa": "Divisione per automazione industriale e linee di assemblaggio, organizzata in IMA MED-TECH (dispositivi medici), IMA EV-TECH (celle batteria e motori elettrici) e IMA Automation Systems (assemblaggio su misura).",
+     "per": "Medicale, e-mobility, tappi e chiusure, elettromeccanica, orologeria",
+     "sede": null,
+     "dal": "riorganizzata in 3 business unit dal 2024; nasce da acquisizioni come il medtech di Komax e ATOP (2016-2020)",
+     "sito": "https://imautomation.com/",
+     "firma": "Prefisso IMA nel nome; sito dedicato imautomation.com; business unit con nomi IMA MED-TECH / IMA EV-TECH",
+     "u": [
+      "https://imagroup.com/automation/",
+      "https://imagroup.com/corporate/mission-and-history/"
+     ]
+    },
+    {
+     "nome": "IMA Dairy & Food",
+     "cosa": "Polo del gruppo per macchine da imballaggio di latticini e alimenti, nato per riunire le aziende ex Oystar (Benhil, Erca, Hassia, Hamba, Gasti); oggi l'offerta è presentata come 'IMA for Dairy & Plant-Based Products'.",
+     "per": "Latticini, formaggi, burro, alternative vegetali, alimentare",
+     "sede": null,
+     "dal": "accordo del 15 dicembre 2014 con il gruppo Oystar, acquisizione completata nel 2015, quota portata al 100% nel 2016",
+     "sito": "https://imagroup.com/food/dairy-plant-based-products/",
+     "firma": "Prefisso IMA nel nome; ombrello per i marchi tedeschi e francesi ex Oystar",
+     "u": [
+      "https://www.dairyreporter.com/Article/2015/05/11/IMA-Group-acquires-OYSTAR-Group/",
+      "https://www.slideshare.net/imacorporate/the-ima-group-march-2017",
+      "https://imagroup.com/food/dairy-plant-based-products/"
+     ]
+    },
+    {
+     "nome": "IMA Coffee",
+     "cosa": "Macchine per il confezionamento del caffè: riempimento e sigillatura capsule, cialde morbide e rigide, astucciatrici, fino a linee chiavi in mano.",
+     "per": "Industria del caffè",
+     "sede": "Ozzano dell'Emilia (Bologna), Italia",
+     "dal": null,
+     "sito": "https://imagroup.com/brands/ima-coffee/",
+     "firma": "Prefisso IMA nel nome; divisione di IMA S.p.A. (IMA S.p.A. – Coffee Division)",
+     "u": [
+      "https://imagroup.com/brands/ima-coffee/"
+     ]
+    },
+    {
+     "nome": "GIMA",
+     "cosa": "Macchine per confezionamento primario e secondario: incarto, conteggio e dosaggio, astucciatrici orizzontali, sovraincarto, tray packing e top load.",
+     "per": "Cioccolato, snack e dolciario; farmaceutico, nutraceutico e personal care",
+     "sede": "Bologna, Italia",
+     "dal": "fondata nel 1977; IMA ne acquisisce la maggioranza nel 2010",
+     "sito": "https://imagroup.com/brands/ima-gima/",
+     "firma": "Prefisso IMA (IMA Gima); divisione di IMA S.p.A. (IMA S.p.A. – GIMA Division)",
+     "u": [
+      "https://imagroup.com/brands/ima-gima/",
+      "https://www.slideshare.net/imacorporate/the-ima-group-march-2017"
+     ]
+    },
+    {
+     "nome": "Corazza",
+     "cosa": "Linee di dosaggio, incarto e confezionamento per dadi da brodo (dalla preparazione all'imballo finale), formaggi fusi e freschi, burro e lievito.",
+     "per": "Alimentare: dadi da brodo, lattiero-caseario, lievito",
+     "sede": "Bologna, Italia",
+     "dal": "fondata nel 1954; IMA rileva la divisione 'Dairy & Convenience Food' di Sympak Corazza (accordo 2010, closing 2011)",
+     "sito": "https://imagroup.com/brands/ima-corazza/",
+     "firma": "Prefisso IMA (IMA Corazza); divisione di IMA S.p.A. (IMA S.p.A. – CORAZZA Division)",
+     "u": [
+      "https://imagroup.com/brands/ima-corazza/",
+      "https://www.slideshare.net/imacorporate/the-ima-group-march-2017"
+     ]
+    },
+    {
+     "nome": "Petroncini",
+     "cosa": "Tostatrici e impianti completi per il caffè: ricevimento del verde, movimentazione, tostatura, macinazione e degasaggio.",
+     "per": "Torrefazioni e industria del caffè",
+     "sede": "Sant'Agostino (Ferrara), Italia",
+     "dal": "origini nel 1919 (Officine Vittoria, Bologna); acquisita da IMA nel periodo 2016-2020",
+     "sito": "https://imagroup.com/brands/ima-petroncini/",
+     "firma": "Prefisso IMA (IMA Petroncini); società Petroncini Impianti S.p.A.",
+     "u": [
+      "https://imagroup.com/brands/ima-petroncini/",
+      "https://imagroup.com/corporate/mission-and-history/"
+     ]
+    },
+    {
+     "nome": "Hassia",
+     "cosa": "Macchine form-fill-seal anche asettiche e riempitrici ad alta velocità per vaschette, monoporzioni, stick pack e bustine; include il marchio storico IMA Hamba per bicchieri e bottiglie preformati.",
+     "per": "Latticini e prodotti liquidi o pastosi, anche con particelle",
+     "sede": "Ranstadt, Germania",
+     "dal": "oltre 70 anni di storia; acquisita da IMA dal gruppo Oystar (accordo 2014, closing 2015)",
+     "sito": "https://imagroup.com/brands/hassia-verpackungsmaschinen-gmbh/",
+     "firma": "Prefisso IMA (IMA Hassia); società Hassia Verpackungsmaschinen GmbH",
+     "u": [
+      "https://imagroup.com/brands/hassia-verpackungsmaschinen-gmbh/",
+      "https://imagroup.com/corporate/mission-and-history/"
+     ]
+    },
+    {
+     "nome": "Gasti",
+     "cosa": "Riempitrici e sigillatrici, soprattutto a moto continuo, per bicchieri e vaschette preformati in plastica, carta, alluminio e laminati, in diverse classi igieniche.",
+     "per": "Latticini e alternative vegetali, bevande e baby food, salse e dadi, creme spalmabili",
+     "sede": "Schwäbisch Hall, Germania",
+     "dal": "fondata nel 1900; acquisita da IMA dal gruppo Oystar (accordo 2014, closing 2015)",
+     "sito": "https://imagroup.com/brands/gasti-verpackungsmaschinen-gmbh/",
+     "firma": "Comunicata come brand IMA; società GASTI Verpackungsmaschinen GmbH",
+     "u": [
+      "https://imagroup.com/brands/gasti-verpackungsmaschinen-gmbh/",
+      "https://imagroup.com/corporate/mission-and-history/"
+     ]
+    },
+    {
+     "nome": "Erca",
+     "cosa": "Macchine per confezionare prodotti liquidi e pastosi in vasetti termoformati (FFS), con etichettatura in-mould wraparound; inventore della tecnologia FFS.",
+     "per": "Industria lattiero-casearia e prodotti pastosi/liquidi",
+     "sede": "Les Ulis, Francia",
+     "dal": "oltre 60 anni di storia; acquisita da IMA dal gruppo Oystar (accordo 2014, closing 2015)",
+     "sito": "https://imagroup.com/brands/erca-s-a-s/",
+     "firma": "Prefisso IMA (IMA Erca); società Erca S.A.S.",
+     "u": [
+      "https://imagroup.com/brands/erca-s-a-s/",
+      "https://imagroup.com/corporate/mission-and-history/"
+     ]
+    },
+    {
+     "nome": "Teknoweb",
+     "cosa": "Linee complete per produrre salviette umidificate e asciutte, prodotti assorbenti per l'igiene e dispositivi di protezione, dal converting alla pallettizzazione.",
+     "per": "Industria dei nontessuti (wipes, igiene assorbente)",
+     "sede": "Palazzo Pignano (Cremona), Italia",
+     "dal": "IMA acquisisce il 60% di Teknoweb Converting nel 2015",
+     "sito": "https://imagroup.com/brands/teknoweb-converting-s-r-l/",
+     "firma": "Prefisso IMA (IMA Teknoweb); società Teknoweb Converting S.r.l.",
+     "u": [
+      "https://imagroup.com/brands/teknoweb-converting-s-r-l/",
+      "https://www.innovationintextiles.com/industrial/ima-acquires-60-in-teknoweb-converting-to-strengthen-position-in-wet-wipes-sector"
+     ]
+    },
+    {
+     "nome": "TMC",
+     "cosa": "Macchine per confezionamento primario e secondario e fine linea di prodotti tissue (carta igienica, rotoli) e personal care.",
+     "per": "Tissue & nonwoven, personal care",
+     "sede": "Castel Guelfo (Bologna), Italia",
+     "dal": "fondata nel 1997; IMA ne acquisisce l'82,5% nel 2018",
+     "sito": "https://imagroup.com/brands/ima-tmc/",
+     "firma": "Prefisso IMA (IMA TMC); filiali IMA TMC North America, IMA TMC Do Brasil, IMA VTP",
+     "u": [
+      "https://imagroup.com/brands/ima-tmc/",
+      "https://old.ucima.it/uc-en/press-area/news/ima-acquires-825-stake-in-tmc/"
+     ]
+    },
+    {
+     "nome": "Eurosicma",
+     "cosa": "Flowpack orizzontali (HFFS) e linee automatiche di confezionamento, con sistemi di alimentazione e porzionatura e incartatrici X-Fold per biscotti.",
+     "per": "Dolciario e bakery: caramelle, gomme, cioccolato, biscotti, merendine, noodles",
+     "sede": "Vignate (Milano), Italia",
+     "dal": "fondata nel 1965; acquisita da IMA nel periodo 2016-2020",
+     "sito": "https://imagroup.com/brands/eurosicma/",
+     "firma": "Prefisso IMA (IMA Eurosicma); comunicata sotto l'ombrello IMA FLEXSPHERE",
+     "u": [
+      "https://imagroup.com/brands/eurosicma/",
+      "https://imagroup.com/corporate/mission-and-history/"
+     ]
+    }
+   ]
+  },
+  "marchesini": {
+   "nota": "Marchesini raccoglie le società cosmetiche nella 'Marchesini Group Beauty' (divisione aperta nel 2021): ogni azienda mantiene nome, sede e sito propri, ma Axomatic, Cosmatic e Dumek usano lo stesso modello di sito con link alle news Marchesini, Rejves usa un logo combinato Marchesini Group + Rejves, e tutte hanno una scheda nella sezione Beauty Divisions del sito Marchesini.",
+   "marchi": [
+    {
+     "nome": "Marchesini Group Beauty",
+     "cosa": "Divisione cosmetica di Marchesini: macchine e linee per processo, riempimento e confezionamento di prodotti cosmetici (turboemulsori, riempitrici, astucciatrici, ecc.), unendo le macchine del gruppo e quelle delle società controllate.",
+     "per": "Industria cosmetica e make-up",
+     "sede": "Pianoro (Bologna), Italia",
+     "dal": "aperta nel 2021 insieme all'acquisizione di Cosmatic",
+     "sito": "https://www.marchesini.com/en/industry/beauty",
+     "firma": "è la divisione stessa, sotto il marchio Marchesini Group",
+     "u": [
+      "https://www.marchesini.com/en/industry/beauty",
+      "https://beautymatter.com/articles/the-marchesini-group-acquires-cosmatic"
+     ]
+    },
+    {
+     "nome": "Axomatic",
+     "cosa": "Turboemulsori, mescolatori sottovuoto, fusori, intubettatrici, dosatrici volumetriche e riempitrici-tappatrici.",
+     "per": "Cosmetica, make-up, healthcare",
+     "sede": "Settimo Milanese (Milano), Italia",
+     "dal": "entrata nel Marchesini Group nel 2019",
+     "sito": "https://www.axomatic.com/",
+     "firma": "logo e sito propri con lo stesso modello dei siti Beauty del gruppo e link alle news Marchesini",
+     "u": [
+      "https://www.axomatic.com/it",
+      "https://beauty.marchesini.com/en/about-us/axomatic"
+     ]
+    },
+    {
+     "nome": "Cosmatic",
+     "cosa": "Macchine per colare e confezionare rossetti, lip balm, matite e polveri compatte.",
+     "per": "Make-up (rossetti, lip balm, matite, polveri)",
+     "sede": "Ornago (Monza e Brianza), Italia",
+     "dal": "fondata nel 2005; acquisita da Marchesini Group nel febbraio 2021",
+     "sito": "https://www.cosmatic.it/",
+     "firma": "logo e sito propri con lo stesso modello dei siti Beauty del gruppo e link alle news Marchesini Beauty",
+     "u": [
+      "https://www.cosmatic.it/it",
+      "https://beauty.marchesini.com/en/about-us/cosmatic",
+      "https://beautymatter.com/articles/the-marchesini-group-acquires-cosmatic"
+     ]
+    },
+    {
+     "nome": "Dumek",
+     "cosa": "Turboemulsori e fusori per la produzione di creme ed emulsioni, da laboratorio a scala industriale.",
+     "per": "Cosmetica e farmaceutica",
+     "sede": "Pianoro (Bologna), Italia",
+     "dal": "nata nel 1979; parte della divisione beauty del gruppo dal 2017",
+     "sito": "https://www.dumek.it/",
+     "firma": "sito proprio ma footer 'Marchesini Group S.p.A. | Stabilimento Produttivo Dumek': è uno stabilimento Marchesini",
+     "u": [
+      "https://www.dumek.it/it",
+      "https://www.marchesini.com/en/corporate/the-group/production-plants/dumek",
+      "https://beauty.marchesini.com/en/about-us/dumek"
+     ]
+    },
+    {
+     "nome": "Rejves Machinery",
+     "cosa": "Riempitrici, tappatrici e monoblocchi per liquidi.",
+     "per": "Alimentare e bevande, cura casa e persona, farmaceutico e cosmetico, chimico e industriale",
+     "sede": "Marmirolo (Mantova), Italia",
+     "dal": "fondata nel 2002; acquisita da Marchesini Group nel dicembre 2022",
+     "sito": "https://www.rejves.com/",
+     "firma": "sito proprio con logo combinato 'Marchesini Group / Rejves'",
+     "u": [
+      "https://www.rejves.com/",
+      "https://www.marchesini.com/sites/default/files/press-releases/2022/Marchesini%20Group%20acquires%20Mantua-based%20company%20Rejves%20Machinery.pdf"
+     ]
+    },
+    {
+     "nome": "Vibrotech",
+     "cosa": "Sistemi di alimentazione, selezione e orientamento di componenti (tappi, flaconi, ecc.) per linee automatiche.",
+     "per": "Farmaceutico sterile, farmaceutico, cosmetico, alimentare",
+     "sede": "Bientina (Pisa), Italia",
+     "dal": "fondata nel 2005; acquisizione parziale da Marchesini Group nel 2017, oggi parte di Marchesini Group Beauty",
+     "sito": "https://www.vibrotech.it/",
+     "firma": "logo e sito propri, senza riferimenti a Marchesini in home page",
+     "u": [
+      "https://www.vibrotech.it/",
+      "https://beauty.marchesini.com/en/about-us/vibrotech"
+     ]
+    },
+    {
+     "nome": "V2 engineering",
+     "cosa": "Astucciatrici orizzontali e verticali, formatrici/chiuditrici, tray packer, incartonatrici, cellofanatrici e fardellatrici.",
+     "per": "Farmaceutico, alimentare, cosmetico, chimico, tissue",
+     "sede": "Zola Predosa (Bologna), Italia",
+     "dal": "fondata nei primi anni '90; entrata nel Marchesini Group nel 2019",
+     "sito": "https://www.v2engineering.com/",
+     "firma": "logo e sito propri, senza riferimenti a Marchesini in home page",
+     "u": [
+      "https://www.v2engineering.com/it/",
+      "https://beauty.marchesini.com/en/about-us/v2-engineering"
+     ]
+    }
+   ]
+  },
+  "umbra": {
+   "nota": null,
+   "marchi": [
+    {
+     "nome": "Umbra Packaging",
+     "cosa": "Impianti di confezionamento per prodotti sfusi, in polvere e granulari: insaccatrici, riempimento big bag, pallettizzatori e avvolgitori.",
+     "per": "farmaceutico, chimico, alimentare, pet food, zootecnia, fertilizzanti, premix, minerario, cereali, edilizia, lettiere",
+     "sede": "Petrignano (PG), Italia",
+     "dal": null,
+     "sito": "https://www.umbrapackaging.it/",
+     "firma": null,
+     "u": [
+      "https://www.umbrapackaging.it/"
+     ]
+    }
+   ]
+  },
+  "haver": {
+   "nota": "Haver & Boecker presenta le società come marchi tecnologici del gruppo con siti propri e firma esplicita ('A HAVER & BOECKER COMPANY/BRAND'); in alcuni casi il nome stesso è ibrido (Haver & Boecker Niagara) o il marchio vive dentro il sito Haver & Boecker (W.S. Tyler).",
+   "marchi": [
+    {
+     "nome": "Feige Filling",
+     "cosa": "Macchine di riempimento per prodotti liquidi e pastosi in fusti, IBC, secchi e taniche, da manuali a completamente automatiche.",
+     "per": "Chimico/petrolchimico, alimentare, materiali da costruzione (vernici)",
+     "sede": "Bad Oldesloe, Germania",
+     "dal": null,
+     "sito": "https://www.feige.com",
+     "firma": "'FEIGE FILLING | A HAVER & BOECKER COMPANY'",
+     "u": [
+      "https://www.feige.com/en/",
+      "https://www.feige.com/en/company/haver-boecker-worldwide/"
+     ]
+    },
+    {
+     "nome": "IBAU Hamburg",
+     "cosa": "Ingegneria e impianti per polveri sfuse: silos, trasporto pneumatico, miscelazione, terminal di carico/scarico, automazione.",
+     "per": "Cemento, minerali e fertilizzanti minerali, calce, gesso, malte secche",
+     "sede": "Amburgo, Germania",
+     "dal": "fondata nel 1975",
+     "sito": "https://www.ibauhamburg.com",
+     "firma": "'A Haver & Boecker Brand', logo Haver & Boecker tra i marchi del gruppo",
+     "u": [
+      "https://www.ibauhamburg.com/en/"
+     ]
+    },
+    {
+     "nome": "W.S. Tyler",
+     "cosa": "Strumenti per analisi granulometrica (setacci di prova, vagliatori, analizzatori) e tele metalliche/filtri.",
+     "per": null,
+     "sede": "Mentor, Stati Uniti",
+     "dal": null,
+     "sito": "https://oh.haverboecker.com/",
+     "firma": "marchio prodotto dentro il sito 'Haver & Boecker Wire Weaving' (wstyler.com reindirizza lì)",
+     "u": [
+      "https://oh.haverboecker.com/",
+      "https://www.feige.com/en/company/haver-boecker-worldwide/"
+     ]
+    },
+    {
+     "nome": "Haver Niagara",
+     "cosa": "Vagli vibranti, dischi di pellettizzazione SCARABAEUS, impianti, reti di vagliatura e servizi.",
+     "per": "Miniere, aggregati e minerali industriali, cemento ed edilizia, fertilizzanti e sale, riciclo",
+     "sede": null,
+     "dal": null,
+     "sito": "https://haverniagara.com",
+     "firma": "nome combinato 'Haver & Boecker Niagara'",
+     "u": [
+      "https://haverniagara.com/en/"
+     ]
+    },
+    {
+     "nome": "Behn + Bates",
+     "cosa": "Sistemi di insacco e pallettizzazione: insaccatrici per sacchi a valvola, FFS, big bag e bocca aperta, più fasciatura e servizi.",
+     "per": "Industria alimentare",
+     "sede": "Münster, Germania",
+     "dal": null,
+     "sito": "https://www.behnbates.com",
+     "firma": "'A HAVER & BOECKER BRAND', 'the food brand of HAVER & BOECKER'",
+     "u": [
+      "https://www.behnbates.com/en/"
+     ]
+    }
+   ]
+  },
+  "technipes": {
+   "nota": null,
+   "marchi": [
+    {
+     "nome": "Technipes",
+     "cosa": "Pesatrici, insaccatrici per sacchi a valvola e a bocca aperta, confezionatrici a bobina, impianti per big bag, pallettizzatori e linee di trasporto.",
+     "per": null,
+     "sede": "Santarcangelo di Romagna (RN), Italia",
+     "dal": "fondata nel 1988",
+     "sito": "https://www.technipes.com/",
+     "firma": null,
+     "u": [
+      "https://www.technipes.com/"
+     ]
+    }
+   ]
+  }
+ }
+}

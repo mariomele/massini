@@ -1,0 +1,611 @@
+{
+ "at": "2026-11-26",
+ "s": "dic",
+ "u": "https://docs.dataforseo.com/v3/ai_optimization/llm_mentions/search_mentions/live/",
+ "n": "«Massini» da solo trova 11 risposte, tutte sul drammaturgo Stefano Massini: nessuna parla dell'azienda. «MIAL» e «Massini Industries» su ChatGPT danno 19 e 4 risposte, quasi tutte omonimi (Dion Mial, aeroporto di Mumbai MIAL, Maria Massini): resta 1 risposta vera. Su ChatGPT «MF Tecno» dà 1 risultato, falso. Su Google Stati Uniti è stato cercato solo MF TECNO.",
+ "p": [
+  [
+   "git",
+   "Google AI Overview",
+   "Italia, italiano"
+  ],
+  [
+   "gus",
+   "Google AI Overview",
+   "Stati Uniti, inglese"
+  ],
+  [
+   "c",
+   "ChatGPT",
+   "Stati Uniti, inglese"
+  ]
+ ],
+ "b": [
+  {
+   "nome": "Massini Industries",
+   "git": [
+    [
+     "mial",
+     1000
+    ],
+    [
+     "massini industries",
+     480
+    ],
+    [
+     "mf tecno",
+     210
+    ]
+   ],
+   "c": [
+    [
+     "what types of kibble equipment are available?",
+     35
+    ]
+   ]
+  },
+  {
+   "nome": "MF TECNO",
+   "git": [
+    [
+     "massini industries",
+     480
+    ],
+    [
+     "mf tecno",
+     210
+    ],
+    [
+     "palletizer",
+     210
+    ]
+   ],
+   "gus": [
+    [
+     "paletizador",
+     50
+    ],
+    [
+     "paddle conveyor belt",
+     50
+    ],
+    [
+     "包装机 (macchina confezionatrice, cinese)",
+     null
+    ]
+   ],
+   "c": []
+  },
+  {
+   "nome": "MIAL",
+   "git": [
+    [
+     "mial",
+     1000
+    ],
+    [
+     "massini industries",
+     480
+    ]
+   ],
+   "c": [
+    [
+     "what types of kibble equipment are available?",
+     35
+    ]
+   ]
+  }
+ ],
+ "cit": [
+  {
+   "d": "mftecno.com",
+   "q": [
+    [
+     "flow pack",
+     880,
+     0
+    ],
+    [
+     "fardellatrice",
+     260,
+     0
+    ],
+    [
+     "mf tecno",
+     210,
+     1
+    ],
+    [
+     "palletizer",
+     210,
+     1
+    ],
+    [
+     "pallettizzatori",
+     170,
+     0
+    ],
+    [
+     "confezionatrice in atm",
+     140,
+     0
+    ],
+    [
+     "flowpack packaging",
+     110,
+     0
+    ],
+    [
+     "macchina atm",
+     110,
+     0
+    ]
+   ]
+  },
+  {
+   "d": "mialtecno.com",
+   "q": [
+    [
+     "mial",
+     1000,
+     1
+    ]
+   ]
+  },
+  {
+   "d": "massiniindustries.com",
+   "q": [
+    [
+     "massini industries",
+     480,
+     1
+    ]
+   ]
+  }
+ ],
+ "costo": "13 chiamate, circa 1,3 $",
+ "ans": {
+  "g2380|mial": {
+   "a": "**MIAL** è un marchio italiano del gruppo **Massini Industries** specializzato nella progettazione e realizzazione di impianti industriali e sistemi di trasporto per materiali sfusi.\n\n### Attività principali\n\n- **Impianti per mangimi e pet food:** Progettazione, costruzione e installazione di impianti completi per pet food, fish food e mangimi zootecnici (stoccaggio, macinazione, dosaggio, miscelazione e lavorazione).\n- **Sistemi di trasporto:** Movimentazione di materiali sfusi come mangimi, prodotti alimentari, pellet e granuli plastici.\n- **Assistenza:** Supporto dalla progettazione iniziale all'assistenza post-installazione.\n\nPuoi consultare il sito ufficiale di MIAL o seguire gli aggiornamenti su Instagram.\n\n*(Nota: in Italia esiste anche Mial Recycling , realtà attiva nel settore del riciclaggio e dei servizi ambientali.)* Se cercavi altro con il nome **MIAL** o vuoi approfondire un **settore specifico** (come impianti per pet food, sistemi di trasporto o servizi di riciclaggio), dimmi pure come posso aiutarti.",
+   "src": [
+    [
+     "www.mialtecno.com",
+     "https://www.mialtecno.com/"
+    ],
+    [
+     "www.mial-recycling.it",
+     "https://www.mial-recycling.it/it"
+    ],
+    [
+     "www.agriexpo.online",
+     "https://www.agriexpo.online/it/soc/mial-massini-industries-srl-172146.html"
+    ],
+    [
+     "it.kompass.com",
+     "https://it.kompass.com/c/mial-f-lli-massini-s-r-l/it9168981/"
+    ],
+    [
+     "www.instagram.com",
+     "https://www.instagram.com/mialmassini/"
+    ],
+    [
+     "it.linkedin.com",
+     "https://it.linkedin.com/company/mial-massini"
+    ]
+   ]
+  },
+  "g2380|massini industries": {
+   "a": "**Massini Industries S.r.l.** è un gruppo italiano con sede ad Assisi (in provincia di Perugia), specializzato nella progettazione, realizzazione e installazione di impianti industriali e di confezionamento \"chiavi in mano\".\n\n### Informazioni principali\n\n- **Sede legale e operativa:** Via Porziuncola 28, 06081 Assisi (PG), Italia\n- **Partita IVA / CF:** 00470880543\n- **Brand e divisioni:** \n\t- **MIAL:** oltre 50 anni di esperienza nello sviluppo di sistemi di trasporto di materiali sfusi e impianti per la produzione di mangimi e pet food.\n\t- **MF TECNO:** leader da oltre 20 anni nella produzione di macchine confezionatrici e automazione di fine linea.\n- **Presenza internazionale:** Sedi in Brasile e negli Stati Uniti, oltre a una rete globale di agenti con impianti installati in più di 70 Paesi.\n- **Dati economici recenti:** Fatturato di circa 22 milioni di euro nel 2025 (in crescita rispetto ai 17,7 milioni del 2024) con circa 159 dipendenti.\n\nPuoi esplorare le soluzioni tecnologiche direttamente sul sito ufficiale di Massini Industries.Vuoi conoscere maggiori dettagli sui **settori industriali serviti** o sulle **soluzioni di automazione** offerte da MIAL e MF Tecno?",
+   "src": [
+    [
+     "www.massiniindustries.com",
+     "https://www.massiniindustries.com/it/"
+    ],
+    [
+     "www.ufficiocamerale.it",
+     "https://www.ufficiocamerale.it/2752/mial-flli-massini-srl"
+    ],
+    [
+     "www.google.com",
+     "https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMXliNGpud3RwGAo"
+    ],
+    [
+     "www.ucima.it",
+     "http://www.ucima.it/aziende/scheda/3993/"
+    ],
+    [
+     "www.reportaziende.it",
+     "https://www.reportaziende.it/mial_flli_massini_srl_pg_00470880543"
+    ]
+   ]
+  },
+  "g2380|mf tecno": {
+   "a": "**MF TECNO**  [Inizio del testo evidenziato] è un marchio del gruppo **Massini Industries** specializzato nella progettazione, produzione e installazione di macchinari e impianti completi per il **packaging industriale** di prodotti sfusi [Fine del testo evidenziato] . Ha sede in Umbria (Bastia Umbra, PG) e gestisce internamente tutte le fasi di realizzazione e assistenza tecnica.\n\n### Principali soluzioni e impianti\n\n- **Trasporto e dosaggio:** sistemi di movimentazione e pesatura per prodotti granulari, polveri e sfusi.\n- **Insaccatrici e confezionatrici:** macchine per sacchi a bocca aperta (es. serie IABA), confezionatrici verticali (VFFS) e tubolari (es. MF 50).\n- **Fine linea:** pallettizzatori, cartonatrici/incassatrici e avvolgipallet.\n\nPuoi consultare il catalogo completo e i dettagli tecnici sul sito ufficiale di MF TECNO , sfogliare le schede dei macchinari su DirectIndustry o seguire gli aggiornamenti sui canali MF TECNO Packaging Systems.",
+   "src": [
+    [
+     "www.mftecno.com",
+     "https://www.mftecno.com/"
+    ],
+    [
+     "it.linkedin.com",
+     "https://it.linkedin.com/company/mf-tecno"
+    ],
+    [
+     "www.youtube.com",
+     "https://www.youtube.com/user/MFtecnoPackaging"
+    ],
+    [
+     "www.ufficiocamerale.it",
+     "https://www.ufficiocamerale.it/4257/mf-tecno-srl"
+    ],
+    [
+     "www.poolindustriale.it",
+     "https://www.poolindustriale.it/aziende-leader/mftecno/"
+    ],
+    [
+     "www.directindustry.it",
+     "https://www.directindustry.it/prod/mf-tecno-massini-industries-srl-96489.html"
+    ],
+    [
+     "x.com",
+     "https://x.com/MF_TECNO_Italy"
+    ],
+    [
+     "plcincloud.it",
+     "https://plcincloud.it/fornitori/mf-tecno"
+    ]
+   ]
+  },
+  "g2380|palletizer": {
+   "a": "Un **palletizzatore** (o pallettizzatore) è una  [Inizio del testo evidenziato] macchina industriale automatica o semi-automatica che dispone prodotti, scatole, sacchi o fardelli su un pallet in modo ordinato, stabile e ripetibile per lo stoccaggio e la spedizione [Fine del testo evidenziato] .\n\n### Tipologie principali\n\n- **A strati (layered):** forma un intero strato di prodotti e lo deposita sul pallet in un'unica operazione. È ideale per alte velocità e produzioni uniformi. Esempi come il modello Dynamic di Robopac raggiungono fino a 300 strati/ora.\n- **Antropomorfi / robotizzati:** usano un braccio articolato con pinze, ventose o sistemi a depressione per prelevare e posizionare i colli in sequenza. Offrono elevata flessibilità per formati diversi e spazi ridotti, come illustrato nelle gamme TMG Impianti.\n- **Cartesiani / a portale:** movimentano i carichi lungo assi lineari (X, Y, Z) con alta precisione e capacità di carico, adatti anche a sacchi o colli pesanti.\n- **Cobots (robot collaborativi):** soluzioni compatte e spesso \"plug & play\", pensate per PMI, cambi formato frequenti e linee a velocità contenuta.\n\n### Vantaggi principali\n\n- **Sicurezza:** riduce la movimentazione manuale dei carichi pesanti e i rischi di infortunio per gli operatori.\n- **Produttività e qualità:** accelera il fine linea e crea bancali più stabili e compatti per il trasporto.\n- **Riduzione costi operativi:** diminuisce i costi legati alla manodopera manuale e ottimizza l'uso degli spazi logistici.\n\nPer approfondimenti tecnici e comparativi sulle architetture di macchina, puoi consultare la guida di MF TECNO o le schede per sacchi e scatole di Ehcolo.Se vuoi restringere la scelta, indicami:\n\n- **Tipo di prodotto** (scatole, sacchi, fardelli, fusti) e **peso indicativo** \n- **Velocità richiesta** (pezzi o strati al minuto/ora)\n- **Spazio disponibile** a fine linea\n\nPosso aiutarti a individuare la **tipologia di palletizzatore** più adatta al tuo caso.",
+   "src": [
+    [
+     "www.tmgimpianti.com",
+     "https://www.tmgimpianti.com/en/categories-products/palletizer/"
+    ],
+    [
+     "www.mftecno.com",
+     "https://www.mftecno.com/en/case-history/palletizer-the-complete-guide/"
+    ],
+    [
+     "www.youtube.com",
+     "https://www.youtube.com/watch?v=qtRTt20dgKw&t=25"
+    ],
+    [
+     "europackitaly.com",
+     "https://europackitaly.com/news/cose-un-pallettizzatore-robot/"
+    ],
+    [
+     "ehcolo.com",
+     "https://ehcolo.com/en/palletizing-machine/"
+    ],
+    [
+     "www.robopac.com",
+     "https://www.robopac.com/en/dynamic-p282"
+    ],
+    [
+     "www.youtube.com",
+     "https://www.youtube.com/shorts/pyQTdztEKEo"
+    ],
+    [
+     "www.siscodata.com",
+     "https://www.siscodata.com/it/palletizer"
+    ]
+   ]
+  },
+  "g2380|flow pack": {
+   "a": "Il **flow-pack** (o flowpack) è una tecnologia di confezionamento automatizzata che utilizza un film plastico flessibile per avvolgere i prodotti in modo ermetico , creando il classico imballo \"a cuscino\".\n\n### Come funziona\n\n- **Pellicola da bobina:** Un foglio di materiale plastico (film) viene svolto e fatto scorrere intorno al prodotto.\n- **Saldatura longitudinale:** Un saldatore unisce i due lembi inferiori o superiori della pellicola.\n- **Saldature trasversali e taglio:** Due barre saldano e tagliano contemporaneamente la fine di una confezione e l'inizio di quella successiva, sigillando il contenuto.\n\n### Tipologie di macchine\n\n- **Orizzontali:** Le più diffuse, in cui il prodotto viaggia su un nastro orizzontale (ideali per prodotti solidi, merende, barrette, pane, pizza e articoli industriali).\n- **Verticali:** Utilizzate per far cadere e confezionare prodotti granulari (riso, pasta), polveri (farina, zucchero) o liquidi (come i brick).\n\n### Ambiti di utilizzo\n\n- **Settore alimentare:** Dolciumi, biscotti, snack, frutta secca, carne, formaggi e prodotti da forno.\n- **Settore farmaceutico e cosmetico:** Maschere per il viso, prodotti monouso e oggettistica medicale.\n- **Settore industriale:** Componenti meccaniche, minuteria ed elettronica.\n\nPuoi approfondire la definizione enciclopedica su Wikipedia - Flowpack o scoprire di più sui vantaggi operativi tramite la Guida al Confezionamento Flow Pack.Guarda un esempio di funzionamento di una confezionatrice orizzontale flowpack all'opera:\n\n1:27\n Confezionatrice flowpack per alimenti MN-FL 400 - www.fer-plast.com 2 anni fa\nYouTube · Ferplast\n\nStai cercando informazioni per **scegliere un macchinario** specifico o ti serve aiuto con il **tipo di film plastico** adatto a un prodotto?",
+   "src": [
+    [
+     "it.wikipedia.org",
+     "https://it.wikipedia.org/wiki/Flowpack"
+    ],
+    [
+     "www.chrimax.it",
+     "https://www.chrimax.it/it/blog/post/confezionamento-flow-pack-cos-e-e-perche-devi-sceglierlo-per-i-tuoi-prodotti"
+    ],
+    [
+     "www.ipstech.it",
+     "https://www.ipstech.it/categoria-prodotto/flowpack/"
+    ],
+    [
+     "www.dmpack.it",
+     "https://www.dmpack.it/categorie-macchinari/flowpack/"
+    ],
+    [
+     "www.celvil.it",
+     "https://www.celvil.it/bobine-flow-pack/flow-pack/"
+    ],
+    [
+     "www.mftecno.com",
+     "https://www.mftecno.com/it/news/flow-pack-la-guida-completa/"
+    ]
+   ]
+  },
+  "g2380|fardellatrice": {
+   "a": "Una fardellatrice è una macchina confezionatrice utilizzata per raggruppare più prodotti (come bottiglie, barattoli, lattine) e avvolgerli insieme in un imballo di film termoretraibile.Il processo di termoretrazione restringe la pellicola attorno ai prodotti, creando un fardello compatto e sicuro, che facilita lo stoccaggio e il trasporto.Le fardellatrici sono macchine industriali molto versatili, utilizzate in vari settori per il packaging di prodotti singoli o multipack.\n\nCome Funziona\n\n1. **Alimentazione dei Prodotti**:I prodotti da imballare vengono posizionati su un nastro trasportatore.\n2. **Avvolgimento e Saldatura**:Una barra saldante avvolge il film termoretraibile attorno al gruppo di prodotti, tagliando e sigillando la pellicola per formare una busta.\n3. **Termoretrazione**:Il fardello viene poi introdotto in un tunnel di termoretrazione dove il calore fa restringere la pellicola, aderendo saldamente ai prodotti.\n\nCaratteristiche e Vantaggi\n\n- **Termoretrazione**:Il film si restringe con il calore per creare un imballo stabile e protettivo.\n- **Versatilità**:Adatta per confezionare prodotti di forma diversa e in vari formati, come bottiglie, barattoli, scatole.\n- **Protezione e Igiene**:L'imballo offre una buona protezione contro agenti esterni e garantisce la stabilità dei beni.\n- **Efficienza**:Le fardellatrici possono essere automatiche o semiautomatiche, automatizzando il processo e riducendo i costi di manodopera.\n- **Risparmio di Spazio**:Il confezionamento dei prodotti in fardelli rende più efficiente lo stoccaggio e la logistica.",
+   "src": [
+    [
+     "www.minipack-torre.it",
+     "https://www.minipack-torre.it/it/macchine-confezionatrici/fardellatrici#:~:text=Fardellatrici%20con%20film%20termoretraibile%20per,tipo%2C%20sia%20singoli%20che%20multipli."
+    ],
+    [
+     "www.minipack-torre.it",
+     "https://www.minipack-torre.it/it/blog/fardellatrice-utilizzi-e-consigli-di-acquisto#:~:text=La%20fardellatrice%20%C3%A8%20la%20confezionatrice,fardellatrice%20sia%20una%20risorsa%20indispensabile."
+    ],
+    [
+     "www.isg-pack.com",
+     "https://www.isg-pack.com/prodotto/fardellatrice-automatica-fa800as/#:~:text=Come%20funziona%20la%20fardellatrice?,ppm%20(Pacchi%20per%20minuto)."
+    ],
+    [
+     "www.microlinesrl.it",
+     "https://www.microlinesrl.it/it/13/fardellatrice-automatica-per-rotoli-ml1500/19/fardellatrice-automatica-rotoli-ml1500#:~:text=Le%20confezioni%20vengono%20poi%20divise%20transitando%20nella,plastico%20si%20restringe%20e%20aderisce%20il%20prodotto."
+    ],
+    [
+     "www.mftecno.com",
+     "https://www.mftecno.com/it/news/fardellatrice-automatica/#:~:text=Tecno%20Packaging%20systems-,Vantaggi%20della%20Fardellatrice%20automatica,sensibilmente%20il%20costo%20della%20manodopera."
+    ],
+    [
+     "www.exapro.it",
+     "https://www.exapro.it/confezionamento-packaging-fardellatrici-c192/#:~:text=Fardellatrici%20a%20reticolo%20Le%20fardellatrici%20a%20retrazione,prodotti%2C%20creando%20un%20fardello%20stretto%20e%20sicuro."
+    ],
+    [
+     "www.minipack-torre.it",
+     "https://www.minipack-torre.it/it/macchine-confezionatrici/fardellatrici/fardellatrici-automatiche#:~:text=Le%20fardellatrici%20automatiche%20minipack%C2%AE,di%20avvolgimento%20automatico%20delle%20bobine."
+    ],
+    [
+     "www.dmpack.it",
+     "https://www.dmpack.it/categorie-macchinari/fardellatrici/#:~:text=Fardellatrici%20industriali%20robuste%20per%20confezionare,costruite%20con%20componenti%20certificati%20ISO."
+    ]
+   ]
+  },
+  "g2380|pallettizzatori": {
+   "a": "Un pallettizzatore è un macchinario industriale che serve a disporre e impilare in modo ordinato scatole, sacchi o prodotti su un pallet per lo stoccaggio e il trasporto. \n\n### Come funziona\n\n- **Arrivo colli:** I prodotti arrivano dalla linea di produzione tramite nastri trasportatori.\n- **Composizione:** Un sistema meccanico o un braccio robotico prende i colli e li posiziona seguendo uno schema predefinito.\n- **Formazione strati:** I prodotti vengono disposti strato per strato fino a completare il bancale. \n\n### Tipologie principali\n\n- **Robotizzati / Antropomorfi:** Usano bracci robotici flessibili adatti a vari tipi di prese e layout.\n- **A strato / Tradizionali:** Ideali per linee ad alta velocità, compattano interi strati di prodotto prima di depositarli.\n- **Semiautomatici:** Richiedono l'intervento umano per alcune fasi di posizionamento o movimentazione. \n\n### Vantaggi dell'automazione\n\n- **Efficienza:** Aumenta la velocità di fine linea e riduce i tempi morti.\n- **Sicurezza:** Evita sforzi fisici ripetitivi e diminuisce il rischio di infortuni per gli operatori.\n- **Stabilità:** Garantisce bancali stabili, uniformi e sicuri per il trasporto. \n\nPuoi approfondire le diverse configurazioni e soluzioni sul mercato visitando il portale DirectIndustry oppure consultando la Guida ai pallettizzatori di Duetti Packaging.Un esempio di cella di fine linea con un robot collaborativo e veicoli a guida autonoma:\n\n1:01\n AMR + Robot Pallettizzatore: la nuova automazione che migliora la ...1,3K visualizzazioni  · 7 mesi fa\nYouTube · KUKA - Robots & Automation\n\nSe vuoi scegliere il modello giusto per la tua attività, dimmi:\n\n- Quali **prodotti** devi pallettizzare (sacchi, scatole, flaconi)?\n- Qual è la **produzione oraria** o giornaliera?\n- Hai vincoli di **spazio** nell'area di fine linea?",
+   "src": [
+    [
+     "pieri.it",
+     "https://pieri.it/blog/pallettizzatore-guida-definitiva/"
+    ],
+    [
+     "www.concetti.com",
+     "https://www.concetti.com/it/prodotti/impianti-di-pallettizzazione"
+    ],
+    [
+     "www.duettipackaging.com",
+     "https://www.duettipackaging.com/it/knowledge-base/guida-ai-pallettizzatori-cosa-sono-e-come-sceglierli/"
+    ],
+    [
+     "www.cosmapack.it",
+     "https://www.cosmapack.it/new/palettizzatori/"
+    ],
+    [
+     "europackitaly.com",
+     "https://europackitaly.com/news/cose-un-pallettizzatore-robot/"
+    ],
+    [
+     "www.directindustry.it",
+     "https://www.directindustry.it/fabbricante-industriale/pallettizzatore-61898.html"
+    ],
+    [
+     "www.fanuc.eu",
+     "https://www.fanuc.eu/it-it/applicazione/pallettizzazione"
+    ],
+    [
+     "www.cft-group.com",
+     "https://www.cft-group.com/it/tecnologia/pallettizzatori/"
+    ]
+   ]
+  },
+  "g2380|confezionatrice in atm": {
+   "a": "Una **confezionatrice in ATM** (Atmosfera Modificata, nota anche come MAP - *Modified Atmosphere Packaging* ) è un macchinario per il packaging alimentare che rimuove l'aria dalla confezione e la sostituisce con una miscela controllata di gas protettivi (come azoto, anidride carbonica e minime parti di ossigeno) prima di sigillarla ermeticamente.\n\n### Come Funziona\n\n1. **Rimozione dell'aria:** L'ossigeno presente all'interno del sacchetto o della vaschetta viene estratto o spinto fuori da un flusso di gas.\n2. **Iniezione del gas:** Viene immessa una specifica miscela di gas calibrata in base al tipo di alimento (es. carne, pesce, pasta fresca, prodotti da forno).\n3. **Termosaldatura:** La confezione viene chiusa a caldo in modo ermetico per impedire scambi gassosi con l'esterno e preservare la miscela.\n\n### Vantaggi Principali\n\n- **Maggiore durata:** Aumenta la *shelf-life* (vita sullo scaffale) del prodotto fresco anche fino a tre volte rispetto ai metodi tradizionali.\n- **Meno conservanti:** Permette di ridurre o eliminare l'uso di additivi chimici di conservazione.\n- **Aspetto intatto:** Evita che i cibi si schiaccino o perdano colore e consistenza, proteggendo la forma e le proprietà organolettiche.\n- **Igiene e sicurezza:** Inibisce la proliferazione batterica e la formazione di muffe.\n\n### Tipologie Principali\n\n- **A campana:** Ideali per piccole-medie produzioni, negozi o laboratori artigianali, dove il ciclo di vuoto e immissione gas avviene all'interno di una camera stagna.\n- **Termosigillatrici per vaschette:** Usate per gastronomia, pasta fresca o piatti pronti, sigillano un film plastico sopra vaschette rigide.\n- **Flow pack / Orizzontali o verticali (continuo):** Sistemi automatici ad altissima velocità pensati per linee industriali di grandi volumi.\n\nSe stai valutando l'acquisto di una macchina, dimmi pure:\n\n- **Che tipo di alimento** devi confezionare?\n- Qual è il tuo **volume di produzione** giornaliero o orario?\n\nPosso aiutarti a capire quale tecnologia (a campana o termosigillatrice) fa al caso tuo.",
+   "src": [
+    [
+     "www.chrimax.it",
+     "https://www.chrimax.it/it/azienda/confezionatrice-in-atmosfera-modificata-atm"
+    ],
+    [
+     "www.pamaroma.it",
+     "https://www.pamaroma.it/confezionatrici-termosigillatrici-per-pastifici/"
+    ],
+    [
+     "www.multipack.it",
+     "https://www.multipack.it/confezionatrici-in-atm-le-tre-regole-fondamentali/"
+    ],
+    [
+     "www.mftecno.com",
+     "https://www.mftecno.com/it/news/il-confezionamento-in-atmosfera-modificata/"
+    ],
+    [
+     "www.tecnopackspa.it",
+     "https://www.tecnopackspa.it/blog/confezionamento-in-atmosfera-modificata/"
+    ],
+    [
+     "it.airliquide.com",
+     "https://it.airliquide.com/soluzioni/confezionamento-atmosfera-protettiva-map/quali-sono-le-diverse-macchine-confezionatrici-il-map"
+    ],
+    [
+     "www.youtube.com",
+     "https://www.youtube.com/shorts/rHRJTp8sibg"
+    ],
+    [
+     "www.elior.it",
+     "https://www.elior.it/news/confezionamento-in-atp-elior"
+    ]
+   ]
+  },
+  "g2380|flowpack packaging": {
+   "a": "Il **flowpack** (o *flow pack*) è un sistema di imballaggio orizzontale automatico che avvolge un prodotto in una pellicola flessibile . Crea una busta sigillata a forma di cuscino con una saldatura longitudinale e due trasversali. Protegge da umidità e aria, allungando la durata degli articoli. Come funziona\n\n- Un nastro trasporta gli articoli in modo continuo.\n- Una bobina srotola la pellicola attorno al bene.\n- Le barre calde chiudono i lati e tagliano le confezioni.\n- Si possono usare film plastici, ecologici o con atmosfera protettiva (ATM). \n\nAmbiti di uso\n\n- **Cibo** : snack, dolci, pane, verdure e piatti pronti.\n- **Salute** : mascherine, garze e medicinali monodose.\n- **Oggetti** : piccoli pezzi di ricambio e articoli vari. \n\nVantaggi principali\n\n- **Velocità** : il lavoro è rapido e continuo.\n- **Igiene** : il blocco sigillato tiene lontana la polvere.\n- **Risparmio** : usa solo la pellicola necessaria per ogni pezzo.\n\nEcco un esempio pratico di una confezionatrice flow pack in azione:\n\n0:58\n Confezionatrice flowpack servo con barra saldante box ...2 anni fa\nYouTube · Imballaggi Service Group\n\nSe vuoi approfondire, dimmi pure:\n\n- Quale **tipo di prodotto** devi confezionare?\n- Ti serve aiuto per scegliere una **macchina** o il **materiale** di imballo?",
+   "src": [
+    [
+     "www.chrimax.it",
+     "https://www.chrimax.it/it/blog/post/confezionamento-flow-pack-cos-e-e-perche-devi-sceglierlo-per-i-tuoi-prodotti"
+    ],
+    [
+     "it.wikipedia.org",
+     "https://it.wikipedia.org/wiki/Flowpack"
+    ],
+    [
+     "www.celvil.it",
+     "https://www.celvil.it/bobine-flow-pack/flow-pack/"
+    ],
+    [
+     "www.tlmgroup.it",
+     "https://www.tlmgroup.it/news/tutti-i-vantaggi-del-sistema-flow-pack.htm"
+    ],
+    [
+     "www.mftecno.com",
+     "https://www.mftecno.com/it/news/flow-pack-la-guida-completa/"
+    ],
+    [
+     "wellfoodpackaging.com",
+     "https://wellfoodpackaging.com/macchine-confezionatrici-flow-pack/"
+    ]
+   ]
+  },
+  "g2380|macchina atm": {
+   "a": "Una **macchina ATM** (in ambito industriale e alimentare) è una confezionatrice in **Atmosfera Modificata** (o protettiva, nota anche come MAP). Rimuove l'aria da una confezione di cibo e la sostituisce con una miscela specifica di gas (come azoto e anidride carbonica) per allungare la durata di conservazione del prodotto ed evitarne il deterioramento. *(Nota: se per \"ATM\" intendevi uno sportello bancario automatico per prelevare contanti, si tratta invece di un Bancomat/ATM.*)Come funziona una macchina ATM per alimenti\n\n- **Estrazione aria:** La macchina crea prima il vuoto all'interno della busta o della vaschetta per eliminare l'ossigeno residuo.\n- **Iniezione gas:** Introduce una miscela di gas protettivi calibrata in base al tipo di alimento (es. carne, pasta fresca, formaggi).\n- **Saldatura:** Sigilla ermeticamente la confezione per mantenere l'atmosfera interna stabile nel tempo. \n\nVantaggi principali\n\n- **Maggiore durata:** Allunga la *shelf-life* (vita sullo scaffale) dei prodotti freschi.\n- **Qualità inalterata:** Protegge i cibi fragili o morbidi dalla pressione e dall'schiacciamento rispetto al solo sottovuoto spinto.\n- **Aspetto visivo:** Mantiene il colore e la consistenza originaria dell'alimento. \n\nQuesto video mostra in azione una macchina confezionatrice con ciclo di vuoto ed emissione gas ATM:\n\n7:27\n Confezionatrici atmosfera modificata, Perchè si usa l'atm ...5 mesi fa\nYouTube · Multipack Snc\n\nSe cercavi informazioni su una **macchina per il confezionamento alimentare** , ti serve aiuto per:\n\n- Scegliere tra un modello **da banco o carrellato**?\n- Capire i **gas adatti** a uno specifico alimento?\n- Oppure intendevi uno **sportello bancario (ATM/Bancomat)**?",
+   "src": [
+    [
+     "www.multipack.it",
+     "https://www.multipack.it/sottovuoto-e-atm/"
+    ],
+    [
+     "www.chrimax.it",
+     "https://www.chrimax.it/it/azienda/confezionatrice-in-atmosfera-modificata-atm"
+    ],
+    [
+     "www.youtube.com",
+     "https://www.youtube.com/watch?v=7P0XscjjoOQ"
+    ],
+    [
+     "www.mftecno.com",
+     "https://www.mftecno.com/it/news/il-confezionamento-in-atmosfera-modificata/"
+    ],
+    [
+     "www.directindustry.it",
+     "https://www.directindustry.it/fabbricante-industriale/macchina-imballaggio-confezionamento-atmosfera-modificata-110206.html"
+    ],
+    [
+     "www.youtube.com",
+     "https://www.youtube.com/watch?v=wKOGsDpG6lA&t=4"
+    ],
+    [
+     "www.lineapasta.com",
+     "https://www.lineapasta.com/it/confezionatrici/confezionatrici-a-campana"
+    ]
+   ]
+  },
+  "g2840|paletizador": {
+   "a": "Un **paletizador** es una máquina industrial que sirve para apilar y organizar productos sobre un palé de forma automática y ordenada.\n\n### ¿Para qué sirve?\n\n- **Automatización:** Agrupa y coloca cajas, sacos o botellas al final de la línea de producción.\n- **Seguridad:** Crea cargas estables y seguras que evitan accidentes durante el transporte.\n- **Eficiencia:** Aumenta la velocidad del empaquetado y reduce los costos de mano de obra.\n\nPuedes ver más detalles sobre los equipos automatizados en A-B-C Packaging Machine Corporation o consultar una guía completa en MF TECNO.\n\nAsí es como un sistema automatizado organiza y apila las cargas en la industria:\n\n0:25\n Robot paletizador de cajas diseñado por Atlas Robots #technology ...5.7K views  · 1 year ago\nYouTube · Atlas Robots\n\nSi quieres saber más, dime:\n\n- ¿Qué **tipo de producto** necesitas paletizar (cajas, sacos, botellas)?\n- ¿Cuál es tu **producción estimada** por minuto?\n\nTe ayudaré a identificar el sistema más adecuado.",
+   "src": [
+    [
+     "www.mftecno.com",
+     "https://www.mftecno.com/es/casos-historicos/paletizador-la-guia-completa/"
+    ],
+    [
+     "www.abcpackaging.com",
+     "https://www.abcpackaging.com/es/equipo/paletizadores"
+    ],
+    [
+     "www.ptchronos.com",
+     "https://www.ptchronos.com/es/productos/paletizacion/paletizadores-convencionales"
+    ],
+    [
+     "hitmarkrobotics.com",
+     "https://hitmarkrobotics.com/es/paletizador-y-despaletizador-diferencias-basicas-y-metodos-de-uso-en-la-industria/"
+    ]
+   ]
+  },
+  "g2840|paddle conveyor belt": {
+   "a": "A conveyor belt with paddles—commonly known as a cleated belt conveyor or paddle belt conveyor —features raised barriers or vertical fins attached to the moving belt. These paddles are used to push, lift, and retain loose or granular materials securely along steep inclines. \n\nKey Uses and Applications\n\n- **Steep Inclines:** Allows safe and efficient vertical movement of products at angles up to 40° to 45° without roll-back or sliding.\n- **Agriculture:** Widely used in portable and stationary units like Convey-All Paddle Belt Conveyors for moving fragile seeds, grains, and fertilizers gently.\n- **Industrial & Food Processing:** Moves bulk powders, small parts, wood chips, and packaged goods securely across production lines. \n\nMain Design Variations\n\n- **Straight Cleats:** Standard vertical bars suited for general-purpose lifting and pushing.\n- **Scoop or L-Shaped Cleats:** Formed to cradle loose or liquid-like materials and prevent spillage on high-degree slopes.\n- **Material Options:** Available in durable rubber, heavy-duty fabric, or FDA-compliant white food-grade compounds depending on the industry. \n\n Conveyor Belt With Rubber Paddles 18\" Wide, 2\" tall Paddle, 171 3/8 ...Discover durable 18\" wide Conveyor Belts with Rubber Paddles, 2\" tall. Perfect for various industries, ensure efficient material h...\n\neBay Convey-All® – Paddle Belt Conveyors Convey-All® – Paddle Belt Conveyors. a Meridian Manufacturing Brand. Gentle Seed Handling with Increased Efficiency. Convey-All Pa...\n\nConvey-All Different Types of Conveyor Belts Explained F. Cleated Belt Conveyors. Cleats act like small paddles, giving products traction and preventing rollback on steeper inclines. Wh...\n\nH&H Design and Manufacturing High-Performance Conveyor Belt Paddles Belts – Superior Material ...Agriculture – Grain elevators, seed handling. Food Processing – Sugar, flour, powdered ingredients. Mining & Minerals – Coal, sand...\nAnnilte \n1:24 Can the C16B Handle Heavy Loads?\nYouTube·Hud-Son Forest Equipment Paddle Drag Conveyor - MF TECNO FEATURES AND BENEFITS * Costruzione su misura in funzione delle esigenze del Cliente. * Inclinazione massima raggiungibile: 45° * ...\n\nMF TECNO",
+   "src": [
+    [
+     "www.ebay.com",
+     "https://www.ebay.com/itm/176760522172"
+    ],
+    [
+     "convey-all.com",
+     "https://convey-all.com/paddle-belt-conveyors/"
+    ],
+    [
+     "www.hhdesignmfg.com",
+     "https://www.hhdesignmfg.com/feeds/blog/conveyor-belt-types"
+    ],
+    [
+     "m.annilte.net",
+     "https://m.annilte.net/news/high-performance-conveyor-belt-paddles-belts-superior-material-handling-solutions/"
+    ],
+    [
+     "www.youtube.com",
+     "https://www.youtube.com/watch?v=wmNl-Z_v4XE"
+    ],
+    [
+     "www.mftecno.com",
+     "https://www.mftecno.com/us/paddle-drag-conveyor/"
+    ]
+   ]
+  },
+  "g2840|包装机": {
+   "a": "包装机是用于完成产品或材料的充填、封装、贴标及打码等操作的机械设备。\n\n### 包装机的常见类型\n\n- **立式包装机** ：直接用卷膜制袋并完成充填封口，适合粉剂、颗粒和液体。\n- **枕式包装机** ：适合固态规则物品（如糕点、日用品），支持高速连续切封。\n- **真空包装机** ：抽出包装内空气后密封，能延长食品保鲜期。\n- **半自动装袋机** ：适合中低产能的敞口袋称重与封合。\n\n### 主要应用行业\n\n- **食品工业** ：休闲食品、生鲜、饮料等。\n- **医药与日化** ：药品粉剂、液体胶囊及日用化工产品。\n- **五金配件** ：螺丝、家具配件等小件自动点数包装。\n\n可以参考专业的自动化设备制造商了解更多方案，例如 MF TECNO 的半自动包装机 或 FUJI MACHINERY 的自动包装机械。了解全自动真空包装机的高效运作过程：\n\n0:55 \n 每分钟40包？这台全自动真空包装机有点强 第一次看到这台在运作， 真 ...6 months ago\nFacebook · 真空大师 Vacuum Master 真空包装机 Vacuum Pack Machine, Whole Malaysia , Singapore\n\n如果您需要挑选合适的设备，请告诉我：\n\n- **包装的物品类型** （液体、粉末、固体还是生鲜食品？）\n- **预期的产能要求** （大约每分钟需要包装多少包？）",
+   "src": [
+    [
+     "www.mftecno.com",
+     "https://www.mftecno.com/cn/banzidongbaozhuangji/"
+    ],
+    [
+     "www.fuji-machinery-ch.com",
+     "https://www.fuji-machinery-ch.com/"
+    ],
+    [
+     "sacmi.com",
+     "https://sacmi.com/zh-CN/%E9%A3%9F%E5%93%81%E5%8F%8A%E9%A5%AE%E6%96%99%E5%8C%85%E8%A3%85%E8%A1%8C%E4%B8%9A%E7%94%9F%E4%BA%A7%E7%BA%BF/%E9%A3%9F%E5%93%81%E5%8C%85%E8%A3%85%E6%9C%BA-1"
+    ],
+    [
+     "www.youtube.com",
+     "https://www.youtube.com/watch?v=BIfXUZqeTQg"
+    ],
+    [
+     "echomachinery.com",
+     "https://echomachinery.com/zh/packaging-machines/"
+    ],
+    [
+     "baike.baidu.com",
+     "https://baike.baidu.com/item/%E5%8C%85%E8%A3%85%E6%9C%BA%E5%88%86%E7%B1%BB/9809063"
+    ],
+    [
+     "www.china-packcon.com",
+     "https://www.china-packcon.com/zh-cn/mtzx/news/2023/5yue/9.html"
+    ],
+    [
+     "qualipakmachines.com",
+     "https://qualipakmachines.com/zh/packaging-and-filling-machine-manufacturers-in-china/"
+    ]
+   ]
+  },
+  "c2840|what types of kibble equipment are available?": {
+   "a": "# Types of kibble equipment available\n\nIf you're looking at equipment for manufacturing dry dog or cat kibble, there are several types of machinery available, ranging from individual machines for a small production operation to fully automated industrial production lines.\n\nA typical kibble line processes ingredients through grinding, mixing, cooking, shaping, drying, coating, cooling, and packaging. www.purinainstitute.comfhn.coperion.comloyal-foodmachine.comwww.petfactorysystem.comwww.petfactorysystem.com\n\n## 1\\. Main types of kibble manufacturing equipment\n\n**1\\. Grinding and milling equipment**\n\nReduces grains, meat meals, and other dry ingredients to a consistent particle size.\n\nExamples: hammer mills, pulverizers, sifters, magnetic separators.\n\n---\n\n**2\\. Batching and mixing equipment**\n\nMeasures and blends ingredients to achieve a consistent recipe before cooking.\n\nExamples: ribbon blenders, paddle mixers, micro-ingredient dosing systems, liquid dosing pumps.\n\n---\n\n**3\\. Extruders and forming machines**\n\nCook, press, and shape the mixture into kibble. The die and cutter determine the shape and size.\n\nExamples: single-screw extruders, twin-screw extruders, preconditioners, interchangeable dies and cutters.\n\n---\n\n**4\\. Kibble drying equipment**\n\nRemoves excess moisture from freshly extruded kibble to help achieve shelf stability.\n\nExamples: multi-pass belt dryers, cabinet or batch dryers for smaller operations, rotary dryers.\n\n---\n\n**5\\. Oil, fat, and flavor coating equipment**\n\nApplies fats, oils, palatants, and other permitted post-processing ingredients to the kibble.\n\nExamples: rotating coating drums, spray systems, vacuum coaters.\n\n---\n\n**6\\. Cooling, screening, and inspection equipment**\n\nCools the finished kibble, removes fines, and helps identify foreign material.\n\nExamples: cooling conveyors, vibratory screens, sifters, magnets, metal detectors and X-ray inspection systems.\n\n---\n\n**7\\. Weighing and packaging equipment**\n\nWeighs and packs kibble into retail bags or bulk containers.\n\nExamples: automatic weighers, bag fillers, form-fill-seal machines, bag sealers, checkweighers and palletizers.\n\nThese categories are commonly integrated into complete production lines, although you can also purchase equipment individually. loyal-foodmachine.comwww.petfactorysystem.comfhn.coperion.com\n\n## 2\\. Types of complete kibble production lines\n\n**Small-scale or startup line**\n\nLower production volumes\n\nCompact mixers, a small extruder, a batch or compact dryer, and semi-automatic packaging. Useful for product development and small brands.\n\n**Commercial production line**\n\nGrowing businesses\n\nAutomated ingredient handling, continuous extrusion and drying, coating, cooling, and bagging.\n\n**High-capacity industrial line**\n\nLarge manufacturers and contract producers\n\nBulk silos, automated batching, high-output extrusion, multi-zone drying, automated quality inspection, and high-speed packaging.\n\n## 3\\. Additional equipment to consider\n\nA complete plant may also require\\:\n\n- **Ingredient handling\\:** silos, storage bins, conveyors, and pneumatic transfer systems.\n- **Steam and utilities\\:** boilers or steam generators, water systems, air compressors, and process ventilation.\n- **Dust collection\\:** industrial filters and extraction systems for ingredient handling and milling.\n- **Controls and automation\\:** programmable logic controllers (PLCs), operator panels, recipe controls, and production monitoring.\n- **Quality control\\:** moisture analyzers, scales, sampling equipment, and laboratory testing tools.\n\nThese supporting systems can affect production capacity just as much as the main processing machines. www.purinainstitute.comfhn.coperion.comloyal-foodmachine.comwww.petfactorysystem.comwww.petfactorysystem.com\n\n## 4\\. Which equipment would fit your needs?\n\nI can narrow the options to specific machine types, manufacturers, and approximate costs if you tell me a little more about your project.\n\nWhat type of kibble operation are you considering?\n\nDry dog or cat food\n\nFish feed or aquaculture pellets\n\nLivestock feed pellets\n\nAnother type of kibble or extruded product\n\n---\n\nDesired production capacity\n\nUnder 100 kg/hour\n\n100–500 kg/hour\n\n500–1,000 kg/hour\n\n1–3 tonnes/hour\n\nOver 3 tonnes/hour\n\nNot sure yet\n\n---\n\nWhat equipment are you looking for?\n\nExtruder only\n\nIndividual machines for an existing plant\n\nComplete production line\n\nUsed or refurbished equipment\n\n---\n\nBudget\n\nUnder \\$50,000\n\n\\$50,000–\\$250,000\n\n\\$250,000 or more\n\nStill researching\n\n[Find suitable equipment]",
+   "src": [
+    [
+     "www.purinainstitute.com",
+     "https://www.purinainstitute.com/faqs/how-pet-food-is-made"
+    ],
+    [
+     "fhn.coperion.com",
+     "https://fhn.coperion.com/wp-content/uploads/2024/07/industry_food_pet_process.pdf"
+    ],
+    [
+     "loyal-foodmachine.com",
+     "https://loyal-foodmachine.com/pet-food-manufacturing-equipment-complete-buyers-guide-2026/"
+    ],
+    [
+     "www.petfactorysystem.com",
+     "https://www.petfactorysystem.com/solutions/pet-food-factory-system/"
+    ],
+    [
+     "www.petfactorysystem.com",
+     "https://www.petfactorysystem.com/insights/dry-kibble-production-line/"
+    ]
+   ]
+  }
+ }
+}

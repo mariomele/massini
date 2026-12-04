@@ -1,0 +1,1181 @@
+{
+ "at": "2026-11-20",
+ "items": [
+  {
+   "id": "buhler",
+   "d": "2025-10",
+   "nome": "Kubex 5",
+   "tipo": "pellettatura",
+   "area": "mial",
+   "cosa": "Nuova pellettatrice da 15 a 60 t/h con trasmissione a ingranaggi dal consumo energetico più basso della sua classe.",
+   "per": "mangimi (avicolo, suino, acquacoltura, ruminanti) e biomassa",
+   "s": "dic",
+   "u": "https://millingmea.com/buhler-launches-kubex-5-pellet-mill-with-higher-efficiency-and-smarter-automation/",
+   "f": null,
+   "dati": [
+    [
+     "Capacità",
+     "15-60 t/h"
+    ]
+   ],
+   "punti": [
+    "Trasmissione a ingranaggi e camera di pellettatura con il consumo energetico più basso della sua classe",
+    "Rullo più grande a parità di dimensione della filiera",
+    "Regolazione dinamica della distanza dei rulli in base a velocità e corrente del motore",
+    "Lubrificazione centralizzata, sollevatore motorizzato della filiera e raffreddamento olio del riduttore"
+   ],
+   "nov": "Il rullo più grande a parità di filiera e la regolazione automatica della distanza dei rulli in produzione."
+  },
+  {
+   "id": "buhler",
+   "d": "2026-05",
+   "nome": "Nutrex 7 Series",
+   "tipo": "estrusione",
+   "area": "mial",
+   "cosa": "Nuova generazione di estrusori bivite con design igienico e avvio StepFlow.",
+   "per": "alimentare, mangimi, pet food, cereali e snack",
+   "s": "dic",
+   "u": "https://www.buhlergroup.com/global/en/media/media-releases/nutrex-7-series.html",
+   "f": null,
+   "dati": [
+    [
+     "Scarti evitati con StepFlow",
+     "fino al 30% per ciclo"
+    ],
+    [
+     "Schermo di controllo",
+     "24 pollici, inox"
+    ]
+   ],
+   "punti": [
+    "Design igienico in acciaio inox: basamento rialzato e lancia di pulizia brevettata per il lavaggio interno",
+    "StepFlow: avvio e arresto automatici in base a valori di produzione predefiniti",
+    "Controllo completamente da browser, monitorabile da qualsiasi luogo",
+    "Opzioni di monitoraggio dei CCP e app OEE per audit e validazione"
+   ],
+   "nov": "Mantiene la tecnologia bivite ma la rinnova con design igienico più snello, nuovo controllo e avvio automatico StepFlow."
+  },
+  {
+   "id": "buhler",
+   "d": "2026-09",
+   "nome": "Fioccatrice OLFC",
+   "tipo": "macinazione",
+   "area": "mial",
+   "cosa": "Fioccatrice fino a 500 t/giorno con rulli da 820 mm, vibrazioni ridotte del 25% e consumi ridotti del 4%.",
+   "per": "semi oleosi",
+   "s": "dic",
+   "u": "https://millingmea.com/?p=2042153",
+   "f": null,
+   "dati": [
+    [
+     "Capacità",
+     "fino a 500 t/giorno"
+    ],
+    [
+     "Diametro rulli",
+     "820 mm (standard di settore 800 mm)"
+    ],
+    [
+     "Vibrazioni",
+     "fino a -25%"
+    ],
+    [
+     "Durata rulli",
+     "+150%"
+    ],
+    [
+     "Consumo energetico",
+     "fino a -4%"
+    ],
+    [
+     "Capacità salvata con 2 h di manutenzione in meno",
+     "circa 41 t per fioccatrice"
+    ]
+   ],
+   "punti": [
+    "Telaio di base rinforzato, alberi dei rulli rinforzati e pulegge più grandi",
+    "Nuova trasmissione a cinghia dentata e azionamento ausiliario per la manutenzione",
+    "Impianto idraulico che protegge da picchi di pressione e corpi estranei",
+    "Touchscreen e sensori integrati, dati confrontabili tra più fioccatrici"
+   ],
+   "nov": "Rispetto ai modelli precedenti: vibrazioni fino a -25%, consumi fino a -4% e durata dei rulli +150%."
+  },
+  {
+   "id": "buhler",
+   "d": "2026-11",
+   "nome": "Maltomat IV",
+   "tipo": "macinazione",
+   "area": "mial",
+   "cosa": "Mulino per malto con regolazione automatica della distanza dei rulli tramite servomotori.",
+   "per": "birrifici",
+   "s": "dic",
+   "u": "https://www.linkedin.com/posts/buhler_braubeviale-maltomativ-brewing-activity-7528840174634541056-RksB",
+   "f": "BrauBeviale 2026",
+   "punti": [
+    "Regolazione automatica della distanza di macinazione durante la produzione",
+    "Servomotori e software aggiornato per alta portata senza perdere qualità di macinazione",
+    "Per malto secco o condizionato e cereali non maltati",
+    "Sistema di controllo aggiornato che mostra le condizioni operative chiave"
+   ]
+  },
+  {
+   "id": "andritz",
+   "d": "2025-09",
+   "nome": "ExMax S1021",
+   "tipo": "estrusione",
+   "area": "mial",
+   "cosa": "Estrusore monovite con controllo della densità DensiFlex.",
+   "per": "pet food e mangimi per acquacoltura",
+   "s": "dic",
+   "u": "https://www.andritz.com/newsroom-en/environmental-solutions/2025-09-16-exmax-group",
+   "f": "VICTAM LatAm 2025",
+   "punti": [
+    "Sistema brevettato DensiFlex per il controllo automatico di cottura, espansione e densità",
+    "Design igienico in acciaio inox per pulizia più rapida e meno contaminazioni",
+    "Alloggiamento coltelli curvo con regolazione automatica per ridurre i residui",
+    "Azionamento a basso consumo energetico"
+   ]
+  },
+  {
+   "id": "andritz",
+   "d": "2026-02",
+   "nome": "Pellettatrice PM30-6",
+   "tipo": "pellettatura",
+   "area": "mial",
+   "cosa": "Nuova pellettatrice dedicata alla biomassa.",
+   "per": "biomassa",
+   "s": "dic",
+   "u": "https://www.worldbioenergy.org/news/969/219/ANDRITZ-introduces-new-PM30-6-Pellet-Mill/",
+   "f": null,
+   "dati": [
+    [
+     "Motore principale",
+     "fino a 400 kW"
+    ],
+    [
+     "Diametro interno filiera",
+     "850 mm"
+    ],
+    [
+     "Velocità filiera",
+     "4,1-4,6 m/s"
+    ],
+    [
+     "Rulli",
+     "2 da 400 mm, raffreddati ad acqua"
+    ],
+    [
+     "Area di pressatura",
+     "0,36-0,43 m²"
+    ],
+    [
+     "Peso con motore",
+     "11.600 kg"
+    ]
+   ],
+   "punti": [
+    "Progettata esclusivamente per la biomassa",
+    "Alimentazione brevettata con coclee a motori indipendenti, distribuzione radiale ai rulli",
+    "Riduttore a doppia riduzione e lubrificazione a olio in pressione con raffreddamento ad aria",
+    "Filiera conica reversibile e paranco integrato da 1,5 t per i cambi"
+   ],
+   "nov": "Versione aggiornata con velocità della filiera ottimizzata e maggiore capacità, secondo il produttore.",
+   "u2": "https://www.worldbioenergy.org/uploads/Andritz-new-PM30-6.pdf"
+  },
+  {
+   "id": "wenger",
+   "d": "2025-05",
+   "nome": "EXPRO AI",
+   "tipo": "digitale",
+   "area": "mial",
+   "cosa": "Software di intelligenza artificiale che suggerisce i parametri di estrusione e mostra un gemello digitale, sviluppato con Extru-Tech e TwinThread.",
+   "per": "alimentare, pet food e acquacoltura",
+   "s": "dic",
+   "u": "https://millingmea.com/wenger-extru-tech-launch-expro-ai-to-revolutionize-extrusion-processing-with-predictive-intelligence/",
+   "f": null,
+   "punti": [
+    "Modelli predittivi su dati storici e in tempo reale per prescrivere i setpoint di processo",
+    "Dashboard con gemello digitale in tempo reale",
+    "Si collega a dispositivi IIoT, MES e database storici",
+    "Guida continua 24/7 come esperto elettronico di processo"
+   ],
+   "nov": "Indica i setpoint ottimali prima che nascano problemi, invece di reagire dopo."
+  },
+  {
+   "id": "wenger",
+   "d": "2026-04",
+   "nome": "Linea pet food minimamente processato",
+   "tipo": "impianto",
+   "area": "mial",
+   "cosa": "Linea con estrusore bivite PetFlex, alta pressione (HPP) e tunnel a vapore, presentata come lanciata di recente.",
+   "per": "pet food",
+   "s": "dic",
+   "u": "https://cms.jbtmarel.com/en/news/wenger-and-extru-tech-unite-under-jbt-marel-at-petfood-forum-2026/",
+   "f": "Petfood Forum 2026",
+   "punti": [
+    "Estrusore bivite PetFlex: ricette tradizionali e ad alto contenuto di carne fresca sulla stessa macchina",
+    "Alta pressione (HPP) con acqua purificata per il pet food crudo",
+    "Tunnel a vapore per cottura delicata e pezzi dall'aspetto naturale",
+    "Per prodotti cotti delicatamente, essiccati ad aria, freschi e da forno"
+   ]
+  },
+  {
+   "id": "ottevanger",
+   "d": "2025-05",
+   "nome": "Micro Dosing Unit (MDU)",
+   "tipo": "dosaggio",
+   "area": "mial",
+   "cosa": "Unità di microdosaggio a 8 celle con precisione di 10-25 g su lotti da 5 kg.",
+   "per": "mangimi, pet food, acquacoltura e premiscele",
+   "s": "dic",
+   "u": "https://millingmea.com/ottevanger-completes-testing-of-advanced-feed-mill-dosing-unit-prepares-shipment-to-algeria/",
+   "f": null,
+   "dati": [
+    [
+     "Celle",
+     "8"
+    ],
+    [
+     "Precisione su lotto da 5 kg",
+     "±10-25 g"
+    ],
+    [
+     "Precisione su lotto da 1 kg",
+     "±1-10 g"
+    ],
+    [
+     "Coclee simultanee",
+     "fino a 4"
+    ],
+    [
+     "Campo di regolazione",
+     "1:1000"
+    ],
+    [
+     "Silo",
+     "fino a 8 m³"
+    ]
+   ],
+   "punti": [
+    "Modulare: fino a 8 coclee dosatrici, 6 agitatori e bilance piccole e grandi",
+    "Telaio in acciaio igienico che integra tramogge, dosaggio e bilance in poco spazio",
+    "Per vitamine, minerali, enzimi e componenti sensibili",
+    "Prima unità collaudata e pronta per la spedizione in Algeria"
+   ]
+  },
+  {
+   "id": "vanaarsen",
+   "d": "2025-10",
+   "nome": "Steam Mixer riprogettato",
+   "tipo": "miscelazione",
+   "area": "mial",
+   "cosa": "Miscelatore a vapore secco riprogettato per linee di pellettatura fino a 70 t/h, aggiornabile a Hot Start.",
+   "per": "mangimi",
+   "s": "dic",
+   "u": "https://millingmea.com/van-aarsen-international-unveils-redesigned-steam-mixer-for-enhanced-feed-pelleting-efficiency/",
+   "f": null,
+   "dati": [
+    [
+     "Capacità linea di pellettatura",
+     "fino a 70 t/h"
+    ]
+   ],
+   "punti": [
+    "Iniezione di vapore secco per una gelatinizzazione rapida dell'amido",
+    "Configurazione singola o doppia",
+    "Modulare: aggiornabile da standard a versione Hot Start",
+    "Albero sostituibile da entrambi i lati e sensore della temperatura del prodotto nella camera"
+   ]
+  },
+  {
+   "id": "famsun",
+   "d": "2025-08",
+   "nome": "Estrusore monovite PX190",
+   "tipo": "estrusione",
+   "area": "mial",
+   "cosa": "Estrusore monovite di grado alimentare che accetta fino al 50% di carne fresca.",
+   "per": "pet food",
+   "s": "dic",
+   "u": "https://millingmea.com/famsun-launches-famscend-to-elevate-agri-food-and-pet-food-processing/",
+   "f": "PET FAIR ASIA 2025",
+   "dati": [
+    [
+     "Carne fresca in formula",
+     "fino al 50%"
+    ]
+   ],
+   "punti": [
+    "Estrusore monovite progettato per standard di sicurezza di grado alimentare",
+    "Permette anche pasti a base di frutta e verdura",
+    "Presentato con una soluzione di fabbrica digitale per monitoraggio e tracciabilità"
+   ]
+  },
+  {
+   "id": "famsun",
+   "d": "2025-08",
+   "nome": "Forno-essiccatoio CBHD1200",
+   "tipo": "essiccazione",
+   "area": "mial",
+   "cosa": "Nuova macchina di cottura ed essiccazione presentata insieme al PX190.",
+   "per": "pet food",
+   "s": "dic",
+   "u": "https://millingmea.com/famsun-launches-famscend-to-elevate-agri-food-and-pet-food-processing/",
+   "f": "PET FAIR ASIA 2025",
+   "punti": [
+    "Integra cottura al forno ed essiccazione in un'unica macchina",
+    "Più efficienza energetica preservando nutrienti e sapori naturali",
+    "Presentata a PET FAIR ASIA 2025 insieme al PX190"
+   ]
+  },
+  {
+   "id": "famsun",
+   "d": "2026-10",
+   "nome": "Essiccatoio continuo serie FR",
+   "tipo": "essiccazione",
+   "area": "mial",
+   "cosa": "Essiccatoio per cereali sviluppato con Strahl, con recupero di calore, controllo in cloud e da 8 a 14 moduli.",
+   "per": "cereali",
+   "s": "dic",
+   "u": "https://www.linkedin.com/posts/famsun-group_famsun-strahl-graindrying-activity-7518586884344680449-6J1o",
+   "f": null,
+   "dati": [
+    [
+     "Configurazioni",
+     "8-14 moduli"
+    ]
+   ],
+   "punti": [
+    "Recupero del calore dalla parte bassa dell'essiccatoio, rimesso nel ciclo di essiccazione",
+    "Controllo FAMSUN-Strahl con touchscreen, cloud e monitoraggio remoto",
+    "Analisi predittiva e report di funzionamento automatici",
+    "Tecnologia italiana Strahl con produzione locale FAMSUN"
+   ]
+  },
+  {
+   "id": "coperion",
+   "d": "2025-08",
+   "nome": "MechaTron Coni-Flex",
+   "tipo": "dosaggio",
+   "area": "mial",
+   "cosa": "Dosatore gravimetrico pensato per frequenti cambi di materiale.",
+   "per": "plastica",
+   "s": "dic",
+   "u": "https://petnology.com/magazine/article/k-2025-coperion-presents-technologies-for-greater-compounding-efficiency",
+   "f": "K 2025",
+   "punti": [
+    "Dosatore gravimetrico sviluppato per applicazioni con frequenti cambi di materiale",
+    "Pensato per processi con diversi cicli di pulizia",
+    "Presentato a K 2025 insieme al dosatore volumetrico AccuRate 602"
+   ],
+   "nov": "Disponibile da poco nella gamma Coperion (linee ex Schenck Process FPM)"
+  },
+  {
+   "id": "coperion",
+   "d": "2025-08",
+   "nome": "DewTector",
+   "tipo": "ispezione",
+   "area": "mial",
+   "cosa": "Misuratore in linea dell'umidità residua.",
+   "per": "plastica",
+   "s": "dic",
+   "u": "https://petnology.com/magazine/article/k-2025-coperion-presents-technologies-for-greater-compounding-efficiency",
+   "f": "K 2025",
+   "punti": [
+    "Strumento di misura online dell'umidità residua",
+    "Misura su granuli di poliolefine o tecnopolimeri con impianto in marcia",
+    "Proposto per gli impianti di produzione di poliolefine"
+   ]
+  },
+  {
+   "id": "coperion",
+   "d": "2026-11",
+   "nome": "ZSK Mv14",
+   "tipo": "estrusione",
+   "area": "mial",
+   "cosa": "Estrusore bivite con coppia specifica di 14 Nm/cm³ e portata superiore del 24%.",
+   "per": "plastica (compounding)",
+   "s": "dic",
+   "u": "https://www.linkedin.com/posts/coperion_zsk-mv%C2%B9%E2%81%B4-twin-screw-extruder-more-torque-activity-7525543238041128961-d72v",
+   "f": null,
+   "dati": [
+    [
+     "Coppia specifica",
+     "14 Nm/cm³"
+    ],
+    [
+     "Aumento di portata",
+     "fino a +24%"
+    ]
+   ],
+   "punti": [
+    "Amplia il campo di prestazioni della serie di estrusori bivite ad alto volume",
+    "Per riciclo, compound molto caricati e masterbatch ad alta concentrazione di pigmenti",
+    "Adatto a biopolimeri e materiali sensibili a taglio e temperatura, con trattamento delicato"
+   ],
+   "nov": "Coppia specifica aumentata a 14 Nm/cm³: portata fino al 24% più alta senza perdere qualità di prodotto"
+  },
+  {
+   "id": "cablevey",
+   "d": "2024-08",
+   "nome": "Cavi rilevabili dal metal detector",
+   "tipo": "trasporto",
+   "area": "mial",
+   "cosa": "Gruppi cavo-dischi rilevabili dal metal detector per i trasportatori a catena tubolare.",
+   "per": "alimentare (caffè, snack, polveri)",
+   "s": "dic",
+   "u": "https://www.foodengineeringmag.com/articles/102363-cablevey-debuts-metal-detectable-cable-assemblies-for-drag-conveyor-systems",
+   "f": null,
+   "punti": [
+    "Additivi rilevabili dal metal detector nel rivestimento del cavo e nei dischi",
+    "Eventuali frammenti staccati vengono individuati dai metal detector standard di stabilimento",
+    "Montabili in retrofit su impianti esistenti o in nuove installazioni",
+    "Testati con i sistemi di rilevamento dei clienti prima del lancio"
+   ]
+  },
+  {
+   "id": "cablevey",
+   "d": "2025-07",
+   "nome": "CleanDrop e CleanTray",
+   "tipo": "trasporto",
+   "area": "mial",
+   "cosa": "Componenti montabili su impianti esistenti per ridurre residui e perdite di prodotto.",
+   "per": "caffè, nutraceutica e polveri fini",
+   "s": "dic",
+   "u": "https://www.processingmagazine.com/products/news/55300844/cablevey-conveyors-cablevey-launches-cleandrop-and-cleantray-components-to-minimize-product-loss-and-downtime",
+   "f": null,
+   "dati": [
+    [
+     "Riduzione del trascinamento (CleanDrop, test su caffè macinato)",
+     "10 volte"
+    ],
+    [
+     "CleanTray",
+     "struttura in 3 pezzi"
+    ]
+   ],
+   "punti": [
+    "CleanDrop scuote i dischi in un tubo di scarico dedicato e stacca il materiale residuo",
+    "CleanTray recupera il prodotto nella stazione di rinvio e lo rimette nel circuito",
+    "Entrambi in retrofit su trasportatori Cablevey esistenti; CleanDrop richiede solo il cambio di un tubo",
+    "Già in uso in grandi stabilimenti di produzione del caffè"
+   ],
+   "nov": "Primi prodotti Cablevey dall'ingresso nel gruppo Akona Process Solutions"
+  },
+  {
+   "id": "premiertech",
+   "d": "2024-04",
+   "nome": "CHRONOS OMP-2090 B",
+   "tipo": "insacco",
+   "area": "mf",
+   "cosa": "Stazione di insacco automatica sviluppata con Bühler, fino a 900 sacchi/h con precisione di ±50 g.",
+   "per": "molitoria",
+   "s": "dic",
+   "u": "https://www.packagingstrategies.com/articles/104610-buhler-and-premier-tech-partner-to-announce-launch-of-new-fully-automatic-bagging-station",
+   "f": null,
+   "dati": [
+    [
+     "Capacità",
+     "fino a 900 sacchi/h (sacchi da 25 kg)"
+    ],
+    [
+     "Precisione",
+     "±50 g a 2σ (25 kg)"
+    ]
+   ],
+   "punti": [
+    "Stazione di insacco completamente automatica per sacchi a bocca aperta",
+    "Per prodotti polverosi e non scorrevoli",
+    "Nuovo sistema di apertura sacco e design igienico",
+    "Non venduta in USA, Canada e Unione Europea"
+   ],
+   "nov": "Aumenta capacità e precisione rispetto alle soluzioni tradizionali per molini"
+  },
+  {
+   "id": "premiertech",
+   "d": "2025-04",
+   "nome": "CHRONOS VPF Series",
+   "tipo": "insacco",
+   "area": "mf",
+   "cosa": "Insaccatrice per sacchi a valvola riprogettata con circa il 60% di parti mobili in meno, applicatore robotizzato e saldatura sul becco.",
+   "per": "alimentare e chimico",
+   "s": "dic",
+   "u": "https://www.foodengineeringmag.com/articles/102974-premier-tech-systems-and-automation-revamps-vpf-series-air-valve-bag-filling-machine",
+   "f": null,
+   "dati": [
+    [
+     "Parti mobili",
+     "-60%"
+    ]
+   ],
+   "punti": [
+    "Insaccatrice ad aria per sacchi a valvola, modello VPF-3000",
+    "Nuovo apri-sacco, applicatore robotizzato del sacco e saldatura sul becco con controllo in tempo reale",
+    "Per farine, spezie, granaglie, pellet, chimici fini e fertilizzanti",
+    "Accesso facile per la pulizia, poca formazione richiesta"
+   ],
+   "nov": "Riprogettata dopo tre anni di R&S: 60% di parti mobili in meno e meno ricambi"
+  },
+  {
+   "id": "premiertech",
+   "d": "2026-10",
+   "nome": "CHRONOS OMK Series",
+   "tipo": "confezionamento",
+   "area": "mf",
+   "cosa": "Riempitrice per buste preformate con cambi formato senza attrezzi.",
+   "per": "alimentare, farmaceutico e pet food",
+   "s": "dic",
+   "u": "https://www.linkedin.com/posts/premier-tech-systems-automation_premiertech-packexpo2026-cpg-activity-7517958829184045056-G6Pu",
+   "f": "PACK EXPO International 2026",
+   "punti": [
+    "Riempitrice e saldatrice per buste preformate, compatta",
+    "Gestisce vari prodotti e formati di busta preformata",
+    "Per alimentare, farmaceutico e pet food retail",
+    "Integrabile in linee Premier Tech complete, fino a incassettamento e pallettizzazione"
+   ],
+   "nov": "Prima macchina Premier Tech per il confezionamento primario"
+  },
+  {
+   "id": "payper",
+   "d": "2026-04",
+   "nome": "Sistema di riempimento bottom-up",
+   "tipo": "insacco",
+   "area": "mf",
+   "cosa": "Riempimento dal basso con altezza di caduta minore, meno polvere e nuovo telaio.",
+   "per": null,
+   "s": "dic",
+   "u": "https://www.worldfertilizer.com/product-news/02042026/payper-to-present-new-filling-system-at-interpack-2026/",
+   "f": "interpack 2026",
+   "punti": [
+    "Riempimento dal basso che riduce l'altezza di caduta del prodotto",
+    "Meno polvere e meno aria inglobata con polveri molto fini",
+    "Migliore stabilità del prodotto nel sacco",
+    "Nuovo telaio che semplifica pulizia e manutenzione"
+   ],
+   "nov": "Cambia la dinamica di riempimento tradizionale per i prodotti che tendono a fluidificarsi"
+  },
+  {
+   "id": "payper",
+   "d": "2026-10",
+   "nome": "Selezionatrice ponderale QW260",
+   "tipo": "ispezione",
+   "area": "mf",
+   "cosa": "Controllo peso con controllore MSX, OPC UA e correzione automatica della pesatrice.",
+   "per": null,
+   "s": "dic",
+   "u": "https://www.payper.com/payper-introduces-a-new-generation-of-checkweighing/",
+   "f": null,
+   "punti": [
+    "Nuovo controllore MSX: microcontrollore metrologico più PC industriale",
+    "Comunicazione OPC UA in tempo reale con la linea di insacco",
+    "Retroazione automatica alla pesatrice per correggere gli scostamenti senza fermare la produzione",
+    "Interfaccia Pulsar M con ricette, allarmi, log di tracciabilità e vista remota"
+   ],
+   "nov": "Nuova generazione di selezionatrici ponderali PAYPER basata sulla piattaforma MSX"
+  },
+  {
+   "id": "paglierani",
+   "d": "2026-10",
+   "nome": "Bilance ND-XXL",
+   "tipo": "dosaggio",
+   "area": "mf",
+   "cosa": "Bilance di controllo ad alta capacità per l'uso in area portuale.",
+   "per": "porti e rinfuse",
+   "s": "dic",
+   "u": "https://www.linkedin.com/posts/paglierani-s%2Er%2El%2E_maximum-efficiency-and-precision-in-port-side-activity-7513255637481361408-OJGy",
+   "f": null
+  },
+  {
+   "id": "duravant",
+   "d": "2024-06",
+   "nome": "Insaccatrici a bocca aperta nVenia VLA, VBA, VLR",
+   "tipo": "insacco",
+   "area": "mf",
+   "cosa": "Nuova linea nVenia di insaccatrici per sacchi a bocca aperta.",
+   "per": "mangimi, farine, fertilizzanti, sementi ed edilizia",
+   "s": "dic",
+   "u": "https://www.nvenia.com/news/press-releases/nvenia-a-duravant-company-announces-new-line-of-open-mouth-bagging-palletizing-equipment/",
+   "f": null,
+   "punti": [
+    "Tre modelli di insaccatrici a bocca aperta: VLA, VBA (film tubolare) e VLR",
+    "Per materiali scorrevoli e poco scorrevoli: polveri, sementi, inerti, mangimi anche dolci",
+    "Lanciate insieme a tre nuovi pallettizzatori e all'incappucciatrice VSH",
+    "Complementari alla gamma di insacco Hamer"
+   ]
+  },
+  {
+   "id": "duravant",
+   "d": "2024-06",
+   "nome": "Incappucciatrice nVenia VSH",
+   "tipo": "fasciatura",
+   "area": "mf",
+   "cosa": "Incappucciatrice stretch hood lanciata insieme alla nuova linea di insacco e pallettizzazione.",
+   "per": "mangimi, farine, fertilizzanti, sementi ed edilizia",
+   "s": "dic",
+   "u": "https://www.nvenia.com/news/press-releases/nvenia-a-duravant-company-announces-new-line-of-open-mouth-bagging-palletizing-equipment/",
+   "f": null,
+   "punti": [
+    "Incappucciatrice stretch hood VSH per proteggere i pallet di prodotti industriali in spedizione e stoccaggio",
+    "Lanciata con una nuova linea di insaccatrici open mouth (VLA, VBA, VLR) e tre nuovi pallettizzatori",
+    "Linea pensata per prodotti scorrevoli e poco scorrevoli: polveri, sementi, materiali edili, mangimi",
+    "Integrabile in linee esistenti o in una linea nuova completa"
+   ],
+   "nov": "Nuova offerta per il mercato nordamericano, complementare alla gamma di insacco Hamer già esistente."
+  },
+  {
+   "id": "haver",
+   "d": "2025-08",
+   "nome": "AMICUS DEPAL/PAL",
+   "tipo": "palettizzazione",
+   "area": "mf",
+   "cosa": "Famiglia di robot per depallettizzare e pallettizzare sacchi, fino a 6.000 sacchi/h in depallettizzazione.",
+   "per": null,
+   "s": "dic",
+   "u": "https://www.paper-world.com/en/newsdetail/haver-und-boecker-amicus-advanced-robot-family",
+   "f": null,
+   "dati": [
+    [
+     "Produzione DEPAL (con insaccatrice e applicatore)",
+     "fino a 6.000 sacchi/h"
+    ],
+    [
+     "Pacchi di sacchi vuoti",
+     "15-20 sacchi"
+    ]
+   ],
+   "punti": [
+    "DEPAL riconosce i pacchi di sacchi vuoti con visione e li porta all'applicatore automatico",
+    "Pinza propria che gestisce sacchi di misure diverse senza cambio utensile",
+    "PAL pallettizza sacchi, secchi, taniche e fusti; HMI per adattare contenitori e formati pallet",
+    "Entrambi possono servire due insaccatrici contemporaneamente, funzionamento 24/7"
+   ],
+   "nov": "Completa l'automazione della linea dal sacco vuoto al pallet pieno, riducendo interventi manuali."
+  },
+  {
+   "id": "haver",
+   "d": "2025-08",
+   "nome": "INTEGRA IVx",
+   "tipo": "insacco",
+   "area": "mf",
+   "cosa": "Insaccatrice igienica con funzioni di intelligenza artificiale.",
+   "per": null,
+   "s": "dic",
+   "u": "https://www.haverboecker.com/en/news-media/news/view-in-detail/haver-boecker-to-showcase-new-innovations-at-powtech-technopharm-2025/",
+   "f": "POWTECH 2025",
+   "punti": [
+    "Insaccatrice di nuova generazione con funzioni di intelligenza artificiale",
+    "Progettata per precisione e prestazioni igieniche",
+    "Compatibile con QUAT2RO: applicazione e riempimento sacco controllati, analisi in tempo reale con riconoscimento AI"
+   ]
+  },
+  {
+   "id": "haver",
+   "d": "2025-08",
+   "nome": "Behn+Bates ELEMENTRA BP EL-U",
+   "tipo": "insacco",
+   "area": "mf",
+   "cosa": "Riempitrice per big bag presentata come novità.",
+   "per": "alimentare",
+   "s": "dic",
+   "u": "https://www.haverboecker.com/en/news-media/news/view-in-detail/haver-boecker-to-showcase-new-innovations-at-powtech-technopharm-2025/",
+   "f": "POWTECH 2025",
+   "punti": [
+    "Riempitrice Behn + Bates per big bag, marchio food del gruppo Haver",
+    "Uso semplice, riempimento pulito e consolidamento efficiente per la pallettizzazione dei big bag"
+   ]
+  },
+  {
+   "id": "haver",
+   "d": "2026-01",
+   "nome": "INTEGRA IV",
+   "tipo": "insacco",
+   "area": "mf",
+   "cosa": "Serie di insaccatrici per sacchi a valvola fino a 4 becchi, pulizia più rapida del 50% e velocità più alta del 10%.",
+   "per": "minerali e chimica",
+   "s": "dic",
+   "u": "https://www.indexbox.io/blog/haver-boecker-integra-iv-valve-bag-packer-series-launched-for-clean-efficient-packing/",
+   "f": null,
+   "dati": [
+    [
+     "Becchi di riempimento",
+     "fino a 4"
+    ],
+    [
+     "Pulizia interna",
+     "fino a -50% di tempo"
+    ],
+    [
+     "Velocità",
+     "fino a +10%"
+    ],
+    [
+     "Pannello operatore",
+     "15,6 pollici touch"
+    ],
+    [
+     "Produzione con VALVEcheck",
+     "+10% in media"
+    ]
+   ],
+   "punti": [
+    "Sistema Plug n Pack: insaccatrice, applicatore e scarico integrati in una carenatura, preassemblati",
+    "Riempimento a turbina (IVT) o ad aria (IVL); pesatura MEC 4.0 in comunicazione con tutta la linea",
+    "Componenti critici sospesi, non a pavimento: design facile da lavare",
+    "Controlli QUAT2RO su sacco vuoto, valvola, rotture in riempimento e chiusura"
+   ],
+   "nov": "Braccio applicatore ora si muove anche in diagonale (+10% velocità); carenatura riprogettata riduce i tempi di pulizia fino al 50%."
+  },
+  {
+   "id": "coesia",
+   "d": "2025-08",
+   "nome": "MGS MatriX SL",
+   "tipo": "confezionamento",
+   "area": "mf",
+   "cosa": "Incartonatrice a carico laterale che fa scatole RSC, wraparound e vassoi, con cambio formato sotto i 10 minuti.",
+   "per": "alimentare, farmaceutico e cura persona",
+   "s": "dic",
+   "u": "https://foodindustryexecutive.com/2025/08/mgs-unveils-matrix-sl-side-load-case-packer-with-3-in-1-case-capability-at-pack-expo-las-vegas/",
+   "f": "PACK EXPO Las Vegas 2025",
+   "dati": [
+    [
+     "Cambio formato",
+     "meno di 10 minuti"
+    ],
+    [
+     "Ingombro con magazzino scatole",
+     "16,4 × 4 ft"
+    ],
+    [
+     "Formati scatola",
+     "3 in 1: RSC, wraparound, vassoi"
+    ]
+   ],
+   "punti": [
+    "Tre funzioni di incartonamento in una sola macchina, per velocità medio-alte",
+    "Gestisce astucci, bottiglie, buste, coppette, flow-pack e contenitori rigidi",
+    "Trasporto lineare Beckhoff XTS per scatole di misure e pesi diversi",
+    "Conforme GAMP per il farmaceutico; HMI OptiMate per cambi senza attrezzi"
+   ],
+   "nov": "Rispetto alla famiglia MatriX del 2010: velocità più alte, gamma di misure più ampia e più prodotti gestibili."
+  },
+  {
+   "id": "ima",
+   "d": "2024-02",
+   "nome": "IMA Sandbox e AlgoMarket",
+   "tipo": "digitale",
+   "area": "mf",
+   "cosa": "Piattaforma cloud per testare l'intelligenza artificiale e mercato di algoritmi per le macchine.",
+   "per": null,
+   "s": "dic",
+   "u": "https://www.packagingstrategies.com/articles/104502-ima-group-accelerates-digital-activities-with-two-new-ai-solutions",
+   "f": null,
+   "punti": [
+    "Sandbox: piattaforma cloud condivisa per sviluppare e testare algoritmi AI con i clienti",
+    "Analizza parametri macchina come corrente, pressione, temperatura e vibrazioni",
+    "AlgoMarket: mercato di algoritmi AI preconfigurati per il settore industriale"
+   ]
+  },
+  {
+   "id": "ima",
+   "d": "2026-04",
+   "nome": "Vegatronic 6400 ML",
+   "tipo": "confezionamento",
+   "area": "mf",
+   "cosa": "Confezionatrice verticale per sacchetti medi e grandi.",
+   "per": "ortofrutta fresca, surgelati e lattiero-caseario",
+   "s": "dic",
+   "u": "https://www.packagingeurope.com/the-ima-group-at-interpack-2026.md",
+   "f": "interpack 2026",
+   "punti": [
+    "Confezionatrice verticale (VFFS) a moto continuo per sacchetti medi e grandi",
+    "Struttura aperta igienica per pulizia e accessibilità complete",
+    "Gestisce più materiali e stili di sacchetto"
+   ]
+  },
+  {
+   "id": "ima",
+   "d": "2026-04",
+   "nome": "E-CO FLEX LIDDING",
+   "tipo": "confezionamento",
+   "area": "mf",
+   "cosa": "Chiude le scatole per e-commerce riducendone l'altezza fino a 400 mm.",
+   "per": "e-commerce",
+   "s": "dic",
+   "u": "https://www.packagingeurope.com/the-ima-group-at-interpack-2026.md",
+   "f": "interpack 2026",
+   "dati": [
+    [
+     "Riduzione altezza scatola",
+     "fino a 400 mm"
+    ],
+    [
+     "Formati gestiti",
+     "fino a 10 scatole e coperchi in modo casuale"
+    ]
+   ],
+   "punti": [
+    "Chiude scatole FEFCO 0200, vassoi e fondo automatico con coperchi su misura",
+    "Rileva l'altezza del prodotto in ogni scatola e la riduce di conseguenza",
+    "Non richiede imballi pre-cordonati"
+   ]
+  },
+  {
+   "id": "ima",
+   "d": "2026-04",
+   "nome": "TILE-X",
+   "tipo": "confezionamento",
+   "area": "mf",
+   "cosa": "Linea di riempimento e chiusura con trasporto a levitazione magnetica.",
+   "per": "biofarmaceutico",
+   "s": "dic",
+   "u": "https://www.packagingeurope.com/the-ima-group-at-interpack-2026.md",
+   "f": "interpack 2026",
+   "punti": [
+    "Linea di riempimento e chiusura asettica per componenti pronti all'uso",
+    "Trasporto a levitazione magnetica senza attrito, nessun rischio di generare particelle",
+    "Pensata per farmaci di alto valore: biofarmaceutici, terapie cellulari e geniche"
+   ],
+   "nov": "Porta la modularità nel riempimento asettico, cosa che la fonte definisce senza precedenti."
+  },
+  {
+   "id": "marchesini",
+   "d": "2026-05",
+   "nome": "ORBITA-L",
+   "tipo": "confezionamento",
+   "area": "mf",
+   "cosa": "Nuova riempitrice-tappatrice.",
+   "per": "farmaceutico",
+   "s": "dic",
+   "u": "https://manufacturingchemist.com/marchesini-group-unveils-orbita-l-filling-and-capping",
+   "f": "interpack 2026",
+   "dati": [
+    [
+     "Stazioni di tappatura",
+     "fino a 3"
+    ],
+    [
+     "Controllo peso",
+     "100% alla massima velocità"
+    ]
+   ],
+   "punti": [
+    "Riempie e tappa flaconi di liquidi non iniettabili con trasporto magnetico",
+    "Pinze sui carrelli magnetici si adattano da sole ai diametri, meno parti di cambio formato",
+    "Dosaggio con flussimetri di massa, volumetrici o pompe peristaltiche; integrata con CIP/SIP",
+    "Testa di tappatura servo-assistita con controllo continuo della coppia"
+   ],
+   "nov": "Unisce i vantaggi di una macchina a moto intermittente con la flessibilità di un trasporto magnetico."
+  },
+  {
+   "id": "marchesini",
+   "d": "2026-10",
+   "nome": "New Picking Station (NPS)",
+   "tipo": "altro",
+   "area": "mf",
+   "cosa": "Stazione di prelievo robotizzata con visione 3D e intelligenza artificiale.",
+   "per": null,
+   "s": "dic",
+   "u": "https://www.linkedin.com/posts/marchesinigroup_among-the-innovations-on-display-at-pack-activity-7518306348762030080-p5bv",
+   "f": "PACK EXPO International 2026",
+   "punti": [
+    "Stazione robotizzata sviluppata interamente in casa",
+    "Visione 3D con intelligenza artificiale per alimentare e manipolare prodotti ad altissima velocità"
+   ]
+  },
+  {
+   "id": "marchesini",
+   "d": "2026-11",
+   "nome": "MS 250",
+   "tipo": "confezionamento",
+   "area": "mf",
+   "cosa": "Bustinatrice conforme al regolamento PPWR che lavora i nuovi materiali sostenibili.",
+   "per": null,
+   "s": "dic",
+   "u": "https://www.linkedin.com/posts/marchesinigroup_the-new-ms-250-a-ppwr-compliant-sachet-packaging-activity-7525935148840996864-WGyd",
+   "f": null,
+   "dati": [
+    [
+     "Velocità meccanica",
+     "fino a 75 cicli/min"
+    ]
+   ],
+   "punti": [
+    "Bustinatrice verticale a moto intermittente per farmaceutico e nutraceutico",
+    "Lavora monomateriali PP e soluzioni a base carta, conformi al PPWR",
+    "Motori brushless senza trasmissioni a bagno d'olio: meno manutenzione",
+    "Accessibile tutta dal fronte; integrabile con impilatore robotizzato MS257 e manutenzione predittiva Morpheus"
+   ],
+   "nov": "Affianca la MS 235 (saldatura intermittente) e la AS 600 (saldatura continua); elimina le trasmissioni a bagno d'olio",
+   "u2": "https://packagingspeaksgreen.com/index.php/en/technologies/marchesini-groups-new-ms-250-sachet-packaging"
+  },
+  {
+   "id": "massini",
+   "d": "2026-09",
+   "nome": "Visual Pallet Design",
+   "tipo": "digitale",
+   "area": "mf",
+   "cosa": "Funzione per creare gli schemi di pallettizzazione trascinando i colli sul touchscreen.",
+   "per": null,
+   "s": "dic",
+   "u": "https://www.linkedin.com/posts/massini-industries_%F0%9D%97%9C%F0%9D%97%BB%F0%9D%97%BB%F0%9D%97%BC%F0%9D%98%83%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB-%F0%9D%97%AF%F0%9D%97%B2%F0%9D%97%B4%F0%9D%97%B6%F0%9D%97%BB%F0%9D%98%80-%F0%9D%98%84%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%B5-activity-7501595742407606273-QG0f",
+   "f": null,
+   "punti": [
+    "Schemi di pallettizzazione creati e modificati direttamente sul touchscreen",
+    "I sacchi si spostano con un semplice gesto di trascinamento (drag-and-drop)",
+    "Più flessibilità, uso più semplice e maggiore controllo dell'intero processo di pallettizzazione"
+   ]
+  },
+  {
+   "id": "massini",
+   "d": "2026-11",
+   "nome": "MIAL CLEAN Tubular Chain Conveyor",
+   "tipo": "trasporto",
+   "area": "mial",
+   "cosa": "Trasportatore a catena tubolare a tenuta di polvere, alternativa all'elevatore a tazze, con movimentazione delicata.",
+   "per": null,
+   "s": "dic",
+   "u": "https://www.linkedin.com/posts/mial-massini_did-you-know-our-new-%F0%9D%97%96%F0%9D%97%9F%F0%9D%97%98%F0%9D%97%94%F0%9D%97%A1-%F0%9D%97%A7%F0%9D%98%82%F0%9D%97%AF%F0%9D%98%82%F0%9D%97%B9%F0%9D%97%AE%F0%9D%97%BF-activity-7523340658103771136-CV1y",
+   "f": null,
+   "punti": [
+    "Alternativa all'elevatore a tazze per la movimentazione di materiali sfusi",
+    "Struttura chiusa a tenuta di polvere",
+    "Movimentazione delicata del prodotto e manutenzione ridotta",
+    "Si adatta a layout d'impianto complessi"
+   ],
+   "nov": "Rispetto all'elevatore a tazze tradizionale: chiuso a tenuta di polvere, più delicato sul prodotto e con meno manutenzione"
+  },
+  {
+   "id": "schubert",
+   "d": "2026-03",
+   "nome": "Nuova generazione TLM",
+   "tipo": "confezionamento",
+   "area": "mf",
+   "cosa": "Nuova generazione di macchine TLM con telaio più rigido, nuovi utensili pick and place ed EtherCAT.",
+   "per": null,
+   "s": "dic",
+   "u": "https://www.schubert.group/en/magazin/schubert-to-present-new-tlm-generation-and-a-clearly-structured-portfolio/",
+   "f": "interpack 2026",
+   "punti": [
+    "Telaio molto più rigido e nuovi utensili pick & place per più prestazioni in meno spazio",
+    "Più unità e trasporti nello stesso ingombro, con accessibilità migliorata",
+    "Comunicazione dei dispositivi passata da Sercos-III allo standard robotico EtherCAT",
+    "Nuovo sistema scanner modulare; presentata con un flowpacker a interpack"
+   ],
+   "nov": "Nuova struttura di macchina e di controllo: telaio più rigido, nuovi pick & place, EtherCAT al posto di Sercos-III"
+  },
+  {
+   "id": "schubert",
+   "d": "2026-03",
+   "nome": "lightline case packer",
+   "tipo": "confezionamento",
+   "area": "mf",
+   "cosa": "Incartonatrice della gamma lightline mostrata per la prima volta.",
+   "per": null,
+   "s": "dic",
+   "u": "https://www.schubert.group/en/magazin/schubert-to-present-new-tlm-generation-and-a-clearly-structured-portfolio/",
+   "f": "interpack 2026",
+   "punti": [
+    "Incartonatrice per scatole in cartoni wrap-around, mostrata per la prima volta",
+    "Pensata per compiti di confezionamento meno complessi e facilmente standardizzabili",
+    "Completa la serie lightline con astucciatrici, pick & place e flowpacker"
+   ],
+   "nov": "Prima incartonatrice wrap-around della serie lightline"
+  },
+  {
+   "id": "theegarten",
+   "d": "2026-03",
+   "nome": "FPC6",
+   "tipo": "confezionamento",
+   "area": "mf",
+   "cosa": "Flowpack con giunzione bobina al volo, saldatura trasversale senza attrezzi e cambio bobina a 150 m/min.",
+   "per": "cioccolato, dolciumi e barrette",
+   "s": "dic",
+   "u": "https://www.packagingeurope.com/theegarten-pactec-introduces-flow-wrapping-machine-for-confectionery-and-snack-bars/",
+   "f": null,
+   "dati": [
+    [
+     "Cambio bobina senza rallentare",
+     "fino a 150 m/min"
+    ]
+   ],
+   "punti": [
+    "Giunzione bobina al volo: basta posare un rotolo preparato con nastro adesivo",
+    "Gruppo di saldatura trasversale sostituibile senza attrezzi, guidato da HMI e riconosciuto in automatico",
+    "Saldatura a freddo, a caldo e cut-seam; preriscaldo per carta e monofilm riciclabili",
+    "Formati salvati nelle ricette; collegamento diretto all'astucciatrice BLM"
+   ],
+   "nov": "Eliminati l'infilaggio manuale della bobina e la regolazione manuale degli ingranaggi al cambio del gioco di saldatura"
+  },
+  {
+   "id": "rovema",
+   "d": "2026-03",
+   "nome": "BV Core 260",
+   "tipo": "confezionamento",
+   "area": "mf",
+   "cosa": "Confezionatrice verticale fino a 160 sacchetti/min, larghezze 50-260 mm, adatta a film riciclabili e carta.",
+   "per": "alimentare e beni di consumo",
+   "s": "dic",
+   "u": "https://www.rovema-na.com/news/introducing-rovemas-bv-core-260",
+   "f": null,
+   "dati": [
+    [
+     "Velocità",
+     "fino a 160 sacchetti/min"
+    ],
+    [
+     "Forza di saldatura max",
+     "6.000 N"
+    ],
+    [
+     "Larghezza sacchetto",
+     "50–260 mm"
+    ]
+   ],
+   "punti": [
+    "Funziona in modo affidabile con film riciclabili e a base carta",
+    "Struttura in acciaio inox per ambienti gravosi",
+    "Cuscino, fondo quadro, stand-up pouch e soffiettati",
+    "HMI con tasti macro, infilaggio guidato del film e rilevamento automatico fine bobina"
+   ],
+   "nov": "Porta la base della serie BVC ad alte prestazioni in un segmento più accessibile, per chi esce da macchine entry-level"
+  },
+  {
+   "id": "somic",
+   "d": "2026-05",
+   "nome": "SOMIC 202",
+   "tipo": "confezionamento",
+   "area": "mf",
+   "cosa": "Incartonatrice di ingresso gamma per scatole RSC o fustellati piani, fino a 20 confezioni/min.",
+   "per": null,
+   "s": "dic",
+   "u": "https://www.packagingeurope.com/somic-at-interpack-2026.md",
+   "f": "interpack 2026",
+   "dati": [
+    [
+     "Produttività",
+     "fino a 20 confezioni/min"
+    ]
+   ],
+   "punti": [
+    "Incartonatrice compatta e robusta per il segmento a bassa produttività",
+    "Configurabile per scatole RSC o fustellati piani",
+    "Gestisce vassoi e cartoni wrap-around nei formati comuni",
+    "Primo passo accessibile nel confezionamento secondario automatico"
+   ]
+  },
+  {
+   "id": "ulma",
+   "d": "2025-03",
+   "nome": "Termoformatrici TFX",
+   "tipo": "confezionamento",
+   "area": "mf",
+   "cosa": "Termoformatrici con produttività più alta del 10%, ciclo di vuoto più breve del 20% e verifica stampi RFID.",
+   "per": "alimentare",
+   "s": "dic",
+   "u": "https://www.ulmapackaging.com/en/news/ulma-packaging-unveils-high-performance-tfx-thermoformers-to-meet-evolving-market-demands",
+   "f": null,
+   "dati": [
+    [
+     "Produttività",
+     "fino a +10%"
+    ],
+    [
+     "Tempo ciclo di vuoto",
+     "fino a -20%"
+    ]
+   ],
+   "punti": [
+    "Riconoscimento RFID di stampi e utensili di taglio in base a formato e ricetta",
+    "Cambio automatico di bobine film ed etichette, altezza vaschetta da touchscreen",
+    "Better Form X per film di fondo più sottili e Better Seal X per materiali riciclabili",
+    "Monitoraggio consumi di film, energia, aria e gas con report PDF a fine lotto"
+   ],
+   "nov": "Sincronizzazione dei movimenti (+10% produttività) e nuovo sistema di vuoto (-20% tempo ciclo)"
+  },
+  {
+   "id": "ulma",
+   "d": "2025-05",
+   "nome": "FM 400",
+   "tipo": "confezionamento",
+   "area": "mf",
+   "cosa": "Flowpack per atmosfera modificata fino a 150 pezzi/min, lavabile.",
+   "per": "alimenti freschi",
+   "s": "dic",
+   "u": "https://www.packagingeurope.com/ulma-packaging-launches-new-flow-wrapper-for-high-speed-map-applications.md",
+   "f": null,
+   "dati": [
+    [
+     "Produttività",
+     "fino a 150 confezioni/min"
+    ],
+    [
+     "Protezione elettronica esterna",
+     "IP66 o superiore"
+    ],
+    [
+     "Touchscreen",
+     "10\""
+    ]
+   ],
+   "punti": [
+    "Testa di saldatura Long-Dwell per confezioni ermetiche ad alta velocità",
+    "Acciaio inox e piastra verticale per lavaggi con acqua calda e chimici",
+    "Configurabile con bobina sopra, sotto o saldatura laterale",
+    "Collegabile a MES, ERP e SCADA, con monitoraggio OEE e assistenza remota"
+   ]
+  },
+  {
+   "id": "mespack",
+   "d": "2026-05",
+   "nome": "HKE Series",
+   "tipo": "confezionamento",
+   "area": "mf",
+   "cosa": "Piattaforma orizzontale per buste fino a 225-240 buste/min con cambio formato di circa 5 minuti.",
+   "per": null,
+   "s": "dic",
+   "u": "https://thepackman.in/mespack-launches-hke-series-horizontal-packaging-platform/",
+   "f": "interpack 2026",
+   "dati": [
+    [
+     "Velocità buste preformate (HKE SC)",
+     "fino a 225 buste/min"
+    ],
+    [
+     "Velocità da bobina",
+     "fino a 240 buste/min"
+    ],
+    [
+     "Cambio formato preformate",
+     "da 5 min"
+    ],
+    [
+     "Cambio formato da bobina",
+     "circa 20 min"
+    ]
+   ],
+   "punti": [
+    "Giostra verticale elettronica a moto asincrono che tiene ogni busta per tutto il ciclo",
+    "Configurazioni duplex, triplex e quadruplex; da bobina, preformate o combinate",
+    "Polveri, granuli, liquidi, solidi e pod; materiali recyclable-ready e versione washdown",
+    "Piattaforma digitale Athena: ricette, monitoraggio, assistenza remota, manutenzione preventiva"
+   ],
+   "nov": "Trasporto, riempimento e saldatura disaccoppiati: ogni stazione si ottimizza da sola invece di seguire un unico ritmo"
+  },
+  {
+   "id": "mpe",
+   "d": "2026-08",
+   "nome": "Portable Chain-Vey",
+   "tipo": "trasporto",
+   "area": "mial",
+   "cosa": "Trasportatore a catena tubolare mobile con comandi a bordo.",
+   "per": null,
+   "s": "dic",
+   "u": "https://www.mpechicago.com/pack-expo-international-2026-visit-the-mpe-booth/",
+   "f": "PACK EXPO International 2026",
+   "punti": [
+    "Trasportatore tubolare a catena chiuso su telaio mobile con comandi a bordo",
+    "Sistema preassemblato",
+    "Per processi che cambiano, capacità immediata, materiali speciali o dove non serve una linea fissa"
+   ]
+  }
+ ]
+}

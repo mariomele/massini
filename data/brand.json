@@ -1,0 +1,3730 @@
+{
+ "n": "Dalla v1 (rep.json e lgcolori.json, novembre 2026): fondazione, architettura dei marchi, premi e colori dei loghi con la fonte di ognuno. I giudizi sui loghi sono del panel in brandx.json.",
+ "az": {
+  "massini": {
+   "logo": {
+    "f": "logos/massini.png",
+    "s": "dic",
+    "u": "https://www.massiniindustries.com/wp-content/uploads/2024/11/logo-massini.png",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#df6e27",
+     "#15437a"
+    ],
+    "s": "dic",
+    "u": "https://www.massiniindustries.com/wp-content/uploads/2024/11/logo-massini.png",
+    "n": "misurati sul file del logo, sfumatura arancio-blu"
+   },
+   "yr": {
+    "v": 1976,
+    "s": "dic",
+    "u": "https://www.massiniindustries.com/company/",
+    "n": "I tre fratelli Ilario, Antonio e Loris Massini aprono un'officina artigiana ad Assisi; MIAL nasce poi come impresa di famiglia (i dati strutturati del sito MIAL indicano foundingDate 1977)"
+   },
+   "arch": {
+    "tipo": "endorsed",
+    "marchi": [
+     "MIAL",
+     "MF TECNO"
+    ],
+    "s": "dic",
+    "u": "https://www.massiniindustries.com/brands/",
+    "n": "MIAL e MF TECNO hanno nome, logo e colore propri (arancione e blu) e sotto il marchio la firma 'A Massini Industries brand'."
+   },
+   "giudizio": {
+    "legg": 4,
+    "dist": 3,
+    "coer": 4,
+    "dis": 4,
+    "n": "Wordmark MASSINI in sans geometrico con la M spezzata e gradiente arancio-blu che fonde i colori di MIAL e MF TECNO: curato e coerente con i sotto-marchi, ma il gradiente perde forza in piccolo e in monocromia."
+   }
+  },
+  "buhler": {
+   "logo": {
+    "f": "logos/buhler.png",
+    "s": "dic",
+    "u": "https://www.buhlergroup.com/etc.clientlibs/buhlergroup/clientlibs/clientlibs-base/resources/images/new%20navigation%20icons/Logo.svg",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [],
+    "s": "dic",
+    "u": "https://www.buhlergroup.com/etc.clientlibs/buhlergroup/clientlibs/clientlibs-base/resources/images/new%20navigation%20icons/Logo.svg",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1860,
+    "s": "dic",
+    "u": "https://www.buhlergroup.com/global/en/purpose-community/about-buhler.html",
+    "n": "Il 10 febbraio 1860 Adolf Bühler apre a Uzwil una fonderia di ghisa con due dipendenti"
+   },
+   "arch": {
+    "tipo": "branded house",
+    "marchi": [
+     "Bühler",
+     "Leybold Optics"
+    ],
+    "s": "dic",
+    "u": "https://www.buhlergroup.com/global/en/about-us.html",
+    "n": "Tutte le attività, dai mangimi alla pressofusione, escono con il solo marchio Bühler; nomi acquisiti come Leybold Optics restano solo come linee tecnologiche dentro il sito Bühler."
+   },
+   "premi": {
+    "v": [
+     "2025: China-Switzerland Business Awards: Innovation Pioneer Award (vincitore) per la soluzione di pressofusione Carat 920",
+     "2025: China-Switzerland Business Awards: secondo posto nel Digital Transformation Award (Bühler SmarT per la torrefazione del caffè) e riconoscimento 'Legacy' per i 165 anni di storia industriale"
+    ],
+    "s": "dic",
+    "u": "https://www.buhlergroup.com/global/en/media/media-releases/buehler-wins-at-the-china-switzerland-business-awards.html",
+    "n": "ogni premio ha la sua fonte nella pagina Standing"
+   },
+   "giudizio": {
+    "legg": 4,
+    "dist": 4,
+    "coer": 5,
+    "dis": 3,
+    "n": "Lettering BÜHLER in corsivo bold (sul sito in versione bianca su foto) con il segno a mezzaluna e la linea orizzontale: riconoscibile e usato identico su tutto il gruppo, ma di impianto classico più che contemporaneo."
+   }
+  },
+  "andritz": {
+   "logo": {
+    "f": "logos/andritz.png",
+    "s": "dic",
+    "u": "https://www.andritz.com/resource/blob/392/177201e8778299a353f0dfe0b2a0741c/andritz-logo-icon.webp",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#026eb1"
+    ],
+    "s": "dic",
+    "u": "https://www.andritz.com/resource/blob/392/177201e8778299a353f0dfe0b2a0741c/andritz-logo-icon.webp",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1852,
+    "s": "dic",
+    "u": "https://www.andritz.com/group-en/about-us",
+    "n": "Fondata nel 1852 (Founded in 1852, pagina About us)"
+   },
+   "arch": {
+    "tipo": "branded house",
+    "marchi": [
+     "ANDRITZ Schuler",
+     "Metris"
+    ],
+    "s": "dic",
+    "u": "https://www.schulergroup.com/",
+    "n": "Ogni divisione (Feed & Biofuel compresa) porta il nome ANDRITZ e anche la tedesca Schuler è diventata ANDRITZ Schuler, con i comunicati spostati su andritz.com."
+   },
+   "premi": {
+    "v": [
+     "2024: Microsoft Intelligent Manufacturing Award 2024, categoria 'Disrupt!', per le soluzioni digitali per cartiere autonome",
+     "2025: Celonis Game Changer Social Impact Award 2025"
+    ],
+    "s": "dic",
+    "u": "https://www.andritz.com/newsroom-en/automation/2024-03-18-mima-award-group",
+    "n": "ogni premio ha la sua fonte nella pagina Standing"
+   },
+   "giudizio": {
+    "legg": 4,
+    "dist": 4,
+    "coer": 5,
+    "dis": 3,
+    "n": "Wordmark ANDRITZ blu con lettere tagliate su misura (A e N fuse, i minuscola): molto riconoscibile e applicato a tutte le divisioni, ma con un disegno anni Novanta mai aggiornato."
+   }
+  },
+  "wenger": {
+   "logo": {
+    "f": "logos/wenger.png",
+    "s": "dic",
+    "u": "https://wenger.com/images/logo@2x.png",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#3571ff"
+    ],
+    "s": "dic",
+    "u": "https://wenger.com/images/logo@2x.png",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1935,
+    "s": "dic",
+    "u": "https://wenger.com/about",
+    "n": "Joe e Lou Wenger fondano la Wenger Mixer Company a Sabetha, Kansas, durante il Dust Bowl"
+   },
+   "arch": {
+    "tipo": "branded house",
+    "marchi": [
+     "JBT Marel Wenger"
+    ],
+    "s": "dic",
+    "u": "https://wenger.com/",
+    "n": "Su wenger.com il logo è il lockup JBT Marel con 'Wenger' come descrittore sotto: domina il marchio del gruppo e Wenger diventa una linea di prodotto."
+   },
+   "giudizio": {
+    "legg": 4,
+    "dist": 3,
+    "coer": 4,
+    "dis": 4,
+    "n": "Lockup JBT Marel (simbolo a croce e sans moderno blu elettrico) con 'Wenger' in sans leggero sotto: pulito e allineato al gruppo, ma il nome Wenger perde identità propria."
+   }
+  },
+  "clextral": {
+   "logo": {
+    "f": "logos/clextral.png",
+    "s": "dic",
+    "u": "https://www.clextral.com/app/themes/clextral2021/assets/img/svg/logo-clextral-blue-header.svg",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#023b49"
+    ],
+    "s": "dic",
+    "u": "https://www.clextral.com/app/themes/clextral2021/assets/img/svg/logo-clextral-blue-header.svg",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1956,
+    "s": "dic",
+    "u": "https://www.clextral.com/research-innovation/",
+    "n": "Fondata nel 1956 a Firminy (Francia)"
+   },
+   "arch": {
+    "tipo": "branded house",
+    "marchi": [
+     "Clextral"
+    ],
+    "s": "dic",
+    "u": "https://www.clextral.com/",
+    "n": "Estrusori, pompe e linee complete escono tutti col solo marchio Clextral; la capogruppo Legris Industries non compare sul sito."
+   },
+   "giudizio": {
+    "legg": 4,
+    "dist": 4,
+    "coer": 4,
+    "dis": 3,
+    "n": "Wordmark CLEXTRAL petrolio scuro con la X in negativo dentro un'ellisse che richiama la doppia vite: segno proprio e leggibile, disegno solido ma non recente."
+   }
+  },
+  "ottevanger": {
+   "logo": {
+    "f": "logos/ottevanger.png",
+    "s": "dic",
+    "u": "https://www.ottevanger.com/wp-content/themes/theme/img/logo.svg",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#d70c21"
+    ],
+    "s": "dic",
+    "u": "https://www.ottevanger.com/wp-content/themes/theme/img/logo.svg",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1909,
+    "s": "dic",
+    "u": "https://www.ottevanger.com/",
+    "n": "Attiva dal 1909 (data riportata anche nel marchio 'Since 1909')"
+   },
+   "arch": {
+    "tipo": "branded house",
+    "marchi": [
+     "Ottevanger"
+    ],
+    "s": "dic",
+    "u": "https://www.triottgroup.com/",
+    "n": "Dal 2026 il gruppo Triott riunisce Ottevanger, PTN, Almex, IVS e Inteqnion sotto l'unico nome Ottevanger, con la capogruppo Triott in secondo piano."
+   },
+   "giudizio": {
+    "legg": 4,
+    "dist": 4,
+    "coer": 4,
+    "dis": 3,
+    "n": "Quadrato rosso con mulino e ruote dentate e la scritta 'Since 1909', accanto a un lettering nero condensato: identità olandese forte e coerente col sito, ma lo stile è rétro e la dicitura nel quadrato sparisce in piccolo."
+   }
+  },
+  "coperion": {
+   "logo": {
+    "f": "logos/coperion.png",
+    "s": "dic",
+    "u": "https://www.coperion.com/media/zbsdbxya/coperion_logo.svg",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#6ba3c2"
+    ],
+    "s": "dic",
+    "u": "https://www.coperion.com/media/zbsdbxya/coperion_logo.svg",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 2001,
+    "s": "dic",
+    "u": "https://plasticker.de/Plastics_News_6318_Coperion_Fusion_of_two_group_companies_Coperion_Werner_+_Pfleiderer_and_Coperion_Waeschle",
+    "n": "Il nome Coperion nasce nel 2001 riunendo Werner & Pfleiderer e Waeschle; il ramo material handling di Weingarten (ex Waeschle) compie 125 anni nel 2025"
+   },
+   "arch": {
+    "tipo": "ibrida",
+    "marchi": [
+     "Coperion K-Tron",
+     "Herbold Meckesheim",
+     "Kemutec",
+     "Mucon"
+    ],
+    "s": "dic",
+    "u": "https://www.coperion.com/en/about-us",
+    "n": "Alcuni marchi portano il prefisso Coperion (Coperion K-Tron), altri acquisiti tengono nome e logo propri (Herbold Meckesheim, Kemutec, Mucon) affiancati sul sito Coperion."
+   },
+   "giudizio": {
+    "legg": 3,
+    "dist": 2,
+    "coer": 3,
+    "dis": 3,
+    "n": "Wordmark 'coperion' minuscolo nero con un arco azzurro a mezzaluna: ordinato ma generico, e l'arco chiaro e il tratto sottile si leggono male in piccolo."
+   }
+  },
+  "vanaarsen": {
+   "logo": {
+    "f": "logos/vanaarsen.png",
+    "s": "dic",
+    "u": "https://vanaarsen.com/wp-content/uploads/2024/09/logo.png",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#ef7b22",
+     "#35385a"
+    ],
+    "s": "dic",
+    "u": "https://vanaarsen.com/wp-content/uploads/2024/09/logo.png",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1949,
+    "s": "dic",
+    "u": "https://vanaarsen.com/about-us/",
+    "n": "Attiva dal 1949 a Panheel (Paesi Bassi)"
+   },
+   "arch": {
+    "tipo": "branded house",
+    "marchi": [
+     "Van Aarsen"
+    ],
+    "s": "dic",
+    "u": "https://vanaarsen.com/about-us/",
+    "n": "Un solo marchio Van Aarsen su macchine e impianti (colori macchina invariati dal 2007); sul sito Van Aarsen e su triottgroup.com non risulta alcun legame con il gruppo Triott."
+   },
+   "giudizio": {
+    "legg": 3,
+    "dist": 3,
+    "coer": 4,
+    "dis": 4,
+    "n": "Spiga di grano arancione stilizzata tra 'Van' leggero e 'Aarsen' in blu notte, con 'Feed Mill Technology' sotto: restyling pulito e coerente con l'arancio delle macchine, ma la spiga è un simbolo comune nel settore e le diciture piccole non reggono in piccolo."
+   }
+  },
+  "famsun": {
+   "logo": {
+    "f": "logos/famsun.png",
+    "s": "dic",
+    "u": "https://en.famsun.com/uploads/upload/images/20260728/bc6496aac4a5cdb5da5c90c494d9c2b7.svg",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#ff8c32"
+    ],
+    "s": "dic",
+    "u": "https://en.famsun.com/uploads/upload/images/20260728/bc6496aac4a5cdb5da5c90c494d9c2b7.svg",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1967,
+    "s": "dic",
+    "u": "https://baike.baidu.com/en/item/FAMSUN%20Group/4900920",
+    "n": "origini nel 1967 come Muyang Group; dal 2015 attività trasferite sotto il nome FAMSUN"
+   },
+   "arch": {
+    "tipo": "branded house",
+    "marchi": [],
+    "s": "dic",
+    "u": "https://en.famsun.com/about-us.html",
+    "n": "Un solo marchio FAMSUN copre mangimifici, estrusione pet food, stoccaggio e servizi, senza sotto-marchi di prodotto visibili."
+   },
+   "premi": {
+    "v": [
+     "2022: VICTAM Animal Feed Innovation Award, categoria Acquacoltura, per il polverizzatore verticale SWFL170",
+     "2022: Distinction Award agli AFTaN/GRAPAS Innovation Awards per un essiccatore a risparmio energetico",
+     "2025: Feed Milling Industry Award a VICTAM LATAM 2025 per l'innovazione tecnica",
+     "2026: Menzione 'highly commended' agli AFTaN Awards di VICTAM International 2026 per il sistema di controllo della pellettatrice senza operatore"
+    ],
+    "s": "dic",
+    "u": "https://victaminternational.com/exhibiting/animal-feed-awards-2022",
+    "n": "ogni premio ha la sua fonte nella pagina Standing"
+   },
+   "giudizio": {
+    "legg": 4,
+    "dist": 3,
+    "coer": 4,
+    "dis": 4,
+    "n": "Logotipo FAMSUN in arancione, bastoni pesanti con tagli sulle lettere: si legge bene anche piccolo e l'arancione lo stacca un po' dal blu tipico del settore, ma resta un wordmark senza simbolo."
+   }
+  },
+  "cablevey": {
+   "logo": {
+    "f": "logos/cablevey.png",
+    "s": "dic",
+    "u": "https://cablevey.com/wp-content/uploads/2023/04/Cablevey-Conveyors-logo-WS.webp",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#1d3958",
+     "#88bb5a"
+    ],
+    "s": "dic",
+    "u": "https://cablevey.com/wp-content/uploads/2023/04/Cablevey-Conveyors-logo-WS.webp",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1971,
+    "s": "dic",
+    "u": "https://www.linkedin.com/company/cablevey-conveyors",
+    "n": "azienda familiare fondata nel 1971 per il trasporto di granaglie e sementi; dal 2021 di May River Capital"
+   },
+   "arch": {
+    "tipo": "endorsed",
+    "marchi": [
+     "Cablevey",
+     "Kason",
+     "Marion",
+     "Spiroflow"
+    ],
+    "s": "dic",
+    "u": "https://akonasolutions.com/aftersales/",
+    "n": "Cablevey resta marchio di prodotto ma ora si presenta come 'Cablevey by Akona', dentro Akona Process Solutions insieme a Kason, Marion e Spiroflow."
+   },
+   "giudizio": {
+    "legg": 3,
+    "dist": 3,
+    "coer": 2,
+    "dis": 2,
+    "n": "Badge rettangolare blu con 'Cablevey' bianco e 'CONVEYORS' verde a dischi, più payoff 'The Gentle Way to Convey': l'idea del cavo a dischi è riconoscibile, ma ombre e smussi sono datati e il sito convive con il nuovo marchio Akona."
+   }
+  },
+  "concetti": {
+   "logo": {
+    "f": "logos/concetti.png",
+    "s": "dic",
+    "u": "https://www.concetti.com/images/icone_home/logo_concetti.png",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#c70237"
+    ],
+    "s": "dic",
+    "u": "https://www.concetti.com/images/icone_home/logo_concetti.png",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1918,
+    "s": "dic",
+    "u": "https://www.concetti.com/the-company",
+    "n": "officina artigiana di Domenico Concetti nel 1918; macchine per l'insacco dal 1975"
+   },
+   "arch": {
+    "tipo": "branded house",
+    "marchi": [],
+    "s": "dic",
+    "u": "https://www.concetti.com/the-company",
+    "n": "Tutte le linee di pesatura, insacco e pallettizzazione escono con il solo marchio Concetti."
+   },
+   "premi": {
+    "v": [
+     "2024: 4° posto nella categoria TIGRE (fatturato 50–100 M€) al Best Value Award 2024"
+    ],
+    "s": "dic",
+    "u": "https://www.concetti.com/events/124-news/1327-concetti-wins-4th-place-at-best-value-awar",
+    "n": "ogni premio ha la sua fonte nella pagina Standing"
+   },
+   "giudizio": {
+    "legg": 4,
+    "dist": 3,
+    "coer": 4,
+    "dis": 4,
+    "n": "Simbolo a 'C' rosso e bianco con logotipo CONCETTI e payoff 'Embracing your idea': pulito e leggibile, il payoff sparisce a piccole dimensioni e la C circolare è un segno abbastanza comune."
+   }
+  },
+  "statec": {
+   "logo": {
+    "f": "logos/statec.png",
+    "s": "dic",
+    "u": "https://a.storyblok.com/f/231834/1320x250/30dc0848a2/stb-wtext-white-1.png",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [],
+    "s": "dic",
+    "u": "https://a.storyblok.com/f/231834/1320x250/30dc0848a2/stb-wtext-white-1.png",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 2008,
+    "s": "dic",
+    "u": "https://www.statec-binder.com/en/news-events/news/10-years-statec-binder",
+    "n": "STATEC BINDER nasce il 31 ottobre 2008 dalla joint venture tra Statec e il ramo imballaggio di Binder+Co; Statec ha radici più antiche (oltre 45 anni di esperienza dichiarati)"
+   },
+   "arch": {
+    "tipo": "endorsed",
+    "marchi": [
+     "PRINCIPAC",
+     "ACROPAC",
+     "CERTOPAC",
+     "PRINCIPAL"
+    ],
+    "s": "dic",
+    "u": "https://www.binder-co.com/fileadmin-binder/user_upload/Unternehmen/Geschaeftsberichte/Binder_Co_Geschaeftsbericht_2024.pdf",
+    "n": "È il marchio con cui il gruppo Binder+Co vende l'imballaggio ('Unter der Marke Statec Binder'): il nome della capogruppo è dentro il marchio e le macchine hanno nomi propri."
+   },
+   "premi": {
+    "v": [
+     "2023: Titolo 'Leitbetrieb Austria' (azienda leader, marchio di qualità del servizio); profilo Leitbetriebe pubblicato a luglio 2023",
+     "2026: Medaglia di bronzo EcoVadis per la sostenibilità (top 35% delle aziende valutate), valida fino ad aprile 2027"
+    ],
+    "s": "dic",
+    "u": "https://www.leitbetrieb.com/at/leitbetrieb/statec-binder-gmbh/",
+    "n": "ogni premio ha la sua fonte nella pagina Standing"
+   },
+   "giudizio": {
+    "legg": 3,
+    "dist": 3,
+    "coer": 3,
+    "dis": 3,
+    "n": "Monogramma SB dentro una sagoma a sacco con piramide di punti, logotipo STATEC BINDER e payoff lungo: il simbolo richiama sacco e pallet, ma il payoff e i dettagli si perdono in piccolo."
+   }
+  },
+  "premiertech": {
+   "logo": {
+    "f": "logos/premiertech.png",
+    "s": "dic",
+    "u": "https://www.premiertech.com/sites/ptg_pt/themes/custom/ptbase_child/logo.svg",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [],
+    "s": "dic",
+    "u": "https://www.premiertech.com/sites/ptg_pt/themes/custom/ptbase_child/logo.svg",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1923,
+    "s": "dic",
+    "u": "https://www.premiertech.com/sites/ptg_pt/files/2024-07/Premier_Tech_Report_2024_0.pdf",
+    "n": "presente nel settore originario (torba) dal 1923, diversificata dal 1990; centenario celebrato nel 2023"
+   },
+   "arch": {
+    "tipo": "ibrida",
+    "marchi": [
+     "PT Chronos",
+     "TOMA",
+     "PRO-MIX",
+     "C-I-L",
+     "Wilson",
+     "Alaskan",
+     "Agtiv",
+     "Van der Knaap",
+     "Ecoflo",
+     "Rewatec",
+     "Ecoprocess",
+     "Calona",
+     "Mirego",
+     "Liveline"
+    ],
+    "s": "dic",
+    "u": "https://www.premiertech.com/what-we-do",
+    "n": "I gruppi d'affari portano il marchio Premier Tech/PT (PT Systems and Automation, PT Water and Environment…), ma consumer, horticulture e digital usano marchi propri come PRO-MIX, Wilson o Mirego."
+   },
+   "giudizio": {
+    "legg": 4,
+    "dist": 4,
+    "coer": 4,
+    "dis": 5,
+    "n": "Monogramma 'P' geometrico con logotipo PREMIER TECH su due righe, in bianco su rosso: disegno curato e attuale, il monogramma funziona da solo anche piccolo; i marchi consumer restano però fuori da questo sistema."
+   }
+  },
+  "payper": {
+   "logo": {
+    "f": "logos/payper.png",
+    "s": "dic",
+    "u": "https://www.payper.com/wp-content/uploads/2023/12/PAYPER_logo.svg",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#ef3340"
+    ],
+    "s": "dic",
+    "u": "https://www.payper.com/wp-content/uploads/2023/12/PAYPER_logo.svg",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1973,
+    "s": "dic",
+    "u": "https://www.payper.com/about-us/",
+    "n": "fondata nel 1973 a Lleida con il primo sistema di pesatura per l'industria dei fertilizzanti"
+   },
+   "arch": {
+    "tipo": "branded house",
+    "marchi": [],
+    "s": "dic",
+    "u": "https://www.payper.com/about-us/",
+    "n": "Linee di insacco, pallettizzazione e protezione pallet sono tutte vendute con il solo marchio PAYPER."
+   },
+   "giudizio": {
+    "legg": 4,
+    "dist": 4,
+    "coer": 4,
+    "dis": 4,
+    "n": "Logotipo PAYPER rosso, molto pesante, con tagli tipo stencil e una Y a triangolo: si riconosce subito e regge bene in piccolo, anche se è solo un wordmark."
+   }
+  },
+  "fragola": {
+   "logo": {
+    "f": "logos/fragola.png",
+    "s": "dic",
+    "u": "https://www.fragolaspa.com/wp-content/uploads/2025/10/LOGO-fragola.svg",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#0481c6"
+    ],
+    "s": "dic",
+    "u": "https://www.fragolaspa.com/wp-content/uploads/2025/10/LOGO-fragola.svg",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1961,
+    "s": "dic",
+    "u": "https://www.fragolaspa.com/en/company/",
+    "n": "fondata ad Assisi nel 1961 dai fratelli Gino e Nello Fragola"
+   },
+   "arch": {
+    "tipo": "branded house",
+    "marchi": [],
+    "s": "dic",
+    "u": "https://www.feed-mills.com/",
+    "n": "Mangimifici, impianti pet food e premix sono tutti venduti come Fragola, anche sul secondo dominio feed-mills.com."
+   },
+   "giudizio": {
+    "legg": 4,
+    "dist": 2,
+    "coer": 3,
+    "dis": 3,
+    "n": "Simbolo a squadre grigia e blu con quadratino rosso accanto a FRAGOLA in bastoni blu: ordinato e leggibile, ma il segno geometrico è molto simile a tanti marchi industriali generici."
+   }
+  },
+  "paglierani": {
+   "logo": {
+    "f": "logos/paglierani.png",
+    "s": "dic",
+    "u": "https://www.paglierani.com/images/logo-paglierani1.png",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#e30a17",
+     "#154797",
+     "#d6a0ae"
+    ],
+    "s": "dic",
+    "u": "https://www.paglierani.com/images/logo-paglierani1.png",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1926,
+    "s": "dic",
+    "u": "https://www.paglierani.com/en/company/history/",
+    "n": "fondata nel 1926 da Fernando Paglierani"
+   },
+   "arch": {
+    "tipo": "branded house",
+    "marchi": [],
+    "s": "dic",
+    "u": "https://www.world-grain.com/articles/17857-ocrim-enhances-partnerships",
+    "n": "Le macchine escono tutte con marchio Paglierani; Ocrim, che ha una quota nella società, compare accanto solo come partner, senza dicitura 'an Ocrim company'."
+   },
+   "giudizio": {
+    "legg": 3,
+    "dist": 3,
+    "coer": 3,
+    "dis": 2,
+    "n": "Monogramma 'P' blu a forma di pallet con PAGLIERANI rosso condensato e payoff 'mechatronics at its best': il simbolo è riconoscibile, ma l'accostamento blu-rosso e il file raster da 200 px lo fanno sembrare datato."
+   }
+  },
+  "duravant": {
+   "logo": {
+    "f": "logos/duravant.png",
+    "s": "dic",
+    "u": "https://www.duravant.com/wp-content/themes/duravant/dist/svgs/logo.svg",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#303d4c",
+     "#79cee6"
+    ],
+    "s": "dic",
+    "u": "https://www.duravant.com/wp-content/themes/duravant/dist/svgs/logo.svg",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 2014,
+    "s": "dic",
+    "u": "https://www.duravant.com/news/duravant-debuts/",
+    "n": "nome e marchio Duravant lanciati nel 2014 (rinomina di un gruppo che dichiara oltre 100 anni di storia operativa)"
+   },
+   "arch": {
+    "tipo": "endorsed",
+    "marchi": [
+     "nVenia",
+     "Hamer",
+     "Fischbein",
+     "Arpac",
+     "Mespack",
+     "Pattyn",
+     "Wulftec",
+     "T-TEK",
+     "Marlen",
+     "Foodmate",
+     "FMH",
+     "Votech",
+     "Pyramid"
+    ],
+    "s": "dic",
+    "u": "https://www.duravant.com/our-brands/",
+    "n": "Le aziende operative mantengono nome e logo propri ma firmano come 'a Duravant Company' (es. 'nVenia - a Duravant Company', 'T-TEK - A Duravant Company')."
+   },
+   "premi": {
+    "v": [
+     "2026: T-TEK (azienda Duravant) riceve il Coca-Cola Northeast Supplier Recognition Award"
+    ],
+    "s": "dic",
+    "u": "https://www.linkedin.com/posts/t-tek-duravant_we-are-proud-to-have-been-awarded-a-coca-cola-activity-7450552132069568512-xPGt",
+    "n": "ogni premio ha la sua fonte nella pagina Standing"
+   },
+   "giudizio": {
+    "legg": 4,
+    "dist": 3,
+    "coer": 3,
+    "dis": 4,
+    "n": "Monogramma a 'D' fatto di barre orizzontali sovrapposte con accento azzurro e wordmark maiuscolo sottile grigio-ardesia: pulito e moderno, ma il segno a barre è un cliché da tech/industriale e il tratto sottile perde forza in piccolo; i sub-brand hanno loghi propri."
+   }
+  },
+  "coesia": {
+   "logo": {
+    "f": "logos/coesia.png",
+    "s": "dic",
+    "u": "https://www.coesia.com/themes/custom/coesia_corporate/logo.svg",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#dc032f"
+    ],
+    "s": "dic",
+    "u": "https://www.coesia.com/themes/custom/coesia_corporate/logo.svg",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1923,
+    "s": "dic",
+    "u": "https://www.coesia.com/en/group/history",
+    "n": "il gruppo nasce attorno a G.D, fondata nel 1923 come produttore di motociclette e rilevata da Enzo Seràgnoli a fine anni '30"
+   },
+   "arch": {
+    "tipo": "endorsed",
+    "marchi": [
+     "G.D",
+     "ACMA",
+     "AMACO",
+     "AMC",
+     "Atlantic Zeiser",
+     "Cerulean",
+     "CIMA",
+     "Citus Kalix",
+     "COMAS",
+     "Emmeci",
+     "Errelle",
+     "FlexLink",
+     "GDM",
+     "HAPA",
+     "MGS",
+     "Molins",
+     "Norden",
+     "R.A Jones",
+     "Sasib",
+     "System Ceramics",
+     "Volpak"
+    ],
+    "s": "dic",
+    "u": "https://www.coesia.com/en/group/companies-and-partners",
+    "n": "Ogni azienda del gruppo ha nome e logo propri, ma il logo porta la firma 'a coesia company' (es. ACMA) e i siti condividono la piattaforma Coesia."
+   },
+   "premi": {
+    "v": [
+     "2024: Medaglia d'argento EcoVadis per la sostenibilità (top 15% delle aziende valutate)",
+     "2025: Medaglia d'oro EcoVadis per la sostenibilità (top 5% di oltre 150.000 aziende valutate)",
+     "2026: Inserita nella A List di CDP con punteggio 'A' sul tema clima"
+    ],
+    "s": "dic",
+    "u": "https://www.coesia.com/en/news/coesia-awarded-ecovadis-silver-medal-for-sustainability",
+    "n": "ogni premio ha la sua fonte nella pagina Standing"
+   },
+   "giudizio": {
+    "legg": 4,
+    "dist": 4,
+    "coer": 4,
+    "dis": 3,
+    "n": "Wordmark minuscolo grigio con la 'o' spezzata in due archi rossi: riconoscibile e ben ripreso nella firma 'a coesia company' dei marchi controllati, anche se il disegno ha un sapore anni 2000."
+   }
+  },
+  "ima": {
+   "logo": {
+    "f": "logos/ima.png",
+    "s": "dic",
+    "u": "https://imagroup.com/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#e01021"
+    ],
+    "s": "dic",
+    "u": "https://imagroup.com/",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1961,
+    "s": "dic",
+    "u": "https://imagroup.com/corporate/",
+    "n": "IMA S.p.A. fondata nel 1961 a Bologna"
+   },
+   "arch": {
+    "tipo": "ibrida",
+    "marchi": [
+     "IMA Active",
+     "IMA Life",
+     "IMA Safe",
+     "IMA Ilapak",
+     "IMA Automation",
+     "IMA Dairy & Food",
+     "IMA Coffee",
+     "GIMA",
+     "Corazza",
+     "Petroncini",
+     "Hassia",
+     "Gasti",
+     "Erca",
+     "Teknoweb",
+     "TMC",
+     "Eurosicma"
+    ],
+    "s": "dic",
+    "u": "https://imagroup.com/",
+    "n": "Il marchio IMA domina sulle divisioni (IMA Active, IMA Life, IMA Ilapak...), ma molte aziende acquisite conservano il proprio nome (Petroncini, Hassia, Gasti, Erca, Teknoweb, TMC)."
+   },
+   "premi": {
+    "v": [
+     "2023: IMA Life vince il primo premio agli Interphex NY Awards 2023",
+     "2024: IMA Life vince gli Interphex NY Awards per il terzo anno consecutivo",
+     "2024: Medaglia 'Quality and Innovation' alla fiera Warsaw Pack 2024",
+     "2024: Doytronic 120 di IMA Ilapak vince l'Oscar de l'Emballage 2024 (categoria produzione, imballaggio primario)",
+     "2024: Certificazione Top Employer 2024",
+     "2025: The Medicine Maker Company of the Year Awards: miglior fornitore di macchine di processo",
+     "2025: TILE-X riceve il Biotech Innovation Award a Interphex NY",
+     "2026: La comprimitrice DOMINA (IMA Active) vince The Medicine Maker Innovation Awards (edizione 2025, annunciato nel 2026)"
+    ],
+    "s": "dic",
+    "u": "https://imagroup.com/news/ima-life-wins-top-prize-at-interphex-new-york-2023/",
+    "n": "ogni premio ha la sua fonte nella pagina Standing"
+   },
+   "giudizio": {
+    "legg": 5,
+    "dist": 4,
+    "coer": 4,
+    "dis": 4,
+    "n": "Sigla IMA nera in corsivo pesante tagliata da una linea che prosegue in un quadrato con segno di spunta (SVG inline nell'header): compatta e leggibilissima anche piccola, distintiva, e riusata con il nome di divisione nei sub-brand IMA."
+   }
+  },
+  "marchesini": {
+   "logo": {
+    "f": "logos/marchesini.png",
+    "s": "dic",
+    "u": "https://www.marchesini.com/en",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#b41d1d"
+    ],
+    "s": "dic",
+    "u": "https://www.marchesini.com/en",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1974,
+    "s": "dic",
+    "u": "https://www.marchesini.com/en/corporate/the-group",
+    "n": "fondata nel 1974 da Massimo Marchesini, che costruì la prima astucciatrice nel garage di Pianoro"
+   },
+   "arch": {
+    "tipo": "ibrida",
+    "marchi": [
+     "Marchesini Group Beauty",
+     "Axomatic",
+     "Cosmatic",
+     "Dumek",
+     "Rejves Machinery",
+     "Vibrotech",
+     "V2 engineering"
+    ],
+    "s": "dic",
+    "u": "https://www.marchesini.com/en/industry/beauty",
+    "n": "Il marchio Marchesini Group copre le linee pharma e fa da ombrello a 'Marchesini Group Beauty', che raggruppa marchi controllati con nome proprio (Axomatic, Cosmatic, Dumek, Rejves)."
+   },
+   "giudizio": {
+    "legg": 4,
+    "dist": 4,
+    "coer": 3,
+    "dis": 4,
+    "n": "Cerchio rosso scavato a formare una 'M' stilizzata sopra il wordmark maiuscolo 'MARCHESINI GROUP' monocromo rosso (SVG inline nell'header): segno pulito e memorabile, ma i marchi beauty controllati mantengono identità visive proprie."
+   }
+  },
+  "umbra": {
+   "logo": {
+    "f": "logos/umbra.png",
+    "s": "dic",
+    "u": "https://www.umbrapackaging.it/en/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#03508e",
+     "#feca53"
+    ],
+    "s": "dic",
+    "u": "https://www.umbrapackaging.it/en/",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1995,
+    "s": "dic",
+    "u": "https://www.umbrapackaging.it/en/company/",
+    "n": "fondazione di Umbra Packaging e invenzione dell'insaccatrice UP1000 nel 1995"
+   },
+   "arch": {
+    "tipo": "branded house",
+    "marchi": [],
+    "s": "dic",
+    "u": "https://www.umbrapackaging.it/en/",
+    "n": "Un unico marchio Umbra Packaging su azienda e prodotti; le macchine hanno solo sigle di modello (es. UP1000), senza sub-brand."
+   },
+   "giudizio": {
+    "legg": 3,
+    "dist": 3,
+    "coer": 4,
+    "dis": 3,
+    "n": "Monogramma 'UP' a linee parallele blu e gialle accanto al wordmark blu 'Umbra Packaging' e al claim 'packaging · innovation · sustainability' (SVG inline nell'header): coerente con il sito, ma il tratto a linee multiple e il claim si perdono in piccolo e il segno è poco distintivo."
+   }
+  },
+  "haver": {
+   "logo": {
+    "f": "logos/haver.png",
+    "s": "dic",
+    "u": "https://www.haverboecker.com/_assets/7d954e1b3fb0799fda685764a37f6ded/Icons/Logos/Haver%26Boecker/Haver_Boecker_2025_white.svg",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [],
+    "s": "dic",
+    "u": "https://www.haverboecker.com/_assets/7d954e1b3fb0799fda685764a37f6ded/Icons/Logos/Haver%26Boecker/Haver_Boecker_2025_white.svg",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1887,
+    "s": "dic",
+    "u": "https://www.haverboecker.com/en/company/haver-boecker-ohg/about-us/",
+    "n": "anno di fondazione indicato dall'azienda; impresa di famiglia di Oelde"
+   },
+   "arch": {
+    "tipo": "ibrida",
+    "marchi": [
+     "Feige Filling",
+     "IBAU Hamburg",
+     "W.S. Tyler",
+     "Haver Niagara",
+     "Behn + Bates"
+    ],
+    "s": "dic",
+    "u": "https://www.haverboecker.com/en/company/haver-boecker-ohg/international-contacts/",
+    "n": "Il marchio HAVER & BOECKER copre le due divisioni (tele metalliche e macchine), ma diverse controllate operano con nome proprio (Feige, IBAU Hamburg, W.S. Tyler) e Behn + Bates è dal 2024 il marchio food di Haver & Boecker."
+   },
+   "premi": {
+    "v": [
+     "2026: Sigillo kununu Top Company, assegnato ogni anno dal 2022 (sei anni consecutivi, fino al 2027)"
+    ],
+    "s": "dic",
+    "u": "https://www.kununu.com/de/haver-boecker",
+    "n": "ogni premio ha la sua fonte nella pagina Standing"
+   },
+   "giudizio": {
+    "legg": 4,
+    "dist": 4,
+    "coer": 3,
+    "dis": 3,
+    "n": "Emblema araldico con martelli incrociati, corona e monogramma HB su trama di rete metallica, accanto al wordmark slab-serif maiuscolo (versione 2025): molto riconoscibile e legato al mestiere, ma l'emblema dettagliato si impasta in piccolo e lo stile resta tradizionale."
+   }
+  },
+  "technipes": {
+   "logo": {
+    "f": "logos/technipes.png",
+    "s": "dic",
+    "u": "https://technipes.com/wp-content/uploads/2023/09/logo_479dbc3a.png",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#85aac5",
+     "#767049",
+     "#eda407"
+    ],
+    "s": "dic",
+    "u": "https://technipes.com/wp-content/uploads/2023/09/logo_479dbc3a.png",
+    "n": "misurati sul file del logo, sfumatura di azzurri"
+   },
+   "yr": {
+    "v": 1988,
+    "s": "dic",
+    "u": "https://www.ilrestodelcarlino.it/speciali/top-500-romagna/impianti-technipes-per-essere-competitivi-puntiamo-sullunicita-fhba8vvq",
+    "n": "fondata a Santarcangelo di Romagna nel 1988, guidata dalla famiglia Barosi"
+   },
+   "arch": {
+    "tipo": "branded house",
+    "marchi": [],
+    "s": "dic",
+    "u": "https://technipes.com/en/",
+    "n": "Un solo marchio Technipes per azienda e macchine, senza sub-brand."
+   },
+   "giudizio": {
+    "legg": 3,
+    "dist": 3,
+    "coer": 3,
+    "dis": 2,
+    "n": "Scritta 'Technipes' in corsivo bianco con contorno blu, righe orizzontali e bandierina tricolore: ha un carattere proprio ma un gusto anni '80-'90, contorni sottili poco leggibili in piccolo e disponibile solo come PNG a bassa risoluzione."
+   }
+  },
+  "tavil": {
+   "logo": {
+    "f": "logos/tavil.png",
+    "s": "dic",
+    "u": "https://www.tavil.com/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#da2a1d"
+    ],
+    "s": "dic",
+    "u": "https://www.tavil.com/",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "ulma": {
+   "logo": {
+    "f": "logos/ulma.png",
+    "s": "dic",
+    "u": "https://www.ulmapackaging.com/en",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#e3352c"
+    ],
+    "s": "dic",
+    "u": "https://www.ulmapackaging.com/en",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "bpa": {
+   "logo": {
+    "f": "logos/bpa.png",
+    "s": "dic",
+    "u": "https://www.blueprintautomation.com/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#009bde"
+    ],
+    "s": "dic",
+    "u": "https://www.blueprintautomation.com/",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "schrage": {
+   "logo": {
+    "f": "logos/schrage.png",
+    "s": "dic",
+    "u": "https://www.schrage.de/en/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#e2101a"
+    ],
+    "s": "dic",
+    "u": "https://www.schrage.de/en/",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "cama": {
+   "logo": {
+    "f": "logos/cama.png",
+    "s": "dic",
+    "u": "https://camagroup.com/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [],
+    "s": "dic",
+    "u": "https://camagroup.com/",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "mad": {
+   "logo": {
+    "f": "logos/mad.png",
+    "s": "dic",
+    "u": "https://www.madautomation.it/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#c2121e"
+    ],
+    "s": "dic",
+    "u": "https://www.madautomation.it/",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "mespack": {
+   "logo": {
+    "f": "logos/mespack.png",
+    "s": "dic",
+    "u": "https://www.mespack.com/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#e2092c"
+    ],
+    "s": "dic",
+    "u": "https://www.mespack.com/",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "meurer": {
+   "logo": {
+    "f": "logos/meurer.png",
+    "s": "dic",
+    "u": "https://itwmeurer.com/en/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#e32027"
+    ],
+    "s": "dic",
+    "u": "https://itwmeurer.com/en/",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "miele": {
+   "logo": {
+    "f": "logos/miele.png",
+    "s": "dic",
+    "u": "https://www.selematicgroup.com/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#93d6f6"
+    ],
+    "s": "dic",
+    "u": "https://www.selematicgroup.com/",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "mpe": {
+   "logo": {
+    "f": "logos/mpe.png",
+    "s": "dic",
+    "u": "https://www.mpechicago.com/s/about-modern-process-equipment-corporation/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [],
+    "s": "dic",
+    "u": "https://www.mpechicago.com/s/about-modern-process-equipment-corporation/",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "newtecbag": {
+   "logo": {
+    "f": "logos/newtecbag.png",
+    "s": "dic",
+    "u": "https://www.newtecbag.com/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#1a1e4f"
+    ],
+    "s": "dic",
+    "u": "https://www.newtecbag.com/",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "pfm": {
+   "logo": {
+    "f": "logos/pfm.png",
+    "s": "dic",
+    "u": "https://www.pfm.it/en/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#002f52"
+    ],
+    "s": "dic",
+    "u": "https://www.pfm.it/en/",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "ricciarelli": {
+   "logo": {
+    "f": "logos/ricciarelli.png",
+    "s": "dic",
+    "u": "https://www.ricciarellispa.it/en/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#fe0707"
+    ],
+    "s": "dic",
+    "u": "https://www.ricciarellispa.it/en/",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "rovema": {
+   "logo": {
+    "f": "logos/rovema.png",
+    "s": "dic",
+    "u": "https://www.rovema.com/en/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#cc0133"
+    ],
+    "s": "dic",
+    "u": "https://www.rovema.com/en/",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "schubert": {
+   "logo": {
+    "f": "logos/schubert.png",
+    "s": "dic",
+    "u": "https://schubert.group/en/magazin/growth,-innovations-and-major-investements",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#009ee0"
+    ],
+    "s": "dic",
+    "u": "https://schubert.group/en/magazin/growth,-innovations-and-major-investements",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "theegarten": {
+   "logo": {
+    "f": "logos/theegarten.png",
+    "s": "dic",
+    "u": "https://www.theegarten-pactec.de/en/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#00847e"
+    ],
+    "s": "dic",
+    "u": "https://www.theegarten-pactec.de/en/",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "somic": {
+   "logo": {
+    "f": "logos/somic.png",
+    "s": "dic",
+    "u": "https://www.somic-packaging.com/en/company/somic-amerang/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#e2010f"
+    ],
+    "s": "dic",
+    "u": "https://www.somic-packaging.com/en/company/somic-amerang/",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "tecnopack": {
+   "logo": {
+    "f": "logos/tecnopack.png",
+    "s": "dic",
+    "u": "https://www.tecnopackspa.it",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#01924a"
+    ],
+    "s": "dic",
+    "u": "https://www.tecnopackspa.it",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "tiberpack": {
+   "logo": {
+    "f": "logos/tiberpack.png",
+    "s": "dic",
+    "u": "https://topaziende.quotidiano.net/?p=73076",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#1a365c"
+    ],
+    "s": "dic",
+    "u": "https://topaziende.quotidiano.net/?p=73076",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "tmg": {
+   "logo": {
+    "f": "logos/tmg.png",
+    "s": "dic",
+    "u": "https://www.tmgimpianti.com",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#f08a04"
+    ],
+    "s": "dic",
+    "u": "https://www.tmgimpianti.com",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "zhengchang": {
+   "logo": {
+    "f": "logos/zhengchang.png",
+    "s": "dic",
+    "u": "https://en.zcme.com/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [],
+    "s": "dic",
+    "u": "https://en.zcme.com/",
+    "n": "misurati sul file del logo"
+   },
+   "yr": {
+    "v": 1918,
+    "s": "dic",
+    "u": "https://en.zcme.com/about.html",
+    "n": "anno di fondazione dichiarato sul sito del gruppo"
+   }
+  },
+  "boshi": {
+   "logo": {
+    "f": "logos/boshi.png",
+    "s": "dic",
+    "u": "http://en.boshi.cn/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#0d56a6",
+     "#3aac4a"
+    ],
+    "s": "dic",
+    "u": "http://en.boshi.cn/",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "huida": {
+   "logo": {
+    "f": "logos/huida.png",
+    "s": "dic",
+    "u": "https://www.huidapacking.com/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#559d34",
+     "#da9725"
+    ],
+    "s": "dic",
+    "u": "https://www.huidapacking.com/",
+    "n": "misurati sul file del logo"
+   }
+  },
+  "massini_mial": {
+   "logo": {
+    "f": "logos/massini_mial.png",
+    "s": "dic",
+    "u": "https://www.mialtecno.com/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#ee7720"
+    ],
+    "s": "dic",
+    "u": "https://www.mialtecno.com/",
+    "n": "misurati sul file del logo"
+   },
+   "giudizio": {
+    "legg": 4,
+    "dist": 4,
+    "coer": 5,
+    "dis": 4,
+    "n": "Wordmark MIAL arancione con tagli netti nelle lettere, come la M di Massini Industries, più la dicitura Advanced Industrial Technologies e la firma del gruppo: riconoscibile e ben legato al sistema; descrittore e firma diventano illeggibili in piccolo e su fondo scuro."
+   }
+  },
+  "massini_mftecno": {
+   "logo": {
+    "f": "logos/massini_mftecno.png",
+    "s": "dic",
+    "u": "https://www.mftecno.com/",
+    "n": "logo preso dal sito ufficiale"
+   },
+   "colori": {
+    "v": [
+     "#154b85"
+    ],
+    "s": "dic",
+    "u": "https://www.mftecno.com/",
+    "n": "misurati sul file del logo"
+   },
+   "giudizio": {
+    "legg": 3,
+    "dist": 4,
+    "coer": 5,
+    "dis": 3,
+    "n": "Monogramma MF in blu con TECNO in un carattere largo a filo, più Packaging Systems e la firma del gruppo: il monogramma è distintivo e lo schema è identico a MIAL, ma la M e la F fuse si leggono a fatica, il blu scuro sparisce su fondo scuro e il disegno è datato."
+   }
+  }
+ },
+ "pro": {
+  "at": "2026-11-21",
+  "by": "Lente da stratega di marca B2B per gruppi di macchine (il lavoro fatto per Bühler, Andritz, Coesia): conta quello che il buyer vede davvero su sito, offerta, targa, stand e LinkedIn, non le intenzioni.",
+  "verdetto": "Massini ha un'offerta che pochi concorrenti di taglia simile possono dire, dal prodotto grezzo al pallet con un solo fornitore, ma il marchio di gruppo oggi non la porta: è il più debole dei tre, con logo 2,4 su 5, pagina LinkedIn da 2.369 follower contro 27.296 di MF TECNO e nessuna firma del gruppo sulla home di MF TECNO. L'indice di standing a 40 (21° su 24, nove fattori) conferma il quadro: Massini va bene dove conta la visibilità online, cioè citazioni negli assistenti AI e social, e male su taglia, notizie, forza del sito e premi. Un rebranding serve, ma va inteso prima di tutto come riorganizzazione dei marchi e non come restyling: decidere quale nome parla per primo, come MIAL e MF TECNO si legano al gruppo, e dirlo uguale su siti, offerte, targhe, stand e LinkedIn. Il nuovo logo viene dopo e discende da quella scelta: disegnato prima, sarebbe un segno nuovo sopra la stessa confusione.",
+  "standing": {
+   "lettura": "Massini ha indice 40, 21° su 24 aziende con almeno 5 fattori su 9, appena sotto Fragola (41) e sotto quattro dei cinque concorrenti diretti (Haver 74, Premier Tech 68, Statec 48, Payper 48; sopra solo Technipes 37). Il punteggio regge su citazioni negli assistenti AI (88, citata in 6 risposte su 32), recensioni (83, da un 4,3 su sole 9 recensioni della sede MIAL) e social (64, 40.554 follower sommati), mentre affonda su forza del sito (13), notizie (13, nessuna negli ultimi 90 giorni), scala (15, 21,96 M€), storia (22, fondata nel 1976), premi (30, nessuno trovato) e logo (36, voto 2,4 su 5). Recensioni e social restano fragili: 9 recensioni sono rumore statistico e il 77% dei follower LinkedIn è di MF TECNO, non del gruppo.",
+   "limiti": [
+    "Storia e scala valgono 2 fattori su 9 ma misurano la dotazione dell'azienda, non la reputazione, e Massini non può muoverle.",
+    "Ogni fattore è un percentile su chi ha quel dato nel confronto scelto: la scala conta anche le aziende aggiunte senza altri dati, gli altri fattori una base più piccola.",
+    "Il fattore social somma follower grezzi di tutte le pagine: premia chi ha più marchi e ignora l'engagement, che la dashboard ha già in social.json e tone.json.",
+    "Le recensioni Google con soglia di 5 voti mettono 9 recensioni di una sede alla pari con le 99 di Bühler, e per macchine B2B il voto su Google Maps dice poco.",
+    "I premi si contano senza pesarli: un riconoscimento regionale vale quanto uno internazionale, e chi ne ha zero prende 30 per pari merito invece di 0.",
+    "Il logo usa solo il marchio di gruppo (2,4), mentre i clienti comprano MIAL (3,3) e MF TECNO (2,4).",
+    "I pesi dei profili (buyer, online, solidità) sono una scelta ragionata, non misurata su dati di acquisto reali.",
+    "Mancano ancora segnali che in B2B pesano molto: quota di ricerca del nome, fiere, qualità e lingue del sito, case history con cliente nominato, coerenza tra i punti di contatto. La presenza nelle notizie ora entra nell'indice, ma conta solo il feed del cruscotto."
+   ],
+   "critiche": [
+    {
+     "t": "Il gruppo è il marchio più piccolo del gruppo",
+     "x": "La pagina LinkedIn Massini Industries ha 2.369 follower, il 6,7% dei 35.419 delle tre pagine; MF TECNO ne ha 27.296. L'endorser non ha pubblico proprio.",
+     "fix": "Ogni post di MIAL e MF TECNO tagga Massini Industries e chiude con la stessa firma; la pagina di gruppo pubblica solo ciò che nessun marchio può dire da solo: impianti combinati, service, showroom, assunzioni, crescita.",
+     "impatto": "alto",
+     "tempo": "0-3 mesi"
+    },
+    {
+     "t": "Logo di gruppo sotto la media",
+     "x": "Il marchio MASSINI prende 2,4 su 5, 37° su 45 loghi valutati, perché vive solo del gradiente e non ha un segno compatto.",
+     "fix": "Versione piena a un colore come logo principale, gradiente solo nel digitale, segno compatto ricavato dalla M spezzata per favicon, targhe e ricami (piano già in brandx.json).",
+     "impatto": "alto",
+     "tempo": "3-12 mesi"
+    },
+    {
+     "t": "Nessun premio o riconoscimento pesato",
+     "x": "Zero premi 2022-26 trovati: il fattore premi resta a 30, mentre Bühler, IMA e Statec ne mostrano da 2 a 8.",
+     "fix": "Scegliere ogni anno due progetti combinati MIAL più MF TECNO e candidarli a premi di innovazione delle fiere e delle testate di settore dove il gruppo già comunica; pubblicare l'esito sulla pagina di gruppo.",
+     "impatto": "medio",
+     "tempo": "3-12 mesi"
+    },
+    {
+     "t": "Reputazione online sottile",
+     "x": "Solo 9 recensioni Google sulla sede MIAL, nessun voto come datore di lavoro trovato con 170 dipendenti.",
+     "fix": "Unificare le schede Google delle due sedi con nome e categoria coerenti (Massini Industries, poi il marchio), chiedere recensioni ai clienti dopo collaudo e showroom, aprire e curare un profilo datore su una piattaforma di recensioni dei dipendenti.",
+     "impatto": "medio",
+     "tempo": "0-3 mesi"
+    },
+    {
+     "t": "Storia non usata e data incoerente",
+     "x": "Il sito di gruppo indica il 1976, i dati strutturati MIAL il 1977, i siti dei marchi dicono solo oltre 50 anni. Il 2026 è il cinquantesimo anno e le home dei siti non lo dicono.",
+     "fix": "Fissare una data unica (1976, quella del sito di gruppo), scriverla uguale su siti, LinkedIn e firme email, e usarla in tutto il 2027 come prova di continuità.",
+     "impatto": "basso",
+     "tempo": "0-3 mesi"
+    },
+    {
+     "t": "L'indice misura la taglia, non la scelta",
+     "x": "Con storia e scala a un terzo del peso, Massini può migliorare tutto il resto e restare sotto metà classifica.",
+     "fix": "Rifare l'indice in quattro blocchi: Patrimonio 20% (storia, scala), Visibilità 30% (quota di ricerca, stampa, fiere), Prova 30% (case history nominative, recensioni, premi pesati), Identità 20% (media dei 3 loghi, coerenza dei punti di contatto).",
+     "impatto": "medio",
+     "tempo": "0-3 mesi"
+    }
+   ],
+   "kpi": [
+    {
+     "k": "Follower pagina LinkedIn Massini Industries",
+     "perche": "È l'unico pubblico che parla al gruppo, oggi 2.369.",
+     "target": "almeno 5.000"
+    },
+    {
+     "k": "Quota di ricerca del nome",
+     "perche": "Ricerche di Massini, MIAL e MF TECNO rispetto a Premier Tech, Haver, Statec, Payper e Technipes: è la misura più vicina alla preferenza del buyer.",
+     "target": "da definire dopo 3 mesi di rilevazione"
+    },
+    {
+     "k": "Punti di contatto con firma di gruppo uniforme",
+     "perche": "Siti, pagine social, YouTube, firme email, targhe: oggi la home di MF TECNO non cita il gruppo.",
+     "target": "100%"
+    },
+    {
+     "k": "Case history con cliente nominato",
+     "perche": "In B2B la prova vale più del claim; oggi MIAL ne mostra 2.",
+     "target": "almeno 6, di cui 2 progetti combinati MIAL più MF TECNO"
+    },
+    {
+     "k": "Voto medio dei tre loghi",
+     "perche": "Oggi 2,4 gruppo, 3,6 MIAL, 2,6 MF TECNO, media 2,9.",
+     "target": "almeno 3,5 dopo il ridisegno"
+    },
+    {
+     "k": "Richieste di offerta per impianto completo",
+     "perche": "Misura se la promessa dal grezzo al pallet vende davvero.",
+     "target": "da definire"
+    }
+   ]
+  },
+  "architettura": {
+   "modello": "Endorsed, ma applicato solo a metà. Il sito MIAL scrive 'MIAL è un brand di MASSINI INDUSTRIES' e firma il copyright come Massini Industries; la home di MF TECNO non cita mai il gruppo e firma '© 2026 MF TECNO' con la stessa partita IVA del gruppo (00470880543), mentre il canale YouTube MF TECNO si presenta come 'a brand of MASSINI INDUSTRIES'. Tre marchi, una sola società: il legame c'è nella legge ma non sempre in vetrina.",
+   "confronto": "Bühler e Andritz sono branded house: anche Schuler dal 2025 è diventata ANDRITZ Schuler. Ottevanger dal 1° gennaio 2026 ha riunito cinque società Triott sotto un solo nome ('One name. One aim.'), che è il caso più vicino a Massini per settore e motivo. IMA e Premier Tech usano il prefisso (IMA Petroncini, PT Chronos), mentre l'endorsed puro resta dove i marchi sono tanti e grandi, come Coesia con 21 marchi firmati 'a coesia company' su una piattaforma web comune. Fragola, Payper e Concetti, di taglia vicina, vendono con un solo nome.",
+   "critiche": [
+    {
+     "t": "Endorsement a metà",
+     "x": "MIAL dichiara il gruppo, MF TECNO no, eppure sono la stessa partita IVA. Il buyer di MF TECNO non scopre mai che può comprare l'impianto a monte.",
+     "fix": "Stessa firma 'a Massini Industries brand' in header e footer di entrambi i siti, nella firma email e nei PDF di offerta, con link al sito di gruppo.",
+     "impatto": "alto",
+     "tempo": "0-3 mesi"
+    },
+    {
+     "t": "Tre claim, nessuno distintivo",
+     "x": "Il gruppo dice 'Technology, Reliability and Innovation', MIAL e il banner di gruppo 'Innovation empowering the future', MF TECNO 'Manufacturers of Packaging Technologies'. Il primo e il secondo li può firmare qualunque concorrente.",
+     "fix": "Un'unica promessa di gruppo costruita su ciò che solo Massini fa, dal prodotto grezzo al pallet (già titolo di un articolo sul sito di gruppo); i marchi tengono solo un descrittore funzionale.",
+     "impatto": "alto",
+     "tempo": "0-3 mesi"
+    },
+    {
+     "t": "Filiali con logiche opposte",
+     "x": "Negli Stati Uniti la filiale è MF TECNO USA, in Brasile è Massini Industries do Brasil, che però assembla e comunica linee MF TECNO.",
+     "fix": "Regola scritta: le entità all'estero portano il nome di gruppo e vendono i marchi come offerta; per gli USA, intanto, firma di gruppo su mftecno.com/us e sui materiali, rinomina solo al prossimo passaggio societario.",
+     "impatto": "medio",
+     "tempo": "3-12 mesi"
+    },
+    {
+     "t": "Uno showroom, tre nomi",
+     "x": "Lo stesso showroom è 'Massini Industries showroom' su Facebook di gruppo, showroom MF TECNO e MIAL su quello di MF TECNO, e 'Live showroom' su entrambi i siti dei marchi.",
+     "fix": "Un nome solo (Massini Industries Showroom e centro prove), una pagina di prenotazione, sezioni per marchio dentro.",
+     "impatto": "medio",
+     "tempo": "0-3 mesi"
+    },
+    {
+     "t": "Il gruppo non ha un compito suo",
+     "x": "Il sito di gruppo ripete i contenuti dei marchi e chiude con 'Your Turnkey Packaging Solution', che sbilancia verso MF TECNO e lascia MIAL in secondo piano.",
+     "fix": "Dare al gruppo solo ciò che attraversa i marchi: impianti completi, service e monitoraggio, showroom, lavoro, notizie societarie, fiere. Tutto il resto sta sui siti dei marchi.",
+     "impatto": "alto",
+     "tempo": "3-12 mesi"
+    }
+   ],
+   "scenari": [
+    {
+     "nome": "Endorsed fatto bene",
+     "cosa": "Restano MIAL e MF TECNO in prima linea, con firma di gruppo identica e obbligatoria ovunque e un sistema visivo comune.",
+     "pro": "Protegge i 27.296 follower di MF TECNO e il nome MIAL nei mangimifici; si fa in pochi mesi.",
+     "contro": "Il gruppo resta un timbro: la vendita incrociata dipende ancora dal commerciale.",
+     "costo": "basso"
+    },
+    {
+     "nome": "Prefisso di gruppo",
+     "cosa": "Massini MIAL e Massini MF TECNO, o MIAL e MF TECNO come linee dentro un marchio Massini, come IMA Petroncini e ANDRITZ Schuler.",
+     "pro": "Il nome Massini compare in ogni offerta e su ogni targa; l'equity dei marchi si trasferisce senza buttarla.",
+     "contro": "Nomi più lunghi, targhe e cataloghi da rifare, periodo di doppia firma.",
+     "costo": "medio"
+    },
+    {
+     "nome": "Un solo nome",
+     "cosa": "Tutto Massini, MIAL e MF TECNO diventano famiglie di prodotto, come ha fatto Ottevanger nel 2026.",
+     "pro": "Massima chiarezza e un solo budget di comunicazione per 21,96 M€ di ricavi.",
+     "contro": "Rischio alto sul pubblico di MF TECNO e sui clienti storici MIAL; richiede un logo di gruppo molto più forte di quello attuale.",
+     "costo": "alto"
+    },
+    {
+     "nome": "Marchi indipendenti",
+     "cosa": "Il gruppo esce dalla vetrina e resta solo società, HR e bilancio.",
+     "pro": "Nessun costo di migrazione, ogni marchio parla al suo mercato.",
+     "contro": "Si perde l'unico vantaggio che pochi concorrenti hanno: dal grezzo al pallet con un fornitore.",
+     "costo": "basso"
+    }
+   ],
+   "raccomandazione": "Endorsed fatto bene subito, poi passaggio al prefisso entro 24 mesi se i numeri lo giustificano. Il motivo è semplice: la promessa che distingue Massini è l'impianto integrato, e quella la può firmare solo il gruppo, ma oggi il 77% del pubblico sta su MF TECNO e non va bruciato. Essendo una sola società, il costo del passaggio è di comunicazione, non legale. Il cancello per il prefisso: pagina di gruppo sopra 5.000 follower e quota di offerte per impianti combinati in crescita."
+  },
+  "identita": {
+   "sistema": "Oggi è una famiglia di parenti, non un sistema. Tre siti con tre impianti tipografici (DM Sans sul gruppo, Space Grotesk e Lato su MIAL, Montserrat su MF TECNO) e due piattaforme diverse (WordPress sul gruppo e su MIAL, un sito su misura per MF TECNO). I colori non fanno il loro lavoro: il marchio MF TECNO è blu ma il suo sito usa come colore principale un arancio (#F17E37) quasi identico a quello di MIAL (#EC731C), mentre il gruppo usa il blu #0C447F. Le foto del sito di gruppo sono quelle dei marchi (file come home-mftecno), senza uno stile di gruppo dichiarato. Livrea delle macchine e stand in fiera non sono verificabili da fonti pubbliche: per un costruttore di macchine è un buco, perché sono i punti dove il marchio si vede di più.",
+   "critiche": [
+    {
+     "t": "Colori scambiati",
+     "x": "L'arancio è il colore di MIAL ma è anche il colore principale del sito MF TECNO, che ha un logo blu. Il colore non dice più quale marchio stai guardando.",
+     "fix": "Codice colori scritto con HEX e RAL: arancio solo MIAL, blu solo MF TECNO, gruppo nel blu scuro #0C447F con neutri; il sito MF TECNO passa bottoni e link al suo blu.",
+     "impatto": "alto",
+     "tempo": "0-3 mesi"
+    },
+    {
+     "t": "Quattro caratteri per tre siti",
+     "x": "DM Sans, Space Grotesk, Lato e Montserrat convivono, più il TECNO largo del logo MF TECNO: niente lega le pagine se togli i loghi.",
+     "fix": "Una sola famiglia tipografica di gruppo per titoli e testi su tutti i siti, i PDF e le presentazioni; i marchi si distinguono solo per colore e logo.",
+     "impatto": "alto",
+     "tempo": "3-12 mesi"
+    },
+    {
+     "t": "Loghi deboli proprio dove si vende di più",
+     "x": "Gruppo 2,4 e MF TECNO 2,4 su 5, contro 4,0-4,3 dei migliori (JBT Marel/Wenger, Andritz, Bühler, Rovema, Schubert, Premier Tech, IMA); MIAL a 3,3 è l'unico che regge.",
+     "fix": "Ridisegno coordinato secondo brandx.json: gruppo pieno a un colore con segno compatto, MF TECNO con la grammatica di MIAL e un monogramma leggibile, versioni corte per targa e favicon.",
+     "impatto": "alto",
+     "tempo": "3-12 mesi"
+    },
+    {
+     "t": "Errori visibili sul sito MF TECNO",
+     "x": "Nell'intestazione il link TikTok punta a un segnaposto ('## lbl_linkTiTok ##') e il piè di pagina dice 'MIAL has adopted the 231 Organization Model'.",
+     "fix": "Controllo qualità di tutti e tre i siti con una lista fissa (link, firme, certificazioni, lingue) prima di ogni rilascio.",
+     "impatto": "medio",
+     "tempo": "0-3 mesi"
+    },
+    {
+     "t": "Il gruppo parla meno lingue dei suoi marchi",
+     "x": "Il sito di gruppo ha 3 lingue (EN, IT, BR), MIAL 6, MF TECNO 9 versioni: un buyer tedesco o spagnolo trova il gruppo solo in inglese.",
+     "fix": "Portare il sito di gruppo almeno alle 6 lingue comuni ai due marchi (IT, EN, ES, BR, FR, DE).",
+     "impatto": "medio",
+     "tempo": "3-12 mesi"
+    },
+    {
+     "t": "Nessuna regola per macchina e fiera",
+     "x": "Targa, colore macchina e stand sono i punti dove un costruttore viene ricordato, e non c'è una regola pubblica né un esempio coerente da vedere.",
+     "fix": "Manuale minimo: targa macchina standard per i tre marchi, colori su acciaio verniciato e inox, schema stand con gruppo in alto e marchi sotto.",
+     "impatto": "medio",
+     "tempo": "3-12 mesi"
+    }
+   ],
+   "regole": [
+    "Il nome Massini Industries compare in ogni punto di contatto, sempre con la stessa firma e la stessa posizione.",
+    "Un colore per marchio, senza eccezioni: arancio MIAL, blu MF TECNO, blu scuro e neutri per il gruppo.",
+    "Una sola famiglia tipografica per tutto il gruppo.",
+    "Ogni logo ha una versione piena a un colore, una in negativo e una corta sotto i 150 px.",
+    "Una sola promessa di gruppo; i marchi usano solo descrittori funzionali.",
+    "Le entità all'estero e i servizi comuni (showroom, assistenza, lavoro) portano il nome di gruppo.",
+    "Le foto mostrano impianti reali con persone e clienti nominati, con la stessa luce e lo stesso taglio su tutti i siti.",
+    "La targa macchina segue un solo schema per i tre marchi."
+   ],
+   "priorita": [
+    "Mettere la firma di gruppo identica su sito, email e offerte MF TECNO e correggere gli errori del sito (0-3 mesi).",
+    "Scrivere la promessa unica 'dal prodotto grezzo al pallet' e ritirare i tre claim generici.",
+    "Fissare il codice colori e il carattere di gruppo, e riallineare il sito MF TECNO al suo blu.",
+    "Ridisegnare il logo di gruppo pieno con segno compatto e il logo MF TECNO con la grammatica di MIAL.",
+    "Unificare showroom, filiali e manuale targa e stand sotto il nome di gruppo."
+   ]
+  },
+  "fonti": [
+   "https://www.massiniindustries.com/",
+   "https://www.massiniindustries.com/brands/",
+   "https://www.massiniindustries.com/company/",
+   "https://www.massiniindustries.com/from-bulk-material-to-pallet-a-vision-of-integration/",
+   "https://www.mialtecno.com/",
+   "https://www.mftecno.com/en/",
+   "https://www.mftecno.com/us/",
+   "https://www.youtube.com/user/MFtecnoPackaging",
+   "https://www.youtube.com/watch?v=_Ew0yVXgf-E",
+   "https://www.facebook.com/massiniindustries/posts/take-a-virtual-tour-of-the-%F0%9D%97%A0%F0%9D%97%AE%F0%9D%98%80%F0%9D%98%80%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B6-%F0%9D%97%9C%F0%9D%97%BB%F0%9D%97%B1%F0%9D%98%82%F0%9D%98%80%F0%9D%98%81%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%B2%F0%9D%98%80-%F0%9D%98%80%F0%9D%97%B5%F0%9D%97%BC%F0%9D%98%84%F0%9D%97%BF%F0%9D%97%BC%F0%9D%97%BC%F0%9D%97%BA-where-you-can-explore-mac/122168537084653907/",
+   "https://www.facebook.com/MFTECNOPackagingSystems/videos/take-a-tour-of-%F0%9D%97%BC%F0%9D%98%82%F0%9D%97%BF-%F0%9D%98%80%F0%9D%97%B5%F0%9D%97%BC%F0%9D%98%84%F0%9D%97%BF%F0%9D%97%BC%F0%9D%97%BC%F0%9D%97%BA-where-you-can-explore-packaging-conveying-and-proces/994199617094765/",
+   "https://www.buhlergroup.com/global/en/about-us.html",
+   "https://www.andritz.com/metris-en/about-metris",
+   "https://www.schulergroup.com/",
+   "https://www.ottevanger.com/",
+   "https://millingmea.com/triott-group-to-rebrand-as-ottevanger-unifying-global-feed-technology-operations/",
+   "https://imagroup.com/",
+   "https://www.premiertech.com/what-we-do",
+   "https://www.coesia.com/en/group/companies-and-partners",
+   "https://www.haverboecker.com/en/company/haver-boecker-ohg/international-contacts/",
+   "https://www.fragolaspa.com/",
+   "https://www.payper.com/"
+  ],
+  "s": "val"
+ },
+ "v9": {
+  "at": "2026-11-21",
+  "f": [
+   [
+    "yr",
+    "Storia"
+   ],
+   [
+    "rev",
+    "Scala"
+   ],
+   [
+    "soc",
+    "Social"
+   ],
+   [
+    "rvw",
+    "Recensioni"
+   ],
+   [
+    "awd",
+    "Premi"
+   ],
+   [
+    "logo",
+    "Logo"
+   ],
+   [
+    "nws",
+    "Notizie"
+   ],
+   [
+    "web",
+    "Sito"
+   ],
+   [
+    "ai",
+    "AI"
+   ]
+  ],
+  "az": {
+   "massini": {
+    "seg": [
+     "impianti",
+     "trasporto",
+     "packaging"
+    ],
+    "me": true,
+    "f": {
+     "yr": {
+      "v": 50,
+      "t": "1976",
+      "n": "50 anni. I tre fratelli Ilario, Antonio e Loris Massini aprono un'officina artigiana ad Assisi; MIAL nasce poi come impresa di famiglia (i dati strutturati del sito MIAL indicano foundingDate 1977)"
+     },
+     "rev": {
+      "v": 21.96,
+      "t": "22 M€",
+      "n": "bilancio 2025 (21.956.784 €). Stessa P.IVA di MIAL F.lli Massini, ridenominata Massini Industries. Atoka arrotonda a 22,0 M€"
+     },
+     "soc": {
+      "v": 40554,
+      "t": "40.554",
+      "n": "follower: somma di LinkedIn, YouTube, Instagram, Facebook"
+     },
+     "rvw": {
+      "v": 82.5,
+      "t": "★4.3",
+      "n": "★4.3 Google (9) · Mial, Via Porziuncola 28, Tordandrea di Assisi (sede storica); MF TECNO a Bastia Umbra ha 4,7 con 6 recensioni. Letto via Firecrawl Maps"
+     },
+     "awd": {
+      "v": 0,
+      "t": "0",
+      "n": "nessun premio trovato"
+     },
+     "logo": {
+      "v": 36.111111111111114,
+      "t": "2.4/5",
+      "n": "rid 2 · mono 2 · dist 2 · tipo 3 · sist 3 · sett 3 · dur 2 · prem 2 · ess 3\nUn wordmark corretto ma tutto affidato al gradiente arancio-blu: tolto il colore resta un sans geometrico come tanti."
+     },
+     "nws": {
+      "v": 0,
+      "t": "0",
+      "n": "0 notizie su Massini negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 246,
+      "t": "246",
+      "n": "forza del dominio mialtecno.com: 246 su 1.000, 78 domini con link al sito"
+     },
+     "ai": {
+      "v": 6,
+      "t": "6/32",
+      "n": "citata in 6 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)\nGoogle AI Overview: 21 menzioni del dominio mialtecno.com"
+     }
+    }
+   },
+   "buhler": {
+    "seg": [
+     "impianti"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 166,
+      "t": "1860",
+      "n": "166 anni. Il 10 febbraio 1860 Adolf Bühler apre a Uzwil una fonderia di ghisa con due dipendenti"
+     },
+     "rev": {
+      "v": 2985,
+      "t": "2,99 Md€",
+      "n": "2.790 M CHF (2025) convertiti a ~1,07 €/CHF"
+     },
+     "soc": {
+      "v": 328912,
+      "t": "328.912",
+      "n": "follower: somma di LinkedIn, Instagram, Facebook"
+     },
+     "rvw": {
+      "v": 80,
+      "t": "★4.6 ★3.8",
+      "n": "★4.6 Google (99) · Bühler AG, Gupfenstrasse 5, Uzwil (sede centrale). Letto via Firecrawl Maps\n★3.8 Kununu (599)"
+     },
+     "awd": {
+      "v": 2,
+      "t": "2",
+      "n": "2025: China-Switzerland Business Awards: Innovation Pioneer Award (vincitore) per la soluzione di pressofusione Carat 920\n2025: China-Switzerland Business Awards: secondo posto nel Digital Transformation Award (Bühler SmarT per la torrefazione del caffè) e riconoscimento 'Legacy' per i 165 anni di storia industriale"
+     },
+     "logo": {
+      "v": 77.77777777777777,
+      "t": "4.1/5",
+      "n": "rid 3 · mono 5 · dist 4 · tipo 4 · sist 4 · sett 4 · dur 4 · prem 5 · ess 4\nUn marchio storico a un colore, nato per essere stampato e inciso: riconoscibile in tutto il mondo della macinazione."
+     },
+     "nws": {
+      "v": 4,
+      "t": "4",
+      "n": "4 notizie su Bühler negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 393,
+      "t": "393",
+      "n": "forza del dominio buhlergroup.com: 393 su 1.000, 5317 domini con link al sito"
+     },
+     "ai": {
+      "v": 9,
+      "t": "9/32",
+      "n": "citata in 9 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)\nGoogle AI Overview: 540 menzioni del dominio buhlergroup.com"
+     }
+    }
+   },
+   "andritz": {
+    "seg": [
+     "impianti"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 174,
+      "t": "1852",
+      "n": "174 anni. Fondata nel 1852 (Founded in 1852, pagina About us)"
+     },
+     "rev": {
+      "v": 7900,
+      "t": "7,9 Md€",
+      "n": "7,9 Md€ nel 2025, TUTTO il gruppo Andritz (Feed & Biofuel è una piccola parte)"
+     },
+     "soc": {
+      "v": 36700,
+      "t": "36.700",
+      "n": "follower: somma di YouTube"
+     },
+     "rvw": {
+      "v": 68.75,
+      "t": "★3.6 ★3.9",
+      "n": "★3.6 Google (74) · ANDRITZ AG, Stattegger Strasse 18, Graz (sede del gruppo). Letto via Firecrawl Maps\n★3.9 Kununu (800)"
+     },
+     "awd": {
+      "v": 2,
+      "t": "2",
+      "n": "2024: Microsoft Intelligent Manufacturing Award 2024, categoria 'Disrupt!', per le soluzioni digitali per cartiere autonome\n2025: Celonis Game Changer Social Impact Award 2025"
+     },
+     "logo": {
+      "v": 80.55555555555556,
+      "t": "4.2/5",
+      "n": "rid 3 · mono 5 · dist 4 · tipo 4 · sist 5 · sett 4 · dur 4 · prem 4 · ess 5\nWordmark su misura, un colore, nessun effetto: il modello di marchio monolitico per un gruppo industriale."
+     },
+     "nws": {
+      "v": 3,
+      "t": "3",
+      "n": "3 notizie su Andritz negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 417,
+      "t": "417",
+      "n": "forza del dominio andritz.com: 417 su 1.000, 7562 domini con link al sito"
+     },
+     "ai": {
+      "v": 7,
+      "t": "7/32",
+      "n": "citata in 7 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)\nGoogle AI Overview: 1297 menzioni del dominio andritz.com"
+     }
+    }
+   },
+   "wenger": {
+    "seg": [
+     "impianti"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 91,
+      "t": "1935",
+      "n": "91 anni. Joe e Lou Wenger fondano la Wenger Mixer Company a Sabetha, Kansas, durante il Dust Bowl"
+     },
+     "rev": {
+      "v": 175,
+      "t": "175 M€",
+      "n": "190 M$ nel 2022 convertiti a ~0,92 €/$ · dato all'acquisizione Marel"
+     },
+     "soc": {
+      "v": 11783,
+      "t": "11.783",
+      "n": "follower: somma di LinkedIn, Facebook"
+     },
+     "rvw": {
+      "v": 87.5,
+      "t": "★4.9 ★4.1",
+      "n": "★4.9 Google (9) · Wenger Manufacturing, 15 Commerce Dr, Sabetha KS (sede). Letto via Firecrawl Maps\n★4.1 Glassdoor (9)"
+     },
+     "awd": {
+      "v": 0,
+      "t": "0",
+      "n": "nessun premio trovato"
+     },
+     "logo": {
+      "v": 83.33333333333333,
+      "t": "4.3/5",
+      "n": "rid 5 · mono 4 · dist 3 · tipo 5 · sist 5 · sett 4 · dur 4 · prem 5 · ess 4\nWenger è ormai un descrittore sotto il marchio JBT Marel: sistema impeccabile, identità propria quasi azzerata."
+     },
+     "nws": {
+      "v": 1,
+      "t": "1",
+      "n": "1 notizie su Wenger negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 277,
+      "t": "277",
+      "n": "forza del dominio wenger.com: 277 su 1.000, 364 domini con link al sito"
+     },
+     "ai": {
+      "v": 0,
+      "t": "0/32",
+      "n": "citata in 0 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)"
+     }
+    }
+   },
+   "clextral": {
+    "seg": [
+     "impianti"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 70,
+      "t": "1956",
+      "n": "70 anni. Fondata nel 1956 a Firminy (Francia)"
+     },
+     "soc": {
+      "v": 225,
+      "t": "225",
+      "n": "follower: somma di YouTube, Instagram"
+     },
+     "rvw": {
+      "v": 81.25,
+      "t": "★4.3 ★4.2",
+      "n": "★4.3 Google (49) · CLEXTRAL SAS, 1 Rue du Colonel Riez, Firminy (sede); la scheda dello stabilimento ZI la Martinière non ha recensioni. Letto via Firecrawl Maps\n★4.2 Indeed (19)"
+     },
+     "awd": {
+      "v": 0,
+      "t": "0",
+      "n": "nessun premio trovato"
+     },
+     "logo": {
+      "v": 58.333333333333336,
+      "t": "3.3/5",
+      "n": "rid 3 · mono 4 · dist 4 · tipo 2 · sist 3 · sett 4 · dur 3 · prem 3 · ess 4\nUn'idea propria e pertinente (l'ellisse con la X che richiama l'estrusore bivite) in un wordmark solido ma un po' pesante."
+     },
+     "nws": {
+      "v": 0,
+      "t": "0",
+      "n": "0 notizie su Clextral negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "ai": {
+      "v": 1,
+      "t": "1/32",
+      "n": "citata in 1 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)"
+     }
+    }
+   },
+   "ottevanger": {
+    "seg": [
+     "impianti"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 117,
+      "t": "1909",
+      "n": "117 anni. Attiva dal 1909 (data riportata anche nel marchio 'Since 1909')"
+     },
+     "soc": {
+      "v": 10839,
+      "t": "10.839",
+      "n": "follower: somma di LinkedIn, YouTube, Instagram, Facebook"
+     },
+     "rvw": {
+      "v": 67.5,
+      "t": "★3.7",
+      "n": "★3.7 Google (6) · Ottevanger Milling Engineers, Moerkapelse Zijde 32, Moerkapelle (sede). Letto via Firecrawl Maps"
+     },
+     "awd": {
+      "v": 0,
+      "t": "0",
+      "n": "nessun premio trovato"
+     },
+     "logo": {
+      "v": 44.44444444444444,
+      "t": "2.8/5",
+      "n": "rid 2 · mono 3 · dist 4 · tipo 2 · sist 3 · sett 3 · dur 3 · prem 3 · ess 2\nForte radice olandese (il mulino) e un nome nero condensato che regge, ma il simbolo è un'illustrazione più che un segno."
+     },
+     "nws": {
+      "v": 0,
+      "t": "0",
+      "n": "0 notizie su Ottevanger negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 246,
+      "t": "246",
+      "n": "forza del dominio ottevanger.com: 246 su 1.000, 620 domini con link al sito"
+     },
+     "ai": {
+      "v": 3,
+      "t": "3/32",
+      "n": "citata in 3 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)"
+     }
+    }
+   },
+   "coperion": {
+    "seg": [
+     "impianti",
+     "trasporto"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 25,
+      "t": "2001",
+      "n": "25 anni. Il nome Coperion nasce nel 2001 riunendo Werner & Pfleiderer e Waeschle; il ramo material handling di Weingarten (ex Waeschle) compie 125 anni nel 2025"
+     },
+     "soc": {
+      "v": 59484,
+      "t": "59.484",
+      "n": "follower: somma di LinkedIn, Instagram"
+     },
+     "rvw": {
+      "v": 75,
+      "t": "★4.2 ★3.8",
+      "n": "★4.2 Google (19) · Coperion GmbH, Theodorstraße 10, Stuttgart-Feuerbach (sede). Letto via Firecrawl Maps\n★3.8 Kununu (124)"
+     },
+     "awd": {
+      "v": 0,
+      "t": "0",
+      "n": "nessun premio trovato"
+     },
+     "logo": {
+      "v": 47.22222222222222,
+      "t": "2.9/5",
+      "n": "rid 2 · mono 3 · dist 2 · tipo 3 · sist 3 · sett 3 · dur 3 · prem 3 · ess 4\nOrdinato ma generico: un minuscolo nero con un arco azzurro che si perde appena il logo diventa piccolo."
+     },
+     "nws": {
+      "v": 30,
+      "t": "30",
+      "n": "30 notizie su Coperion negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 356,
+      "t": "356",
+      "n": "forza del dominio coperion.com: 356 su 1.000, 2210 domini con link al sito"
+     },
+     "ai": {
+      "v": 1,
+      "t": "1/32",
+      "n": "citata in 1 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)"
+     }
+    }
+   },
+   "vanaarsen": {
+    "seg": [
+     "impianti"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 77,
+      "t": "1949",
+      "n": "77 anni. Attiva dal 1949 a Panheel (Paesi Bassi)"
+     },
+     "soc": {
+      "v": 10843,
+      "t": "10.843",
+      "n": "follower: somma di LinkedIn, YouTube"
+     },
+     "rvw": {
+      "v": 82.5,
+      "t": "★4.3",
+      "n": "★4.3 Google (34) · Van Aarsen International, Heelderweg 11, Heel/Panheel (sede). Letto via Firecrawl Maps"
+     },
+     "awd": {
+      "v": 0,
+      "t": "0",
+      "n": "nessun premio trovato"
+     },
+     "logo": {
+      "v": 38.888888888888886,
+      "t": "2.6/5",
+      "n": "rid 2 · mono 3 · dist 2 · tipo 2 · sist 2 · sett 3 · dur 3 · prem 3 · ess 3\nRestyling pulito ma con il simbolo più comune del settore mangimi: la spiga."
+     },
+     "nws": {
+      "v": 1,
+      "t": "1",
+      "n": "1 notizie su Van Aarsen (Triott) negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "ai": {
+      "v": 2,
+      "t": "2/32",
+      "n": "citata in 2 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)"
+     }
+    }
+   },
+   "famsun": {
+    "seg": [
+     "impianti"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 59,
+      "t": "1967",
+      "n": "59 anni. origini nel 1967 come Muyang Group; dal 2015 attività trasferite sotto il nome FAMSUN"
+     },
+     "soc": {
+      "v": 72241,
+      "t": "72.241",
+      "n": "follower: somma di LinkedIn, Facebook"
+     },
+     "rvw": {
+      "v": 50,
+      "t": "★3.0",
+      "n": "★3.0 Glassdoor (13)"
+     },
+     "awd": {
+      "v": 4,
+      "t": "4",
+      "n": "2022: VICTAM Animal Feed Innovation Award, categoria Acquacoltura, per il polverizzatore verticale SWFL170\n2022: Distinction Award agli AFTaN/GRAPAS Innovation Awards per un essiccatore a risparmio energetico\n2025: Feed Milling Industry Award a VICTAM LATAM 2025 per l'innovazione tecnica\n2026: Menzione 'highly commended' agli AFTaN Awards di VICTAM International 2026 per il sistema di controllo della pellettatrice senza operatore"
+     },
+     "logo": {
+      "v": 52.77777777777778,
+      "t": "3.1/5",
+      "n": "rid 2 · mono 5 · dist 2 · tipo 3 · sist 2 · sett 3 · dur 4 · prem 2 · ess 5\nWordmark arancio pieno, semplice e robusto, senza un dettaglio che lo renda davvero suo."
+     },
+     "nws": {
+      "v": 1,
+      "t": "1",
+      "n": "1 notizie su Famsun negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 333,
+      "t": "333",
+      "n": "forza del dominio famsun.com: 333 su 1.000, 485 domini con link al sito"
+     },
+     "ai": {
+      "v": 2,
+      "t": "2/32",
+      "n": "citata in 2 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)"
+     }
+    }
+   },
+   "cablevey": {
+    "seg": [
+     "trasporto"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 55,
+      "t": "1971",
+      "n": "55 anni. azienda familiare fondata nel 1971 per il trasporto di granaglie e sementi; dal 2021 di May River Capital"
+     },
+     "soc": {
+      "v": 2370,
+      "t": "2370",
+      "n": "follower: somma di LinkedIn, Instagram"
+     },
+     "rvw": {
+      "v": 42.50000000000001,
+      "t": "★2.7",
+      "n": "★2.7 Indeed (6)"
+     },
+     "awd": {
+      "v": 0,
+      "t": "0",
+      "n": "nessun premio trovato"
+     },
+     "logo": {
+      "v": 16.666666666666668,
+      "t": "1.7/5",
+      "n": "rid 2 · mono 1 · dist 3 · tipo 2 · sist 2 · sett 2 · dur 1 · prem 1 · ess 1\nUn badge con smussi, ombre e tre colori: un logo da anni Duemila che non regge a un colore."
+     },
+     "nws": {
+      "v": 0,
+      "t": "0",
+      "n": "0 notizie su Cablevey negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "ai": {
+      "v": 0,
+      "t": "0/32",
+      "n": "citata in 0 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)"
+     }
+    }
+   },
+   "concetti": {
+    "seg": [
+     "packaging"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 108,
+      "t": "1918",
+      "n": "108 anni. officina artigiana di Domenico Concetti nel 1918; macchine per l'insacco dal 1975"
+     },
+     "rev": {
+      "v": 62.93,
+      "t": "62,9 M€",
+      "n": "bilancio 2025 (2024: 52,30 M€)"
+     },
+     "soc": {
+      "v": 10646,
+      "t": "10.646",
+      "n": "follower: somma di LinkedIn"
+     },
+     "rvw": {
+      "v": 92.5,
+      "t": "★4.7",
+      "n": "★4.7 Google (95) · Concetti S.p.A., Via della Comunità 14, Bastia Umbra (PG)"
+     },
+     "awd": {
+      "v": 1,
+      "t": "1",
+      "n": "2024: 4° posto nella categoria TIGRE (fatturato 50–100 M€) al Best Value Award 2024"
+     },
+     "logo": {
+      "v": 47.22222222222222,
+      "t": "2.9/5",
+      "n": "rid 3 · mono 3 · dist 2 · tipo 3 · sist 3 · sett 3 · dur 3 · prem 3 · ess 3\nUn logo industriale nella media: segno a C ordinato e nome leggibile, senza difetti gravi né guizzi."
+     },
+     "nws": {
+      "v": 0,
+      "t": "0",
+      "n": "0 notizie su Concetti negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 230,
+      "t": "230",
+      "n": "forza del dominio concetti.com: 230 su 1.000, 594 domini con link al sito"
+     },
+     "ai": {
+      "v": 10,
+      "t": "10/32",
+      "n": "citata in 10 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)"
+     }
+    }
+   },
+   "statec": {
+    "seg": [
+     "packaging"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 18,
+      "t": "2008",
+      "n": "18 anni. STATEC BINDER nasce il 31 ottobre 2008 dalla joint venture tra Statec e il ramo imballaggio di Binder+Co; Statec ha radici più antiche (oltre 45 anni di esperienza dichiarati)"
+     },
+     "rev": {
+      "v": 55.2,
+      "t": "55,2 M€",
+      "n": "2024, bilancio Binder+Co (azionista al 50,7%); 2023: 41,9 M€"
+     },
+     "rvw": {
+      "v": 77.5,
+      "t": "★4.7 ★3.5",
+      "n": "★4.7 Google (23) · STATEC BINDER GmbH, Industriestraße 32, Gleisdorf\n★3.5 Kununu (11)"
+     },
+     "awd": {
+      "v": 2,
+      "t": "2",
+      "n": "2023: Titolo 'Leitbetrieb Austria' (azienda leader, marchio di qualità del servizio); profilo Leitbetriebe pubblicato a luglio 2023\n2026: Medaglia di bronzo EcoVadis per la sostenibilità (top 35% delle aziende valutate), valida fino ad aprile 2027"
+     },
+     "logo": {
+      "v": 50,
+      "t": "3.0/5",
+      "n": "rid 2 · mono 4 · dist 3 · tipo 3 · sist 3 · sett 4 · dur 3 · prem 3 · ess 2\nSimbolo che racconta il mestiere (sacco e pallet), ma i dettagli fini e il payoff lungo non reggono in piccolo."
+     },
+     "nws": {
+      "v": 0,
+      "t": "0",
+      "n": "0 notizie su Statec Binder negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 277,
+      "t": "277",
+      "n": "forza del dominio statec-binder.com: 277 su 1.000, 398 domini con link al sito"
+     },
+     "ai": {
+      "v": 8,
+      "t": "8/32",
+      "n": "citata in 8 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)"
+     }
+    }
+   },
+   "premiertech": {
+    "seg": [
+     "packaging"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 103,
+      "t": "1923",
+      "n": "103 anni. presente nel settore originario (torba) dal 1923, diversificata dal 1990; centenario celebrato nel 2023"
+     },
+     "rev": {
+      "v": 705,
+      "t": "705 M€",
+      "n": "1.069 M$ CAD esercizio 2025 (1.100 nel 2024), convertiti a ~0,66 €/CAD · intero gruppo, include acqua e orticoltura"
+     },
+     "soc": {
+      "v": 46742,
+      "t": "46.742",
+      "n": "follower: somma di LinkedIn, Instagram, Facebook"
+     },
+     "rvw": {
+      "v": 51.25,
+      "t": "★2.4 ★3.7",
+      "n": "★2.4 Google (66) · Premier Tech, campus aziendale, 1 Av. Premier, Rivière-du-Loup (Québec)\n★3.7 Glassdoor (128)"
+     },
+     "awd": {
+      "v": 0,
+      "t": "0",
+      "n": "nessun premio trovato"
+     },
+     "logo": {
+      "v": 75,
+      "t": "4.0/5",
+      "n": "rid 5 · mono 5 · dist 3 · tipo 3 · sist 4 · sett 4 · dur 4 · prem 4 · ess 4\nIl riferimento tra i concorrenti diretti: un monogramma P che funziona da solo a 16 px e un nome compatto su due righe."
+     },
+     "nws": {
+      "v": 1,
+      "t": "1",
+      "n": "1 notizie su Premier Tech negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 414,
+      "t": "414",
+      "n": "forza del dominio premiertech.com: 414 su 1.000, 969 domini con link al sito"
+     },
+     "ai": {
+      "v": 7,
+      "t": "7/32",
+      "n": "citata in 7 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)"
+     }
+    }
+   },
+   "payper": {
+    "seg": [
+     "packaging"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 53,
+      "t": "1973",
+      "n": "53 anni. fondata nel 1973 a Lleida con il primo sistema di pesatura per l'industria dei fertilizzanti"
+     },
+     "soc": {
+      "v": 677,
+      "t": "677",
+      "n": "follower: somma di Instagram"
+     },
+     "rvw": {
+      "v": 88.75,
+      "t": "★4.3 ★4.8",
+      "n": "★4.3 Google (22) · PAYPER, S.A., Polígono Industrial Vinyes del Mig, Bell-lloc d'Urgell (Lleida)\n★4.8 Glassdoor (7) · profilo 'PAYPER Bagging'; le recensioni visibili vengono dalla sede di Pune (India)"
+     },
+     "awd": {
+      "v": 0,
+      "t": "0",
+      "n": "nessun premio trovato"
+     },
+     "logo": {
+      "v": 66.66666666666666,
+      "t": "3.7/5",
+      "n": "rid 3 · mono 5 · dist 4 · tipo 4 · sist 3 · sett 3 · dur 4 · prem 3 · ess 4\nWordmark rosso molto pesante con tagli a stencil: prova che un'azienda media può avere un marchio forte senza simbolo."
+     },
+     "nws": {
+      "v": 1,
+      "t": "1",
+      "n": "1 notizie su Payper negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 292,
+      "t": "292",
+      "n": "forza del dominio payper.com: 292 su 1.000, 225 domini con link al sito"
+     },
+     "ai": {
+      "v": 5,
+      "t": "5/32",
+      "n": "citata in 5 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)"
+     }
+    }
+   },
+   "fragola": {
+    "seg": [
+     "impianti"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 65,
+      "t": "1961",
+      "n": "65 anni. fondata ad Assisi nel 1961 dai fratelli Gino e Nello Fragola"
+     },
+     "rev": {
+      "v": 19.27,
+      "t": "19,3 M€",
+      "n": "bilancio 2025 (2024: 20,70 M€)"
+     },
+     "soc": {
+      "v": 6629,
+      "t": "6629",
+      "n": "follower: somma di LinkedIn, YouTube, Instagram, Facebook"
+     },
+     "rvw": {
+      "v": 92.5,
+      "t": "★4.7",
+      "n": "★4.7 Google (6) · F.lli Fragola S.p.a., Via del Caminaccio 2, Assisi (PG)"
+     },
+     "awd": {
+      "v": 0,
+      "t": "0",
+      "n": "nessun premio trovato"
+     },
+     "logo": {
+      "v": 41.666666666666664,
+      "t": "2.7/5",
+      "n": "rid 3 · mono 2 · dist 2 · tipo 3 · sist 3 · sett 3 · dur 2 · prem 2 · ess 4\nOrdinato e leggibile, ma il quadrato a squadre colorate è uno dei segni più comuni nell'industria."
+     },
+     "nws": {
+      "v": 0,
+      "t": "0",
+      "n": "0 notizie su Fragola negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 299,
+      "t": "299",
+      "n": "forza del dominio fragolaspa.com: 299 su 1.000, 107 domini con link al sito"
+     },
+     "ai": {
+      "v": 3,
+      "t": "3/32",
+      "n": "citata in 3 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)"
+     }
+    }
+   },
+   "paglierani": {
+    "seg": [
+     "packaging",
+     "trasporto"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 100,
+      "t": "1926",
+      "n": "100 anni. fondata nel 1926 da Fernando Paglierani"
+     },
+     "soc": {
+      "v": 2095,
+      "t": "2095",
+      "n": "follower: somma di LinkedIn, YouTube"
+     },
+     "rvw": {
+      "v": 100,
+      "t": "★5.0",
+      "n": "★5.0 Google (17) · Paglierani s.r.l., Via Santarcangiolese 5, Torriana (RN)"
+     },
+     "awd": {
+      "v": 0,
+      "t": "0",
+      "n": "nessun premio trovato"
+     },
+     "logo": {
+      "v": 30.555555555555557,
+      "t": "2.2/5",
+      "n": "rid 2 · mono 2 · dist 3 · tipo 2 · sist 2 · sett 3 · dur 2 · prem 2 · ess 2\nSimbolo a pallet riconoscibile, ma blu e rosso, nome condensato e payoff sottile non formano un insieme."
+     },
+     "nws": {
+      "v": 0,
+      "t": "0",
+      "n": "0 notizie su Paglierani negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "ai": {
+      "v": 4,
+      "t": "4/32",
+      "n": "citata in 4 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)"
+     }
+    }
+   },
+   "duravant": {
+    "seg": [
+     "packaging",
+     "trasporto"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 12,
+      "t": "2014",
+      "n": "12 anni. nome e marchio Duravant lanciati nel 2014 (rinomina di un gruppo che dichiara oltre 100 anni di storia operativa)"
+     },
+     "soc": {
+      "v": 21544,
+      "t": "21.544",
+      "n": "follower: somma di LinkedIn, YouTube"
+     },
+     "rvw": {
+      "v": 65,
+      "t": "★3.6",
+      "n": "★3.6 Glassdoor (18)"
+     },
+     "awd": {
+      "v": 1,
+      "t": "1",
+      "n": "2026: T-TEK (azienda Duravant) riceve il Coca-Cola Northeast Supplier Recognition Award"
+     },
+     "logo": {
+      "v": 52.77777777777778,
+      "t": "3.1/5",
+      "n": "rid 3 · mono 3 · dist 2 · tipo 4 · sist 2 · sett 3 · dur 3 · prem 4 · ess 4\nPulito e professionale, ma la D a barre sovrapposte è un cliché da azienda tecnologica."
+     },
+     "nws": {
+      "v": 2,
+      "t": "2",
+      "n": "2 notizie su Duravant (nVenia, Hamer, Fischbein) negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 364,
+      "t": "364",
+      "n": "forza del dominio duravant.com: 364 su 1.000, 427 domini con link al sito"
+     },
+     "ai": {
+      "v": 1,
+      "t": "1/32",
+      "n": "citata in 1 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)"
+     }
+    }
+   },
+   "coesia": {
+    "seg": [
+     "generalisti"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 103,
+      "t": "1923",
+      "n": "103 anni. il gruppo nasce attorno a G.D, fondata nel 1923 come produttore di motociclette e rilevata da Enzo Seràgnoli a fine anni '30"
+     },
+     "rev": {
+      "v": 2121,
+      "t": "2,12 Md€",
+      "n": "2025"
+     },
+     "soc": {
+      "v": 97456,
+      "t": "97.456",
+      "n": "follower: somma di LinkedIn"
+     },
+     "rvw": {
+      "v": 77.5,
+      "t": "★4.7 ★3.5",
+      "n": "★4.7 Google (94) · Coesia S.p.A., Via Battindarno 91, Bologna (sede)\n★3.5 Indeed (72)"
+     },
+     "awd": {
+      "v": 3,
+      "t": "3",
+      "n": "2024: Medaglia d'argento EcoVadis per la sostenibilità (top 15% delle aziende valutate)\n2025: Medaglia d'oro EcoVadis per la sostenibilità (top 5% di oltre 150.000 aziende valutate)\n2026: Inserita nella A List di CDP con punteggio 'A' sul tema clima"
+     },
+     "logo": {
+      "v": 58.333333333333336,
+      "t": "3.3/5",
+      "n": "rid 3 · mono 2 · dist 4 · tipo 3 · sist 4 · sett 2 · dur 3 · prem 4 · ess 5\nLa o spezzata in due archi rossi è un'idea semplice e memorabile, dentro un minuscolo grigio un po' morbido per l'industria."
+     },
+     "nws": {
+      "v": 3,
+      "t": "3",
+      "n": "3 notizie su Coesia negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 407,
+      "t": "407",
+      "n": "forza del dominio coesia.com: 407 su 1.000, 990 domini con link al sito"
+     },
+     "ai": {
+      "v": 0,
+      "t": "0/32",
+      "n": "citata in 0 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)"
+     }
+    }
+   },
+   "ima": {
+    "seg": [
+     "generalisti"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 65,
+      "t": "1961",
+      "n": "65 anni. IMA S.p.A. fondata nel 1961 a Bologna"
+     },
+     "rev": {
+      "v": 2474.8,
+      "t": "2,47 Md€",
+      "n": "2025"
+     },
+     "soc": {
+      "v": 213747,
+      "t": "213.747",
+      "n": "follower: somma di LinkedIn, Instagram, Facebook"
+     },
+     "rvw": {
+      "v": 80,
+      "t": "★4.6 ★3.8",
+      "n": "★4.6 Google (29) · I.M.A. Industria Macchine Automatiche S.p.A., Via Emilia 428/442, Ozzano dell'Emilia (sede)\n★3.8 Glassdoor (58)"
+     },
+     "awd": {
+      "v": 8,
+      "t": "8",
+      "n": "2023: IMA Life vince il primo premio agli Interphex NY Awards 2023\n2024: IMA Life vince gli Interphex NY Awards per il terzo anno consecutivo\n2024: Medaglia 'Quality and Innovation' alla fiera Warsaw Pack 2024\n2024: Doytronic 120 di IMA Ilapak vince l'Oscar de l'Emballage 2024 (categoria produzione, imballaggio primario)\n2024: Certificazione Top Employer 2024\n2025: The Medicine Maker Company of the Year Awards: miglior fornitore di macchine di processo\n2025: TILE-X riceve il Biotech Innovation Award a Interphex NY\n2026: La comprimitrice DOMINA (IMA Active) vince The Medicine Maker Innovation Awards (edizione 2025, annunciato nel 2026)"
+     },
+     "logo": {
+      "v": 77.77777777777777,
+      "t": "4.1/5",
+      "n": "rid 4 · mono 4 · dist 5 · tipo 4 · sist 4 · sett 3 · dur 5 · prem 4 · ess 4\nSigla corta e pesante con un blocco rosso tagliato da una linea bianca: uno dei marchi più riconoscibili del packaging italiano."
+     },
+     "nws": {
+      "v": 2,
+      "t": "2",
+      "n": "2 notizie su IMA negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 524,
+      "t": "524",
+      "n": "forza del dominio imagroup.com: 524 su 1.000, 917 domini con link al sito"
+     },
+     "ai": {
+      "v": 0,
+      "t": "0/32",
+      "n": "citata in 0 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)\nGoogle AI Overview: 225 menzioni del dominio imagroup.com"
+     }
+    }
+   },
+   "marchesini": {
+    "seg": [
+     "generalisti"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 52,
+      "t": "1974",
+      "n": "52 anni. fondata nel 1974 da Massimo Marchesini, che costruì la prima astucciatrice nel garage di Pianoro"
+     },
+     "rev": {
+      "v": 591,
+      "t": "591 M€",
+      "n": "gruppo 2023 · capogruppo 2024: 369 M€"
+     },
+     "soc": {
+      "v": 97967,
+      "t": "97.967",
+      "n": "follower: somma di LinkedIn, Instagram"
+     },
+     "rvw": {
+      "v": 81.25,
+      "t": "★4.7 ★3.8",
+      "n": "★4.7 Google (164) · Marchesini Group S.p.A., Via Nazionale 100, Pianoro (sede)\n★3.8 Glassdoor (53)"
+     },
+     "awd": {
+      "v": 0,
+      "t": "0",
+      "n": "nessun premio trovato"
+     },
+     "logo": {
+      "v": 63.888888888888886,
+      "t": "3.6/5",
+      "n": "rid 4 · mono 5 · dist 4 · tipo 2 · sist 3 · sett 3 · dur 4 · prem 4 · ess 3\nCerchio rosso con la M scavata: segno compatto e monocromo, con un nome sotto molto ordinario."
+     },
+     "nws": {
+      "v": 3,
+      "t": "3",
+      "n": "3 notizie su Marchesini Group negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 357,
+      "t": "357",
+      "n": "forza del dominio marchesini.com: 357 su 1.000, 896 domini con link al sito"
+     },
+     "ai": {
+      "v": 0,
+      "t": "0/32",
+      "n": "citata in 0 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)\nGoogle AI Overview: 57 menzioni del dominio marchesini.com"
+     }
+    }
+   },
+   "umbra": {
+    "seg": [
+     "packaging"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 31,
+      "t": "1995",
+      "n": "31 anni. fondazione di Umbra Packaging e invenzione dell'insaccatrice UP1000 nel 1995"
+     },
+     "rev": {
+      "v": 18.03,
+      "t": "18 M€",
+      "n": "bilancio 2025"
+     },
+     "soc": {
+      "v": 5050,
+      "t": "5050",
+      "n": "follower: somma di LinkedIn, Instagram"
+     },
+     "rvw": {
+      "v": 80,
+      "t": "★4.2",
+      "n": "★4.2 Google (6) · Umbra Packaging Srl, Viale dei Pini 46/48, Petrignano di Assisi (sede)"
+     },
+     "awd": {
+      "v": 0,
+      "t": "0",
+      "n": "nessun premio trovato"
+     },
+     "logo": {
+      "v": 36.111111111111114,
+      "t": "2.4/5",
+      "n": "rid 2 · mono 2 · dist 2 · tipo 3 · sist 3 · sett 3 · dur 3 · prem 2 · ess 2\nMonogramma UP a linee parallele blu e gialle: corretto, ma poco distintivo e debole in piccolo."
+     },
+     "nws": {
+      "v": 0,
+      "t": "0",
+      "n": "0 notizie su Umbra Packaging negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 131,
+      "t": "131",
+      "n": "forza del dominio umbrapackaging.it: 131 su 1.000, 123 domini con link al sito"
+     },
+     "ai": {
+      "v": 1,
+      "t": "1/32",
+      "n": "citata in 1 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)"
+     }
+    }
+   },
+   "haver": {
+    "seg": [
+     "packaging"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 139,
+      "t": "1887",
+      "n": "139 anni. anno di fondazione indicato dall'azienda; impresa di famiglia di Oelde"
+     },
+     "rev": {
+      "v": 598,
+      "t": "598 M€",
+      "n": "2025, Haver & Boecker OHG (2024: 572 M€) · registro tedesco"
+     },
+     "soc": {
+      "v": 12429,
+      "t": "12.429",
+      "n": "follower: somma di LinkedIn, Instagram"
+     },
+     "rvw": {
+      "v": 82.5,
+      "t": "★4.5 ★4.1",
+      "n": "★4.5 Google (54) · HAVER & BOECKER OHG, Die Maschinenfabrik, Carl-Haver-Platz 3, Oelde (sede)\n★4.1 Kununu (209)"
+     },
+     "awd": {
+      "v": 1,
+      "t": "1",
+      "n": "2026: Sigillo kununu Top Company, assegnato ogni anno dal 2022 (sei anni consecutivi, fino al 2027)"
+     },
+     "logo": {
+      "v": 58.333333333333336,
+      "t": "3.3/5",
+      "n": "rid 2 · mono 4 · dist 5 · tipo 3 · sist 3 · sett 3 · dur 4 · prem 4 · ess 2\nIl segno più distintivo del gruppo: uno stemma con martelli, corona e rete metallica che nessun altro costruttore può copiare."
+     },
+     "nws": {
+      "v": 13,
+      "t": "13",
+      "n": "13 notizie su Haver & Boecker negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "web": {
+      "v": 345,
+      "t": "345",
+      "n": "forza del dominio haverboecker.com: 345 su 1.000, 1711 domini con link al sito"
+     },
+     "ai": {
+      "v": 6,
+      "t": "6/32",
+      "n": "citata in 6 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)\nGoogle AI Overview: 71 menzioni del dominio haverboecker.com"
+     }
+    }
+   },
+   "technipes": {
+    "seg": [
+     "packaging"
+    ],
+    "me": false,
+    "f": {
+     "yr": {
+      "v": 38,
+      "t": "1988",
+      "n": "38 anni. fondata a Santarcangelo di Romagna nel 1988, guidata dalla famiglia Barosi"
+     },
+     "rev": {
+      "v": 30.4,
+      "t": "30,4 M€",
+      "n": "2025 (2024: 30,8 M€) · registro imprese"
+     },
+     "soc": {
+      "v": 2159,
+      "t": "2159",
+      "n": "follower: somma di LinkedIn"
+     },
+     "rvw": {
+      "v": 95,
+      "t": "★4.8",
+      "n": "★4.8 Google (12) · Technipes, Via del Gelso 12, Santarcangelo di Romagna (sede)"
+     },
+     "awd": {
+      "v": 0,
+      "t": "0",
+      "n": "nessun premio trovato"
+     },
+     "logo": {
+      "v": 13.88888888888889,
+      "t": "1.6/5",
+      "n": "rid 1 · mono 2 · dist 3 · tipo 1 · sist 2 · sett 2 · dur 1 · prem 1 · ess 1\nIl logo più datato del gruppo: lettere bianche con contorno, righe di velocità e bandierina, disponibile solo in un raster povero."
+     },
+     "nws": {
+      "v": 1,
+      "t": "1",
+      "n": "1 notizie su Technipes negli ultimi 90 giorni nel feed del cruscotto (esclusi i post LinkedIn dell'azienda)"
+     },
+     "ai": {
+      "v": 1,
+      "t": "1/32",
+      "n": "citata in 1 risposte su 32 (8 domande a 4 assistenti AI con ricerca web)"
+     }
+    }
+   }
+  },
+  "src": {
+   "massini": [
+    [
+     "fondazione",
+     "https://www.massiniindustries.com/company/"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/?q=place_id:ChIJ8Ylxp-ecLhMR7XXiarPQM0g"
+    ],
+    [
+     "marchi",
+     "https://www.massiniindustries.com/brands/"
+    ],
+    [
+     "logo",
+     "https://www.massiniindustries.com/wp-content/uploads/2024/11/logo-massini.png"
+    ]
+   ],
+   "buhler": [
+    [
+     "fondazione",
+     "https://www.buhlergroup.com/global/en/purpose-community/about-buhler.html"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/?q=place_id:ChIJOdCSiYfomkcRDIWD_XMSu3w"
+    ],
+    [
+     "Kununu",
+     "https://www.kununu.com/ch/buehlergroup"
+    ],
+    [
+     "premio 2025",
+     "https://www.buhlergroup.com/global/en/media/media-releases/buehler-wins-at-the-china-switzerland-business-awards.html"
+    ],
+    [
+     "premio 2025",
+     "https://www.buhlergroup.com/global/en/media/media-releases/buehler-wins-at-the-china-switzerland-business-awards.html"
+    ],
+    [
+     "marchi",
+     "https://www.buhlergroup.com/global/en/about-us.html"
+    ],
+    [
+     "logo",
+     "https://www.buhlergroup.com/etc.clientlibs/buhlergroup/clientlibs/clientlibs-base/resources/images/new%20navigation%20icons/Logo.svg"
+    ]
+   ],
+   "andritz": [
+    [
+     "fondazione",
+     "https://www.andritz.com/group-en/about-us"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/?q=place_id:ChIJdbXg0tA1bkcRCgKeAMKNPq8"
+    ],
+    [
+     "Kununu",
+     "https://www.kununu.com/at/andritz/kommentare"
+    ],
+    [
+     "premio 2024",
+     "https://www.andritz.com/newsroom-en/automation/2024-03-18-mima-award-group"
+    ],
+    [
+     "premio 2025",
+     "https://www.linkedin.com/posts/celonis_congratulations-to-andritz-winner-of-the-activity-7399703735121256448-rt8r"
+    ],
+    [
+     "marchi",
+     "https://www.schulergroup.com/"
+    ],
+    [
+     "logo",
+     "https://www.andritz.com/resource/blob/392/177201e8778299a353f0dfe0b2a0741c/andritz-logo-icon.webp"
+    ]
+   ],
+   "wenger": [
+    [
+     "fondazione",
+     "https://wenger.com/about"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/?q=place_id:ChIJwUncAESBlYcRVUNDH0apaPw"
+    ],
+    [
+     "Glassdoor",
+     "https://www.glassdoor.com/Reviews/Wenger-Manufacturing-Reviews-E1641879.htm"
+    ],
+    [
+     "marchi",
+     "https://wenger.com/"
+    ],
+    [
+     "logo",
+     "https://wenger.com/images/logo@2x.png"
+    ]
+   ],
+   "clextral": [
+    [
+     "fondazione",
+     "https://www.clextral.com/research-innovation/"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/?q=place_id:ChIJqSY_7UCw9UcRECFHRyu0zck"
+    ],
+    [
+     "Indeed",
+     "https://www.indeed.com/cmp/Clextral/reviews"
+    ],
+    [
+     "marchi",
+     "https://www.clextral.com/"
+    ],
+    [
+     "logo",
+     "https://www.clextral.com/app/themes/clextral2021/assets/img/svg/logo-clextral-blue-header.svg"
+    ]
+   ],
+   "ottevanger": [
+    [
+     "fondazione",
+     "https://www.ottevanger.com/"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/?q=place_id:ChIJC2A36kDOxUcREulbU7CAFgs"
+    ],
+    [
+     "Indeed",
+     "https://www.indeed.com/cmp/Ottevanger/reviews"
+    ],
+    [
+     "marchi",
+     "https://www.triottgroup.com/"
+    ],
+    [
+     "logo",
+     "https://www.ottevanger.com/wp-content/themes/theme/img/logo.svg"
+    ]
+   ],
+   "coperion": [
+    [
+     "fondazione",
+     "https://plasticker.de/Plastics_News_6318_Coperion_Fusion_of_two_group_companies_Coperion_Werner_+_Pfleiderer_and_Coperion_Waeschle"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/?q=place_id:ChIJSwaNPpTamUcRvmOwtiqVsho"
+    ],
+    [
+     "Kununu",
+     "https://www.kununu.com/de/coperion/kommentare"
+    ],
+    [
+     "marchi",
+     "https://www.coperion.com/en/about-us"
+    ],
+    [
+     "logo",
+     "https://www.coperion.com/media/zbsdbxya/coperion_logo.svg"
+    ]
+   ],
+   "vanaarsen": [
+    [
+     "fondazione",
+     "https://vanaarsen.com/about-us/"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/?q=place_id:ChIJGU4lU5TKwEcRFmavl2Phmc4"
+    ],
+    [
+     "Indeed",
+     "https://www.indeed.com/cmp/Van-Aarsen/reviews"
+    ],
+    [
+     "marchi",
+     "https://vanaarsen.com/about-us/"
+    ],
+    [
+     "logo",
+     "https://vanaarsen.com/wp-content/uploads/2024/09/logo.png"
+    ]
+   ],
+   "famsun": [
+    [
+     "fondazione",
+     "https://baike.baidu.com/en/item/FAMSUN%20Group/4900920"
+    ],
+    [
+     "Glassdoor",
+     "https://www.glassdoor.com/Overview/Working-at-FAMSUN-EI_IE1297413.11,17.htm"
+    ],
+    [
+     "premio 2022",
+     "https://victaminternational.com/exhibiting/animal-feed-awards-2022"
+    ],
+    [
+     "premio 2022",
+     "https://millingandgrain.com/the-winners-grapas-innovation-awards-animal-feed-technology-and-nutrition-awards-aftan-2022-54839/"
+    ],
+    [
+     "premio 2025",
+     "https://en.famsun.com/resource-news/491.html"
+    ],
+    [
+     "premio 2026",
+     "https://www.feedandadditive.com/victam-international-highlights-innovation-across-feed-and-grain-sectors/"
+    ],
+    [
+     "marchi",
+     "https://en.famsun.com/about-us.html"
+    ],
+    [
+     "logo",
+     "https://en.famsun.com/uploads/upload/images/20260728/bc6496aac4a5cdb5da5c90c494d9c2b7.svg"
+    ]
+   ],
+   "cablevey": [
+    [
+     "fondazione",
+     "https://www.linkedin.com/company/cablevey-conveyors"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/Cablevey+by+Akona/data=!4m7!3m6!1s0x87ef4d631690af01:0xc5ec84dd270fc89d!8m2!3d41.2664578!4d-92.6034584!16s%2Fg%2F1v3kj1kt"
+    ],
+    [
+     "Indeed",
+     "https://www.indeed.com/cmp/Cablevey-Conveyors/reviews"
+    ],
+    [
+     "marchi",
+     "https://akonasolutions.com/aftersales/"
+    ],
+    [
+     "logo",
+     "https://cablevey.com/wp-content/uploads/2023/04/Cablevey-Conveyors-logo-WS.webp"
+    ]
+   ],
+   "concetti": [
+    [
+     "fondazione",
+     "https://www.concetti.com/the-company"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/Concetti+S.p.A./@43.0727809,12.5216703,17z/data=!4m6!3m5!1s0x132e9c327c22f723:0xc287d429bf283c07!8m2!3d43.0727809!4d12.5216703!16s%2Fg%2F1td5brkz"
+    ],
+    [
+     "premio 2024",
+     "https://www.concetti.com/events/124-news/1327-concetti-wins-4th-place-at-best-value-awar"
+    ],
+    [
+     "marchi",
+     "https://www.concetti.com/the-company"
+    ],
+    [
+     "logo",
+     "https://www.concetti.com/images/icone_home/logo_concetti.png"
+    ]
+   ],
+   "statec": [
+    [
+     "fondazione",
+     "https://www.statec-binder.com/en/news-events/news/10-years-statec-binder"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/STATEC+BINDER+GmbH/@47.1114675,15.6990244,17z/data=!4m6!3m5!1s0x476e51d3c80385ff:0xb35039198d5e5f2a!8m2!3d47.1114675!4d15.6990244!16s%2Fg%2F1tflqtpj"
+    ],
+    [
+     "Kununu",
+     "https://www.kununu.com/at/statec-binder1"
+    ],
+    [
+     "premio 2023",
+     "https://www.leitbetrieb.com/at/leitbetrieb/statec-binder-gmbh/"
+    ],
+    [
+     "premio 2026",
+     "https://recognition.ecovadis.com/0AWXz-pPf0O6eoYDdpLjOg"
+    ],
+    [
+     "marchi",
+     "https://www.binder-co.com/fileadmin-binder/user_upload/Unternehmen/Geschaeftsberichte/Binder_Co_Geschaeftsbericht_2024.pdf"
+    ],
+    [
+     "logo",
+     "https://a.storyblok.com/f/231834/1320x250/30dc0848a2/stb-wtext-white-1.png"
+    ]
+   ],
+   "premiertech": [
+    [
+     "fondazione",
+     "https://www.premiertech.com/sites/ptg_pt/files/2024-07/Premier_Tech_Report_2024_0.pdf"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/Premier+Tech/data=!4m7!3m6!1s0x4cbe40f4671cdc97:0x2414c10f96ea9a6b!8m2!3d47.8069414!4d-69.4886948!16s%2Fg%2F1tfpjf87"
+    ],
+    [
+     "Glassdoor",
+     "https://www.glassdoor.com/Reviews/Premier-Tech-Reviews-E23366.htm"
+    ],
+    [
+     "marchi",
+     "https://www.premiertech.com/what-we-do"
+    ],
+    [
+     "logo",
+     "https://www.premiertech.com/sites/ptg_pt/themes/custom/ptbase_child/logo.svg"
+    ]
+   ],
+   "payper": [
+    [
+     "fondazione",
+     "https://www.payper.com/about-us/"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/PAYPER,+S.A.+Bell-lloc+d%E2%80%99Urgell/@41.6406564,0.7822574,17z/data=!4m6!3m5!1s0x12a6e92ff0c6d369:0xb7c0c2495a7974ad!8m2!3d41.6406564!4d0.7822574!16s%2Fg%2F11jbnxpr3s"
+    ],
+    [
+     "Glassdoor",
+     "https://www.glassdoor.com/Reviews/PAYPER-Bagging-Reviews-E2508996.htm"
+    ],
+    [
+     "marchi",
+     "https://www.payper.com/about-us/"
+    ],
+    [
+     "logo",
+     "https://www.payper.com/wp-content/uploads/2023/12/PAYPER_logo.svg"
+    ]
+   ],
+   "fragola": [
+    [
+     "fondazione",
+     "https://www.fragolaspa.com/en/company/"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/F.lli+Fragola+S.p.a./@43.051807,12.5732134,17z/data=!4m6!3m5!1s0x132e9cf969153911:0x89ffeaced8f637a0!8m2!3d43.051807!4d12.5732134!16s%2Fg%2F1vp1754p"
+    ],
+    [
+     "marchi",
+     "https://www.feed-mills.com/"
+    ],
+    [
+     "logo",
+     "https://www.fragolaspa.com/wp-content/uploads/2025/10/LOGO-fragola.svg"
+    ]
+   ],
+   "paglierani": [
+    [
+     "fondazione",
+     "https://www.paglierani.com/en/company/history/"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/Paglierani+s.r.l./@44.0020794,12.4022673,17z/data=!4m6!3m5!1s0x132c950e486521b7:0xeced600bf8f1abbc!8m2!3d44.0020794!4d12.4022673!16s%2Fg%2F1hc5c77vx"
+    ],
+    [
+     "marchi",
+     "https://www.world-grain.com/articles/17857-ocrim-enhances-partnerships"
+    ],
+    [
+     "logo",
+     "https://www.paglierani.com/images/logo-paglierani1.png"
+    ]
+   ],
+   "duravant": [
+    [
+     "fondazione",
+     "https://www.duravant.com/news/duravant-debuts/"
+    ],
+    [
+     "Glassdoor",
+     "https://www.glassdoor.com/Overview/Working-at-Duravant-EI_IE1265536.11,19.htm"
+    ],
+    [
+     "premio 2026",
+     "https://www.linkedin.com/posts/t-tek-duravant_we-are-proud-to-have-been-awarded-a-coca-cola-activity-7450552132069568512-xPGt"
+    ],
+    [
+     "marchi",
+     "https://www.duravant.com/our-brands/"
+    ],
+    [
+     "logo",
+     "https://www.duravant.com/wp-content/themes/duravant/dist/svgs/logo.svg"
+    ]
+   ],
+   "coesia": [
+    [
+     "fondazione",
+     "https://www.coesia.com/en/group/history"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/Coesia+S.p.A./@44.5041251,11.2990559,17z/data=!4m6!3m5!1s0x477fd412b36680df:0xe834ed993af08f21!8m2!3d44.5041251!4d11.2990559!16s%2Fg%2F1tjkdn7k"
+    ],
+    [
+     "Indeed",
+     "https://www.indeed.com/cmp/Coesia/reviews"
+    ],
+    [
+     "premio 2024",
+     "https://www.coesia.com/en/news/coesia-awarded-ecovadis-silver-medal-for-sustainability"
+    ],
+    [
+     "premio 2025",
+     "https://www.coesia.com/en/news/coesia-awarded-the-ecovadis-gold-medal-for-sustainability"
+    ],
+    [
+     "premio 2026",
+     "https://www.coesia.com/en/news/coesia-recognized-by-cdp-with-an-a-score"
+    ],
+    [
+     "marchi",
+     "https://www.coesia.com/en/group/companies-and-partners"
+    ],
+    [
+     "logo",
+     "https://www.coesia.com/themes/custom/coesia_corporate/logo.svg"
+    ]
+   ],
+   "ima": [
+    [
+     "fondazione",
+     "https://imagroup.com/corporate/"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/I.M.A.+Industria+Macchine+Automatiche+S.p.A./@44.4359418,11.4957075,17z/data=!4m6!3m5!1s0x477e2837c1cdf697:0x47823c3dcffa1c92!8m2!3d44.4359418!4d11.4957075!16s%2Fg%2F12hkrx5xl"
+    ],
+    [
+     "Glassdoor",
+     "https://www.glassdoor.com/Overview/Working-at-Industria-Macchine-Automatiche-EI_IE11250.11,41.htm"
+    ],
+    [
+     "premio 2023",
+     "https://imagroup.com/news/ima-life-wins-top-prize-at-interphex-new-york-2023/"
+    ],
+    [
+     "premio 2024",
+     "https://imagroup.com/news/ima-life-wins-interphex-ny-awards-for-the-third-consecutive-year/"
+    ],
+    [
+     "premio 2024",
+     "https://imagroup.com/news/the-ima-group-was-awarded-the-quality-and-innovation-medal-during-the-warsaw-pack-2024-exhibition/"
+    ],
+    [
+     "premio 2024",
+     "https://imagroup.com/news/ima-ilapaks-doytronic-120-wins-the-oscar-de-lemballage-2024-award-in-the-production-category-for-primary-packaging/"
+    ],
+    [
+     "premio 2024",
+     "https://imagroup.com/documents/AR0000S01-1446982320-27.pdf"
+    ],
+    [
+     "premio 2025",
+     "https://imagroup.com/news/the-medicine-maker-company-of-the-year-awards-ima-group-has-won-the-best-processing-equipment-supplier-category/"
+    ],
+    [
+     "premio 2025",
+     "https://imagroup.com/news/tile-x-receives-the-biotech-innovation-award-at-interphex-ny/"
+    ],
+    [
+     "premio 2026",
+     "https://imagroup.com/news/domina-wins-the-medicine-maker-innovation-awards-2025/"
+    ],
+    [
+     "marchi",
+     "https://imagroup.com/"
+    ],
+    [
+     "logo",
+     "https://imagroup.com/"
+    ]
+   ],
+   "marchesini": [
+    [
+     "fondazione",
+     "https://www.marchesini.com/en/corporate/the-group"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/Marchesini+Group+S.p.A./@44.4055929,11.3460264,17z/data=!4m6!3m5!1s0x132ad580751efed9:0xd50cfd0875b883b8!8m2!3d44.4055929!4d11.3460264!16s%2Fg%2F1tcwz49y"
+    ],
+    [
+     "Glassdoor",
+     "https://www.glassdoor.com/Overview/Working-at-Marchesini-Group-EI_IE1123687.11,27.htm"
+    ],
+    [
+     "marchi",
+     "https://www.marchesini.com/en/industry/beauty"
+    ],
+    [
+     "logo",
+     "https://www.marchesini.com/en"
+    ]
+   ],
+   "umbra": [
+    [
+     "fondazione",
+     "https://www.umbrapackaging.it/en/company/"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/Umbra+Packaging+Srl/@43.09888,12.5294435,17z/data=!4m6!3m5!1s0x132e9e077e3acbef:0x557f3ba5325fc964!8m2!3d43.09888!4d12.5294435!16s%2Fg%2F1tcvfb59"
+    ],
+    [
+     "marchi",
+     "https://www.umbrapackaging.it/en/"
+    ],
+    [
+     "logo",
+     "https://www.umbrapackaging.it/en/"
+    ]
+   ],
+   "haver": [
+    [
+     "fondazione",
+     "https://www.haverboecker.com/en/company/haver-boecker-ohg/about-us/"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/HAVER+%26+BOECKER+OHG,+Die+Maschinenfabrik/data=!4m7!3m6!1s0x47b986d2e5f72c43:0x367cb6bdda8a6d5f!8m2!3d51.8259728!4d8.1461592!16s%2Fg%2F1tg4vyp3"
+    ],
+    [
+     "Kununu",
+     "https://www.kununu.com/de/haver-boecker"
+    ],
+    [
+     "premio 2026",
+     "https://www.kununu.com/de/haver-boecker"
+    ],
+    [
+     "marchi",
+     "https://www.haverboecker.com/en/company/haver-boecker-ohg/international-contacts/"
+    ],
+    [
+     "logo",
+     "https://www.haverboecker.com/_assets/7d954e1b3fb0799fda685764a37f6ded/Icons/Logos/Haver%26Boecker/Haver_Boecker_2025_white.svg"
+    ]
+   ],
+   "technipes": [
+    [
+     "fondazione",
+     "https://www.ilrestodelcarlino.it/speciali/top-500-romagna/impianti-technipes-per-essere-competitivi-puntiamo-sullunicita-fhba8vvq"
+    ],
+    [
+     "Google",
+     "https://www.google.com/maps/place/Technipes/@44.06959,12.46607,17z/data=!4m6!3m5!1s0x132cc0e95cb23cfd:0xb9e7e62589d2884!8m2!3d44.06959!4d12.46607!16s%2Fg%2F1tf83qt7"
+    ],
+    [
+     "marchi",
+     "https://technipes.com/en/"
+    ],
+    [
+     "logo",
+     "https://technipes.com/wp-content/uploads/2023/09/logo_479dbc3a.png"
+    ]
+   ],
+   "zhengchang": [
+    [
+     "fondazione",
+     "https://en.zcme.com/about.html"
+    ]
+   ]
+  },
+  "arch": {
+   "massini": {
+    "type": "endorsed",
+    "brands": [
+     "MIAL",
+     "MF TECNO"
+    ],
+    "n": "MIAL e MF TECNO hanno nome, logo e colore propri (arancione e blu) e sotto il marchio la firma 'A Massini Industries brand'.",
+    "u": "https://www.massiniindustries.com/brands/"
+   },
+   "buhler": {
+    "type": "branded house",
+    "brands": [
+     "Bühler",
+     "Leybold Optics"
+    ],
+    "n": "Tutte le attività, dai mangimi alla pressofusione, escono con il solo marchio Bühler; nomi acquisiti come Leybold Optics restano solo come linee tecnologiche dentro il sito Bühler.",
+    "u": "https://www.buhlergroup.com/global/en/about-us.html"
+   },
+   "andritz": {
+    "type": "branded house",
+    "brands": [
+     "ANDRITZ Schuler",
+     "Metris"
+    ],
+    "n": "Ogni divisione (Feed & Biofuel compresa) porta il nome ANDRITZ e anche la tedesca Schuler è diventata ANDRITZ Schuler, con i comunicati spostati su andritz.com.",
+    "u": "https://www.schulergroup.com/"
+   },
+   "wenger": {
+    "type": "branded house",
+    "brands": [
+     "JBT Marel Wenger"
+    ],
+    "n": "Su wenger.com il logo è il lockup JBT Marel con 'Wenger' come descrittore sotto: domina il marchio del gruppo e Wenger diventa una linea di prodotto.",
+    "u": "https://wenger.com/"
+   },
+   "clextral": {
+    "type": "branded house",
+    "brands": [
+     "Clextral"
+    ],
+    "n": "Estrusori, pompe e linee complete escono tutti col solo marchio Clextral; la capogruppo Legris Industries non compare sul sito.",
+    "u": "https://www.clextral.com/"
+   },
+   "ottevanger": {
+    "type": "branded house",
+    "brands": [
+     "Ottevanger"
+    ],
+    "n": "Dal 2026 il gruppo Triott riunisce Ottevanger, PTN, Almex, IVS e Inteqnion sotto l'unico nome Ottevanger, con la capogruppo Triott in secondo piano.",
+    "u": "https://www.triottgroup.com/"
+   },
+   "coperion": {
+    "type": "ibrida",
+    "brands": [
+     "Coperion K-Tron",
+     "Herbold Meckesheim",
+     "Kemutec",
+     "Mucon"
+    ],
+    "n": "Alcuni marchi portano il prefisso Coperion (Coperion K-Tron), altri acquisiti tengono nome e logo propri (Herbold Meckesheim, Kemutec, Mucon) affiancati sul sito Coperion.",
+    "u": "https://www.coperion.com/en/about-us"
+   },
+   "vanaarsen": {
+    "type": "branded house",
+    "brands": [
+     "Van Aarsen"
+    ],
+    "n": "Un solo marchio Van Aarsen su macchine e impianti (colori macchina invariati dal 2007); sul sito Van Aarsen e su triottgroup.com non risulta alcun legame con il gruppo Triott.",
+    "u": "https://vanaarsen.com/about-us/"
+   },
+   "famsun": {
+    "type": "branded house",
+    "brands": [],
+    "n": "Un solo marchio FAMSUN copre mangimifici, estrusione pet food, stoccaggio e servizi, senza sotto-marchi di prodotto visibili.",
+    "u": "https://en.famsun.com/about-us.html"
+   },
+   "cablevey": {
+    "type": "endorsed",
+    "brands": [
+     "Cablevey",
+     "Kason",
+     "Marion",
+     "Spiroflow"
+    ],
+    "n": "Cablevey resta marchio di prodotto ma ora si presenta come 'Cablevey by Akona', dentro Akona Process Solutions insieme a Kason, Marion e Spiroflow.",
+    "u": "https://akonasolutions.com/aftersales/"
+   },
+   "concetti": {
+    "type": "branded house",
+    "brands": [],
+    "n": "Tutte le linee di pesatura, insacco e pallettizzazione escono con il solo marchio Concetti.",
+    "u": "https://www.concetti.com/the-company"
+   },
+   "statec": {
+    "type": "endorsed",
+    "brands": [
+     "PRINCIPAC",
+     "ACROPAC",
+     "CERTOPAC",
+     "PRINCIPAL"
+    ],
+    "n": "È il marchio con cui il gruppo Binder+Co vende l'imballaggio ('Unter der Marke Statec Binder'): il nome della capogruppo è dentro il marchio e le macchine hanno nomi propri.",
+    "u": "https://www.binder-co.com/fileadmin-binder/user_upload/Unternehmen/Geschaeftsberichte/Binder_Co_Geschaeftsbericht_2024.pdf"
+   },
+   "premiertech": {
+    "type": "ibrida",
+    "brands": [
+     "PT Chronos",
+     "TOMA",
+     "PRO-MIX",
+     "C-I-L",
+     "Wilson",
+     "Alaskan",
+     "Agtiv",
+     "Van der Knaap",
+     "Ecoflo",
+     "Rewatec",
+     "Ecoprocess",
+     "Calona",
+     "Mirego",
+     "Liveline"
+    ],
+    "n": "I gruppi d'affari portano il marchio Premier Tech/PT (PT Systems and Automation, PT Water and Environment…), ma consumer, horticulture e digital usano marchi propri come PRO-MIX, Wilson o Mirego.",
+    "u": "https://www.premiertech.com/what-we-do"
+   },
+   "payper": {
+    "type": "branded house",
+    "brands": [],
+    "n": "Linee di insacco, pallettizzazione e protezione pallet sono tutte vendute con il solo marchio PAYPER.",
+    "u": "https://www.payper.com/about-us/"
+   },
+   "fragola": {
+    "type": "branded house",
+    "brands": [],
+    "n": "Mangimifici, impianti pet food e premix sono tutti venduti come Fragola, anche sul secondo dominio feed-mills.com.",
+    "u": "https://www.feed-mills.com/"
+   },
+   "paglierani": {
+    "type": "branded house",
+    "brands": [],
+    "n": "Le macchine escono tutte con marchio Paglierani; Ocrim, che ha una quota nella società, compare accanto solo come partner, senza dicitura 'an Ocrim company'.",
+    "u": "https://www.world-grain.com/articles/17857-ocrim-enhances-partnerships"
+   },
+   "duravant": {
+    "type": "endorsed",
+    "brands": [
+     "nVenia",
+     "Hamer",
+     "Fischbein",
+     "Arpac",
+     "Mespack",
+     "Pattyn",
+     "Wulftec",
+     "T-TEK",
+     "Marlen",
+     "Foodmate",
+     "FMH",
+     "Votech",
+     "Pyramid"
+    ],
+    "n": "Le aziende operative mantengono nome e logo propri ma firmano come 'a Duravant Company' (es. 'nVenia - a Duravant Company', 'T-TEK - A Duravant Company').",
+    "u": "https://www.duravant.com/our-brands/"
+   },
+   "coesia": {
+    "type": "endorsed",
+    "brands": [
+     "G.D",
+     "ACMA",
+     "AMACO",
+     "AMC",
+     "Atlantic Zeiser",
+     "Cerulean",
+     "CIMA",
+     "Citus Kalix",
+     "COMAS",
+     "Emmeci",
+     "Errelle",
+     "FlexLink",
+     "GDM",
+     "HAPA",
+     "MGS",
+     "Molins",
+     "Norden",
+     "R.A Jones",
+     "Sasib",
+     "System Ceramics",
+     "Volpak"
+    ],
+    "n": "Ogni azienda del gruppo ha nome e logo propri, ma il logo porta la firma 'a coesia company' (es. ACMA) e i siti condividono la piattaforma Coesia.",
+    "u": "https://www.coesia.com/en/group/companies-and-partners"
+   },
+   "ima": {
+    "type": "ibrida",
+    "brands": [
+     "IMA Active",
+     "IMA Life",
+     "IMA Safe",
+     "IMA Ilapak",
+     "IMA Automation",
+     "IMA Dairy & Food",
+     "IMA Coffee",
+     "GIMA",
+     "Corazza",
+     "Petroncini",
+     "Hassia",
+     "Gasti",
+     "Erca",
+     "Teknoweb",
+     "TMC",
+     "Eurosicma"
+    ],
+    "n": "Il marchio IMA domina sulle divisioni (IMA Active, IMA Life, IMA Ilapak...), ma molte aziende acquisite conservano il proprio nome (Petroncini, Hassia, Gasti, Erca, Teknoweb, TMC).",
+    "u": "https://imagroup.com/"
+   },
+   "marchesini": {
+    "type": "ibrida",
+    "brands": [
+     "Marchesini Group Beauty",
+     "Axomatic",
+     "Cosmatic",
+     "Dumek",
+     "Rejves Machinery",
+     "Vibrotech",
+     "V2 engineering"
+    ],
+    "n": "Il marchio Marchesini Group copre le linee pharma e fa da ombrello a 'Marchesini Group Beauty', che raggruppa marchi controllati con nome proprio (Axomatic, Cosmatic, Dumek, Rejves).",
+    "u": "https://www.marchesini.com/en/industry/beauty"
+   },
+   "umbra": {
+    "type": "branded house",
+    "brands": [],
+    "n": "Un unico marchio Umbra Packaging su azienda e prodotti; le macchine hanno solo sigle di modello (es. UP1000), senza sub-brand.",
+    "u": "https://www.umbrapackaging.it/en/"
+   },
+   "haver": {
+    "type": "ibrida",
+    "brands": [
+     "Feige Filling",
+     "IBAU Hamburg",
+     "W.S. Tyler",
+     "Haver Niagara",
+     "Behn + Bates"
+    ],
+    "n": "Il marchio HAVER & BOECKER copre le due divisioni (tele metalliche e macchine), ma diverse controllate operano con nome proprio (Feige, IBAU Hamburg, W.S. Tyler) e Behn + Bates è dal 2024 il marchio food di Haver & Boecker.",
+    "u": "https://www.haverboecker.com/en/company/haver-boecker-ohg/international-contacts/"
+   },
+   "technipes": {
+    "type": "branded house",
+    "brands": [],
+    "n": "Un solo marchio Technipes per azienda e macchine, senza sub-brand.",
+    "u": "https://technipes.com/en/"
+   }
+  }
+ }
+}

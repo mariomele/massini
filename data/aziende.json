@@ -1,0 +1,5137 @@
+[
+ {
+  "id": "massini",
+  "nome": "Massini",
+  "paese": "IT",
+  "sito": "https://www.massiniindustries.com/",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    21.96,
+    "ver",
+    "bilancio 2025 (21.956.784 €). Stessa P.IVA di MIAL F.lli Massini, ridenominata Massini Industries. Atoka arrotonda a 22,0 M€",
+    "https://atoka.io/public/it/azienda/massini-industries-srl/b81cd0b11ddb"
+   ],
+   "cty": [
+    70,
+    "dic",
+    "solo MF TECNO, dichiarato dal direttore vendite",
+    "https://www.mialtecno.com/assistenza/"
+   ],
+   "prd": [
+    15,
+    "dic",
+    "famiglie nel menù del sito di gruppo; a catalogo 32 modelli MIAL e 65 MF TECNO",
+    "https://www.mialtecno.com/assistenza/"
+   ],
+   "tk": [
+    1,
+    "dic",
+    "dichiara sistemi completi (MIAL e MF TECNO)",
+    "https://www.mialtecno.com/assistenza/"
+   ],
+   "net": [
+    3,
+    "dic",
+    "sede ad Assisi, MF TECNO USA (California), Massini do Brasil; rivenditori in Messico, Polonia e Regno Unito",
+    "https://www.mialtecno.com/assistenza/"
+   ],
+   "li": [
+    35419,
+    "dic",
+    "somma delle 3 pagine aziendali: MF TECNO 27.296, MIAL 5.754, Massini Industries 2.369 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.mialtecno.com/assistenza/"
+   ],
+   "fb": [
+    61,
+    "dic",
+    "pagina Facebook Massini Industries · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.mialtecno.com/assistenza/"
+   ],
+   "agt": [
+    21,
+    "dic",
+    "aree con agente o rivenditore nominato: 18 agenti e 3 rivenditori",
+    "https://www.mialtecno.com/assistenza/"
+   ],
+   "lng": [
+    8,
+    "dic",
+    "8 lingue sul sito MF TECNO, 6 su MIAL, 3 sul sito di gruppo",
+    "https://www.mialtecno.com/assistenza/"
+   ],
+   "cs": [
+    1,
+    "dic",
+    "case history su MF TECNO, 2 casi su MIAL",
+    "https://www.mialtecno.com/assistenza/"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "magazine e blog attivi, ultimo articolo MIAL 11/11/2026",
+    "https://www.mialtecno.com/assistenza/"
+   ],
+   "ptl": [
+    1,
+    "dic",
+    "Machine Advisor: monitoraggio online delle installazioni MF TECNO",
+    "https://www.mialtecno.com/assistenza/"
+   ],
+   "yt": [
+    3654,
+    "dic",
+    "somma dei canali YouTube MIAL (224) e MF TECNO (3.430), dal sito di gruppo · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.mialtecno.com/assistenza/"
+   ],
+   "ig": [
+    1420,
+    "dic",
+    "profilo Instagram letto il 14/11/2026 · somma di 3 account: Massini Industries 125, MF TECNO 994, MIAL 301 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.mialtecno.com/assistenza/"
+   ],
+   "igp": [
+    21,
+    "dic",
+    "somma dei 3 account: MF TECNO 11, MIAL 9, Massini Industries 1 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.mialtecno.com/assistenza/"
+   ],
+   "iglk": [
+    10.5,
+    "dic",
+    "mediana dei like sugli ultimi 12 post · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.mialtecno.com/assistenza/"
+   ],
+   "iger": [
+    2.1,
+    "dic",
+    "like mediani dei 3 account sommati (14,5 + 5 + 10,5) diviso follower totali (1.420) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.mialtecno.com/assistenza/"
+   ],
+   "lip": [
+    33114,
+    "dic",
+    "profilo personale di Maurizio Massini (direttore vendite MF TECNO). Da verificare: un post del 2025 mostrava 1.138 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.mialtecno.com/assistenza/"
+   ],
+   "gro": [
+    24,
+    "ver",
+    "2025 su 2024 (17,70 M€); il 2024 era −6,0% sul 2023 (18,83 M€)",
+    "https://atoka.io/public/it/azienda/massini-industries-srl/b81cd0b11ddb"
+   ],
+   "emp": [
+    170,
+    "ver",
+    "dipendenti 2025 (aziende.it; Atoka indica 177)",
+    "https://atoka.io/public/it/azienda/massini-industries-srl/b81cd0b11ddb"
+   ],
+   "prof": [
+    0.929,
+    "ver",
+    "utile netto 2025 (2024: 0,827 M€; 2023: 0,748 M€)",
+    "https://atoka.io/public/it/azienda/massini-industries-srl/b81cd0b11ddb"
+   ],
+   "mrg": [
+    4.2,
+    "ver",
+    "utile netto diviso ricavi 2025",
+    "https://atoka.io/public/it/azienda/massini-industries-srl/b81cd0b11ddb"
+   ]
+  },
+  "v1": {
+   "sub": "MIAL + MF TECNO · IT",
+   "seg": [
+    "impianti",
+    "trasporto",
+    "packaging"
+   ],
+   "s": [
+    4,
+    4,
+    3,
+    1,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    2,
+    3,
+    4
+   ],
+   "est": [
+    11
+   ],
+   "tier": "s",
+   "dig": {
+    "last": "2026-11-11",
+    "ig": 1,
+    "yt": 1
+   },
+   "notes": [
+    "Un unico referente dalla fattibilità al montaggio, con ricezione materie prime, trasporto e confezionamento nello stesso gruppo.",
+    "Prodotto di punta: trasportatore tubolare a catena (dato di risparmio energetico oltre il 50% dichiarato dal produttore).",
+    "Mangimifici da 1 a 60 t/h; installazioni in oltre 70 paesi, uffici in Brasile e Stati Uniti.",
+    "Nessuna estrusione nel catalogo: il processo termico del pet food resta fuori dalla filiera.",
+    "Brand poco conosciuto fuori dal settore: MIAL e MF TECNO hanno identità separate.",
+    "Fondata nel 1976 (MF TECNO nel 2000). Certificazioni: ISO 9001:2015, ISO 3834-3, EN 1090, direttiva MID, modello 231.",
+    "Servizi dichiarati: teleassistenza, magazzino ricambi, installazione, manutenzione preventiva (Performance Pack), formazione, monitoraggio online (Machine Advisor).",
+    "Clienti citati sul sito: 24, tra cui Monge, BeFood, Sucro, Riso Morgante, Yufeng.",
+    "Dichiara un reparto R&D con decine di tecnici; nessun brevetto indicato."
+   ],
+   "src": [
+    {
+     "t": "MIAL, catalogo e assistenza",
+     "u": "https://www.mialtecno.com/assistenza/"
+    },
+    {
+     "t": "MF TECNO, macchine",
+     "u": "https://www.mftecno.com/en/machinery/"
+    },
+    {
+     "t": "MF TECNO, customer care",
+     "u": "https://www.mftecno.com/en/customer-care/"
+    },
+    {
+     "t": "Massini, brand e social",
+     "u": "https://www.massiniindustries.com/brands/"
+    },
+    {
+     "t": "Massini, contatti e rete",
+     "u": "https://www.massiniindustries.com/contact/"
+    },
+    {
+     "t": "Atoka",
+     "u": "https://atoka.io/public/it/azienda/massini-industries-srl/b81cd0b11ddb"
+    },
+    {
+     "t": "Feed & Grain",
+     "u": "https://www.feedandgrain.com/authors/contact/15829487/maurizio-massini"
+    },
+    {
+     "t": "Bilanci depositati (registro imprese, via www.aziende.it)",
+     "u": "https://www.aziende.it/mial-f-lli-massini-s-r-l"
+    },
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://www.massiniindustries.com/"
+    }
+   ],
+   "it": true
+  }
+ },
+ {
+  "id": "buhler",
+  "nome": "Bühler",
+  "sito": "https://www.buhlergroup.com/global/en/about-us.html",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    2985,
+    "ver",
+    "2.790 M CHF (2025) convertiti a ~1,07 €/CHF · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ],
+   "emp": [
+    12090,
+    "ver",
+    "2025 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ],
+   "cty": [
+    140,
+    "ver",
+    "oltre 140",
+    "https://www.buhlergroup.com/global/en/about-us.html"
+   ],
+   "rnd": [
+    4.8,
+    "ver",
+    "2025 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ],
+   "svc": [
+    38.3,
+    "ver",
+    "quota assistenza 2025 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ],
+   "net": [
+    100,
+    "dic",
+    "100 stazioni di assistenza, oltre 30 siti produttivi, 25 centri applicativi",
+    "https://www.buhlergroup.com/global/en/about-us.html"
+   ],
+   "prd": [
+    6,
+    "dic",
+    "voci nel menù prodotti del sito (mangimi, acquafeed, pet food, estrusione, macinazione, pellettatura)",
+    "https://www.buhlergroup.com/global/en/about-us.html"
+   ],
+   "fb": [
+    52756,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · profili del gruppo · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ],
+   "li": [
+    258507,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · profili del gruppo · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ],
+   "xx": [
+    4635,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · profili del gruppo",
+    "https://www.buhlergroup.com/global/en/about-us.html"
+   ],
+   "cs": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.buhlergroup.com/global/en/about-us.html"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.buhlergroup.com/global/en/about-us.html"
+   ],
+   "gro": [
+    -7,
+    "ver",
+    "3,0 Md CHF (2024) → 2,79 Md CHF (2025), rapporti annuali · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ],
+   "ig": [
+    17649,
+    "dic",
+    "profilo Instagram letto il 14/11/2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ],
+   "igp": [
+    9,
+    "dic",
+    "post pubblicati negli ultimi 90 giorni · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ],
+   "iglk": [
+    294,
+    "dic",
+    "mediana dei like sugli ultimi 12 post · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ],
+   "iger": [
+    1.7,
+    "dic",
+    "like medi diviso follower · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ]
+  },
+  "v1": {
+   "sub": "Svizzera",
+   "seg": [
+    "impianti"
+   ],
+   "s": [
+    5,
+    5,
+    5,
+    5,
+    4,
+    3,
+    1,
+    3,
+    3,
+    5,
+    5,
+    4,
+    5
+   ],
+   "est": [],
+   "tier": "g",
+   "dig": {
+    "ig": 1,
+    "yt": 1
+   },
+   "notes": [
+    "Famiglia proprietaria dal 1860; copre l'intera catena del pet food, da ricezione a macinazione, estrusione, essiccazione, coating e confezionamento.",
+    "Posizionamento premium per grandi gruppi: vince su automazione e sostenibilità, perde sul prezzo di ingresso."
+   ],
+   "src": [
+    {
+     "t": "Rapporto annuale Bühler 2025",
+     "u": null
+    },
+    {
+     "t": "PotatoPro (JV con Premier Tech)",
+     "u": "https://www.potatopro.com/es/companies/premier-tech"
+    },
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://www.buhlergroup.com/global/en/about-us.html"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "andritz",
+  "nome": "Andritz",
+  "sito": "https://www.andritz.com/group-en/about-us",
+  "tipo": "fabbrica",
+  "f": {
+   "net": [
+    280,
+    "dic",
+    "oltre 280 sedi, gruppo intero · comunicato 2024",
+    "https://www.andritz.com/group-en/about-us"
+   ],
+   "emp": [
+    30000,
+    "dic",
+    "circa, gruppo intero · comunicato 2024",
+    "https://www.aap.com.au/aapreleases/cision20240312ae57405/"
+   ],
+   "cty": [
+    80,
+    "dic",
+    "oltre 80, gruppo intero",
+    "https://www.andritz.com/group-en/about-us"
+   ],
+   "rev": [
+    7900,
+    "dic",
+    "7,9 Md€ nel 2025, TUTTO il gruppo Andritz (Feed & Biofuel è una piccola parte)",
+    "https://www.aap.com.au/aapreleases/cision20240312ae57405/"
+   ],
+   "prd": [
+    16,
+    "dic",
+    "voci nel menù prodotti del sito (divisione Feed & Biofuel, singole macchine)",
+    "https://www.andritz.com/group-en/about-us"
+   ],
+   "tk": [
+    1,
+    "dic",
+    "dichiara impianti completi per mangimifici",
+    "https://www.andritz.com/group-en/about-us"
+   ],
+   "yt": [
+    36700,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · canale del gruppo Andritz, non solo Feed & Biofuel · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.aap.com.au/aapreleases/cision20240312ae57405/"
+   ],
+   "cs": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.andritz.com/group-en/about-us"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.andritz.com/group-en/about-us"
+   ],
+   "fair": [
+    24,
+    "dic",
+    "fiere elencate sul sito, periodo 2025-26 (non confrontabile al 100%)",
+    "https://www.andritz.com/group-en/about-us"
+   ]
+  },
+  "v1": {
+   "sub": "Austria",
+   "seg": [
+    "impianti"
+   ],
+   "s": [
+    5,
+    5,
+    4,
+    5,
+    3,
+    2,
+    2,
+    3,
+    3,
+    5,
+    4,
+    4,
+    4
+   ],
+   "est": [
+    11
+   ],
+   "tier": "g",
+   "dig": {
+    "last": "2026-01-21",
+    "nl": 1,
+    "yt": 1
+   },
+   "notes": [
+    "Fornitore di impianti mangimi, pet food e acquafeed incluso nelle guide di settore.",
+    "Forte su estrusione e impianti di grande taglia."
+   ],
+   "src": [
+    {
+     "t": "Comunicato 2024",
+     "u": "https://www.aap.com.au/aapreleases/cision20240312ae57405/"
+    },
+    {
+     "t": "Milling MEA",
+     "u": "https://millingmea.com/?p=2035773"
+    },
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://www.andritz.com/group-en/about-us"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "wenger",
+  "nome": "Wenger",
+  "sito": "https://wenger.com/extruders-dryers/",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    175,
+    "ver",
+    "190 M$ nel 2022 convertiti a ~0,92 €/$ · dato all'acquisizione Marel",
+    "https://financialreports.eu/filings/marel/earnings-release/2025/5884087/"
+   ],
+   "emp": [
+    500,
+    "ver",
+    "2022",
+    "https://financialreports.eu/filings/marel/earnings-release/2025/5884087/"
+   ],
+   "prd": [
+    3,
+    "dic",
+    "voci nel menù prodotti del sito (estrusori, essiccatori e forni, ausiliari)",
+    "https://wenger.com/extruders-dryers/"
+   ],
+   "fb": [
+    2498,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.world-grain.com/articles/16834-marel-expanding-feed-options-with-purchase-of-wenger"
+   ],
+   "li": [
+    9285,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.world-grain.com/articles/16834-marel-expanding-feed-options-with-purchase-of-wenger"
+   ],
+   "lng": [
+    1,
+    "dic",
+    "lingue rilevate sul sito (da riverificare)",
+    "https://wenger.com/extruders-dryers/"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://wenger.com/extruders-dryers/"
+   ],
+   "ptl": [
+    0,
+    "dic",
+    "non trovato sul sito ufficiale",
+    "https://wenger.com/extruders-dryers/"
+   ]
+  },
+  "v1": {
+   "sub": "USA · gruppo JBT Marel",
+   "seg": [
+    "impianti"
+   ],
+   "s": [
+    4,
+    3,
+    5,
+    5,
+    2,
+    1,
+    2,
+    3,
+    3,
+    4,
+    4,
+    5,
+    4
+   ],
+   "est": [
+    11
+   ],
+   "tier": "s",
+   "dig": {
+    "yt": 1
+   },
+   "notes": [
+    "Specialista di estrusione per pet food e acquafeed.",
+    "Meno presente su trasporto e fine linea: spesso si affianca a fornitori come Massini."
+   ],
+   "src": [
+    {
+     "t": "World Grain",
+     "u": "https://www.world-grain.com/articles/16834-marel-expanding-feed-options-with-purchase-of-wenger"
+    },
+    {
+     "t": "Marel, risultati Q1 2025",
+     "u": "https://financialreports.eu/filings/marel/earnings-release/2025/5884087/"
+    },
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://wenger.com/extruders-dryers/"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "clextral",
+  "nome": "Clextral",
+  "sito": "https://www.clextral.com/our-offer/",
+  "tipo": "fabbrica",
+  "f": {
+   "net": [
+    11,
+    "dic",
+    "11 sedi indicate sul sito; scheda 2021 dava 12",
+    "https://www.businesscoot.com/en/company/legris-industries-groupe"
+   ],
+   "emp": [
+    314,
+    "dic",
+    "scheda 2021 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://img.petfoodindustry.com/files/base/wattglobalmedia/all/document/2021/03/pfi.574765-5f3ed72f26e8f.pdf"
+   ],
+   "exp": [
+    80,
+    "dic",
+    "FPP Amsterdam 2025 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://img.petfoodindustry.com/files/base/wattglobalmedia/all/document/2021/03/pfi.574765-5f3ed72f26e8f.pdf"
+   ],
+   "cty": [
+    88,
+    "dic",
+    "fonti discordanti, da 88 a oltre 100 (minimo)",
+    "https://www.businesscoot.com/en/company/legris-industries-groupe"
+   ],
+   "prd": [
+    7,
+    "dic",
+    "voci nel menù prodotti del sito",
+    "https://www.businesscoot.com/en/company/legris-industries-groupe"
+   ],
+   "tk": [
+    1,
+    "dic",
+    "dichiara linee complete di estrusione",
+    "https://www.businesscoot.com/en/company/legris-industries-groupe"
+   ],
+   "yt": [
+    202,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://img.petfoodindustry.com/files/base/wattglobalmedia/all/document/2021/03/pfi.574765-5f3ed72f26e8f.pdf"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.businesscoot.com/en/company/legris-industries-groupe"
+   ],
+   "ig": [
+    23,
+    "dic",
+    "profilo Instagram letto il 14/11/2026 · ultimo post 10/05/2021 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://img.petfoodindustry.com/files/base/wattglobalmedia/all/document/2021/03/pfi.574765-5f3ed72f26e8f.pdf"
+   ],
+   "igp": [
+    0,
+    "dic",
+    "nessun post negli ultimi 90 giorni (ultimo 10/05/2021) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://img.petfoodindustry.com/files/base/wattglobalmedia/all/document/2021/03/pfi.574765-5f3ed72f26e8f.pdf"
+   ]
+  },
+  "v1": {
+   "sub": "Francia",
+   "seg": [
+    "impianti"
+   ],
+   "s": [
+    3,
+    2,
+    5,
+    5,
+    1,
+    1,
+    2,
+    3,
+    3,
+    4,
+    3,
+    5,
+    3
+   ],
+   "est": [
+    11
+   ],
+   "tier": "s",
+   "dig": {
+    "last": "2022-03-07",
+    "nl": 1,
+    "yt": 1,
+    "ig": 1
+   },
+   "notes": [
+    "Pioniere dell'estrusione, forte in R&D e progetti speciali (ingredienti alternativi, snack).",
+    "Non compete su mangimifici e trasporto."
+   ],
+   "src": [
+    {
+     "t": "Scheda 2021",
+     "u": "https://img.petfoodindustry.com/files/base/wattglobalmedia/all/document/2021/03/pfi.574765-5f3ed72f26e8f.pdf"
+    },
+    {
+     "t": "FPP Amsterdam 2025",
+     "u": "https://fppamsterdam.app.swapcard.com/event/fpp-amsterdam-2025/exhibitor/RXhoaWJpdG9yXzIyODY5MTI="
+    },
+    {
+     "t": "BusinessCoot (Legris)",
+     "u": "https://www.businesscoot.com/en/company/legris-industries-groupe"
+    },
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://www.clextral.com/our-offer/"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "ottevanger",
+  "nome": "Ottevanger",
+  "sito": "https://www.ottevanger.com/equipment/",
+  "tipo": "fabbrica",
+  "f": {
+   "emp": [
+    137,
+    "ver",
+    "addetti a tempo pieno · perdita 2024 di 1,94 M€ · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.ottevanger.com/equipment/"
+   ],
+   "cty": [
+    60,
+    "dic",
+    "oltre 60",
+    "https://www.ottevanger.com/equipment/"
+   ],
+   "prd": [
+    65,
+    "dic",
+    "voci nel menù prodotti del sito: elenca i singoli modelli, non le famiglie",
+    "https://www.ottevanger.com/equipment/"
+   ],
+   "tk": [
+    1,
+    "dic",
+    "dichiara mangimifici chiavi in mano",
+    "https://www.ottevanger.com/equipment/"
+   ],
+   "net": [
+    4,
+    "dic",
+    "4 sedi",
+    "https://www.ottevanger.com/equipment/"
+   ],
+   "fb": [
+    1313,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.ottevanger.com/equipment/"
+   ],
+   "li": [
+    7992,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.ottevanger.com/equipment/"
+   ],
+   "yt": [
+    712,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.ottevanger.com/equipment/"
+   ],
+   "cs": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.ottevanger.com/equipment/"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.ottevanger.com/equipment/"
+   ],
+   "ptl": [
+    0,
+    "dic",
+    "non trovato sul sito ufficiale",
+    "https://www.ottevanger.com/equipment/"
+   ],
+   "fair": [
+    1,
+    "dic",
+    "fiere elencate sul sito, periodo 2025-26 (non confrontabile al 100%)",
+    "https://www.ottevanger.com/equipment/"
+   ],
+   "ig": [
+    822,
+    "dic",
+    "profilo Instagram letto il 14/11/2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.ottevanger.com/equipment/"
+   ],
+   "igp": [
+    2,
+    "dic",
+    "post pubblicati negli ultimi 90 giorni · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.ottevanger.com/equipment/"
+   ],
+   "iglk": [
+    33.5,
+    "dic",
+    "mediana dei like sugli ultimi 12 post · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.ottevanger.com/equipment/"
+   ],
+   "iger": [
+    4.1,
+    "dic",
+    "like medi diviso follower · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.ottevanger.com/equipment/"
+   ]
+  },
+  "v1": {
+   "sub": "Paesi Bassi",
+   "seg": [
+    "impianti"
+   ],
+   "s": [
+    4,
+    5,
+    4,
+    3,
+    3,
+    2,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3
+   ],
+   "est": [
+    11
+   ],
+   "tier": "s",
+   "dig": {
+    "ig": 1,
+    "yt": 1
+   },
+   "notes": [
+    "Fondata nel 1909; impianti per mangimi, premix, concentrati, acquafeed e pet food, dal piccolo mill-and-mix ai grandi mangimifici.",
+    "Il concorrente più vicino a MIAL per profilo e taglia."
+   ],
+   "src": [
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://www.ottevanger.com/equipment/"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "coperion",
+  "nome": "Coperion",
+  "sito": "https://coperion.com/en/about-us",
+  "tipo": "fabbrica",
+  "f": {
+   "net": [
+    50,
+    "dic",
+    "oltre 50 sedi di vendita e assistenza · comunicato dic. 2025",
+    "https://hillenbrand.com/corporate-news/former-fpm-now-coperion"
+   ],
+   "emp": [
+    5000,
+    "dic",
+    "oltre 5.000 · comunicato dic. 2025",
+    "https://www.herbold.com/en/?p=36011"
+   ],
+   "prd": [
+    6,
+    "dic",
+    "voci nel menù prodotti del sito",
+    "https://hillenbrand.com/corporate-news/former-fpm-now-coperion"
+   ],
+   "tk": [
+    1,
+    "dic",
+    "dichiara sistemi completi",
+    "https://hillenbrand.com/corporate-news/former-fpm-now-coperion"
+   ],
+   "agt": [
+    150,
+    "dic",
+    "oltre 150 agenzie",
+    "https://hillenbrand.com/corporate-news/former-fpm-now-coperion"
+   ],
+   "inst": [
+    10000,
+    "dic",
+    "oltre 10.000 sistemi di movimentazione installati (più 15.000 estrusori e 20.000 dosatori)",
+    "https://hillenbrand.com/corporate-news/former-fpm-now-coperion"
+   ],
+   "li": [
+    59071,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.herbold.com/en/?p=36011"
+   ],
+   "lng": [
+    2,
+    "dic",
+    "lingue rilevate sul sito (da riverificare)",
+    "https://hillenbrand.com/corporate-news/former-fpm-now-coperion"
+   ],
+   "cs": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://hillenbrand.com/corporate-news/former-fpm-now-coperion"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://hillenbrand.com/corporate-news/former-fpm-now-coperion"
+   ],
+   "fair": [
+    8,
+    "dic",
+    "fiere elencate sul sito, periodo 2025-26 (non confrontabile al 100%)",
+    "https://hillenbrand.com/corporate-news/former-fpm-now-coperion"
+   ],
+   "ig": [
+    413,
+    "dic",
+    "profilo Instagram letto il 14/11/2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.herbold.com/en/?p=36011"
+   ],
+   "igp": [
+    12,
+    "dic",
+    "post pubblicati negli ultimi 90 giorni · almeno 12 post (tutti quelli visibili) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.herbold.com/en/?p=36011"
+   ],
+   "iglk": [
+    10.5,
+    "dic",
+    "mediana dei like sugli ultimi 12 post · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.herbold.com/en/?p=36011"
+   ],
+   "iger": [
+    2.5,
+    "dic",
+    "like medi diviso follower · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.herbold.com/en/?p=36011"
+   ]
+  },
+  "v1": {
+   "sub": "Germania",
+   "seg": [
+    "impianti",
+    "trasporto"
+   ],
+   "s": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    2,
+    2,
+    3,
+    3,
+    5,
+    4,
+    4,
+    4
+   ],
+   "est": [
+    11
+   ],
+   "tier": "g",
+   "dig": {
+    "nl": 1,
+    "ig": 1,
+    "yt": 1
+   },
+   "notes": [
+    "Compare nelle guide di impianti e attrezzature per mangimi; forte su estrusione e trasporto pneumatico."
+   ],
+   "src": [
+    {
+     "t": "Comunicato dic. 2025",
+     "u": "https://www.herbold.com/en/?p=36011"
+    },
+    {
+     "t": "Hillenbrand",
+     "u": "https://hillenbrand.com/corporate-news/former-fpm-now-coperion"
+    },
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://coperion.com/en/about-us"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "vanaarsen",
+  "nome": "Van Aarsen (Triott)",
+  "sito": "https://vanaarsen.com/products",
+  "tipo": "fabbrica",
+  "f": {
+   "prd": [
+    12,
+    "dic",
+    "voci nel menù prodotti del sito",
+    "https://vanaarsen.com/products"
+   ],
+   "tk": [
+    1,
+    "dic",
+    "dichiara mangimifici chiavi in mano",
+    "https://vanaarsen.com/products"
+   ],
+   "li": [
+    7393,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://vanaarsen.com/products"
+   ],
+   "yt": [
+    3450,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://vanaarsen.com/products"
+   ],
+   "lng": [
+    5,
+    "dic",
+    "lingue rilevate sul sito (da riverificare)",
+    "https://vanaarsen.com/products"
+   ],
+   "cs": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://vanaarsen.com/products"
+   ],
+   "nws": [
+    0,
+    "dic",
+    "non trovato sul sito ufficiale",
+    "https://vanaarsen.com/products"
+   ],
+   "ptl": [
+    0,
+    "dic",
+    "non trovato sul sito ufficiale",
+    "https://vanaarsen.com/products"
+   ],
+   "fair": [
+    1,
+    "dic",
+    "fiere elencate sul sito, periodo 2025-26 (non confrontabile al 100%)",
+    "https://vanaarsen.com/products"
+   ]
+  },
+  "v1": {
+   "sub": "Paesi Bassi",
+   "seg": [
+    "impianti"
+   ],
+   "s": [
+    3,
+    3,
+    4,
+    5,
+    2,
+    1,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "est": [
+    9,
+    11
+   ],
+   "tier": "s",
+   "dig": {
+    "nl": 0,
+    "yt": 1
+   },
+   "notes": [
+    "Citata tra i fornitori di linee per pet food insieme a Bühler, Clextral e Wenger.",
+    "Punto di forza: estrusori."
+   ],
+   "src": [
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://vanaarsen.com/products"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "famsun",
+  "nome": "Famsun",
+  "sito": "https://en.famsun.com/about-us.html",
+  "tipo": "fabbrica",
+  "f": {
+   "net": [
+    33,
+    "dic",
+    "33 uffici di rappresentanza dal sito (altra fonte: oltre 50 agenzie)",
+    "https://archive.shine.cn/business/manufacturing/Chinese-machinery-manufacturer-goes-global/shdaily.shtml"
+   ],
+   "emp": [
+    2800,
+    "dic",
+    "oltre 2.800 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://internationalpetfood.com/dqkg"
+   ],
+   "cty": [
+    100,
+    "dic",
+    "oltre 100 paesi dal sito ufficiale (altra fonte: 140)",
+    "https://archive.shine.cn/business/manufacturing/Chinese-machinery-manufacturer-goes-global/shdaily.shtml"
+   ],
+   "rnd": [
+    5,
+    "dic",
+    "oltre il 5%, dichiarato · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://internationalpetfood.com/dqkg"
+   ],
+   "pat": [
+    1000,
+    "dic",
+    "circa 1.000 brevetti depositati, pochi esteri",
+    "https://archive.shine.cn/business/manufacturing/Chinese-machinery-manufacturer-goes-global/shdaily.shtml"
+   ],
+   "prd": [
+    6,
+    "dic",
+    "voci nel menù prodotti del sito",
+    "https://archive.shine.cn/business/manufacturing/Chinese-machinery-manufacturer-goes-global/shdaily.shtml"
+   ],
+   "tk": [
+    1,
+    "dic",
+    "dichiara impianti completi",
+    "https://archive.shine.cn/business/manufacturing/Chinese-machinery-manufacturer-goes-global/shdaily.shtml"
+   ],
+   "fb": [
+    42260,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://internationalpetfood.com/dqkg"
+   ],
+   "li": [
+    29981,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://internationalpetfood.com/dqkg"
+   ],
+   "lng": [
+    2,
+    "dic",
+    "lingue rilevate sul sito (da riverificare)",
+    "https://archive.shine.cn/business/manufacturing/Chinese-machinery-manufacturer-goes-global/shdaily.shtml"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://archive.shine.cn/business/manufacturing/Chinese-machinery-manufacturer-goes-global/shdaily.shtml"
+   ],
+   "fair": [
+    3,
+    "dic",
+    "fiere elencate sul sito, periodo 2025-26 (non confrontabile al 100%)",
+    "https://archive.shine.cn/business/manufacturing/Chinese-machinery-manufacturer-goes-global/shdaily.shtml"
+   ]
+  },
+  "v1": {
+   "sub": "Cina",
+   "seg": [
+    "impianti"
+   ],
+   "s": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    2,
+    5,
+    3,
+    4,
+    5,
+    2,
+    4,
+    3
+   ],
+   "est": [],
+   "tier": "g",
+   "dig": {
+    "last": "2026-06-05",
+    "yt": 1
+   },
+   "notes": [
+    "Fornitore cinese di impianti completi, presente nelle guide internazionali.",
+    "Leva principale: prezzo e velocità di consegna. Meno forte su brand e assistenza locale."
+   ],
+   "src": [
+    {
+     "t": "International Petfood",
+     "u": "https://internationalpetfood.com/dqkg"
+    },
+    {
+     "t": "Shanghai Daily",
+     "u": "https://archive.shine.cn/business/manufacturing/Chinese-machinery-manufacturer-goes-global/shdaily.shtml"
+    },
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://en.famsun.com/about-us.html"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "cablevey",
+  "nome": "Cablevey",
+  "sito": "https://cablevey.com/products/",
+  "tipo": "fabbrica",
+  "f": {
+   "cty": [
+    65,
+    "dic",
+    "oltre 65, dichiarato",
+    "https://cablevey.com/products/"
+   ],
+   "prd": [
+    1,
+    "dic",
+    "voci nel menù prodotti del sito: una sola famiglia, trasportatori a cavo e tubolari",
+    "https://cablevey.com/products/"
+   ],
+   "li": [
+    2127,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://cablevey.com/products/"
+   ],
+   "lng": [
+    4,
+    "dic",
+    "lingue rilevate sul sito (da riverificare)",
+    "https://cablevey.com/products/"
+   ],
+   "cs": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://cablevey.com/products/"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://cablevey.com/products/"
+   ],
+   "ig": [
+    243,
+    "dic",
+    "profilo Instagram letto il 14/11/2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://cablevey.com/products/"
+   ],
+   "igp": [
+    0,
+    "dic",
+    "post pubblicati negli ultimi 90 giorni · ultimo post 3/9/2025 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://cablevey.com/products/"
+   ],
+   "iglk": [
+    3.5,
+    "dic",
+    "mediana dei like sugli ultimi 12 post · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://cablevey.com/products/"
+   ],
+   "iger": [
+    1.4,
+    "dic",
+    "like medi diviso follower · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://cablevey.com/products/"
+   ]
+  },
+  "v1": {
+   "sub": "USA",
+   "seg": [
+    "trasporto"
+   ],
+   "s": [
+    1,
+    2,
+    2,
+    0,
+    5,
+    0,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3
+   ],
+   "est": [
+    11
+   ],
+   "tier": "s",
+   "dig": {
+    "last": "2025-07-04",
+    "ig": 1,
+    "yt": 1
+   },
+   "notes": [
+    "Trasportatori tubolari a cavo e disco, presenti in oltre 65 paesi e usati con più di 1.000 materiali.",
+    "Compete con il tubolare a catena di MIAL: il cavo è più flessibile, la catena regge capacità maggiori."
+   ],
+   "src": [
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://cablevey.com/products/"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "concetti",
+  "nome": "Concetti",
+  "paese": "IT",
+  "sito": "https://www.concetti.com/the-company",
+  "tipo": "fabbrica",
+  "f": {
+   "net": [
+    3,
+    "dic",
+    "3 filiali estere: Stati Uniti, Brasile, Australia",
+    "https://www.concetti.com/the-company"
+   ],
+   "rev": [
+    62.93,
+    "ver",
+    "bilancio 2025 (2024: 52,30 M€)",
+    "https://www.reportaziende.it/concetti_spa_pg_00402270540"
+   ],
+   "gro": [
+    20.3,
+    "ver",
+    "2025 su 2024, calcolato da 62,93 e 52,30 M€ (il 2024 era −9,7%)",
+    "https://www.reportaziende.it/concetti_spa_pg_00402270540"
+   ],
+   "emp": [
+    284,
+    "ver",
+    "",
+    "https://www.reportaziende.it/concetti_spa_pg_00402270540"
+   ],
+   "prd": [
+    7,
+    "dic",
+    "voci nel menù prodotti del sito",
+    "https://www.concetti.com/the-company"
+   ],
+   "tk": [
+    1,
+    "dic",
+    "dichiara linee complete di fine linea",
+    "https://www.concetti.com/the-company"
+   ],
+   "cty": [
+    60,
+    "dic",
+    "rete commerciale in circa 60 paesi",
+    "https://www.concetti.com/the-company"
+   ],
+   "agt": [
+    50,
+    "dic",
+    "oltre 50 agenzie nel mondo",
+    "https://www.concetti.com/the-company"
+   ],
+   "inst": [
+    170,
+    "dic",
+    "solo Stati Uniti: oltre 170 sistemi installati",
+    "https://www.concetti.com/the-company"
+   ],
+   "li": [
+    10646,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.reportaziende.it/concetti_spa_pg_00402270540"
+   ],
+   "lng": [
+    8,
+    "dic",
+    "lingue rilevate sul sito (da riverificare)",
+    "https://www.concetti.com/the-company"
+   ],
+   "cs": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.concetti.com/the-company"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.concetti.com/the-company"
+   ],
+   "fair": [
+    2,
+    "dic",
+    "fiere elencate sul sito, periodo 2025-26 (non confrontabile al 100%)",
+    "https://www.concetti.com/the-company"
+   ],
+   "prof": [
+    7.35,
+    "ver",
+    "utile netto 2025 (2024: 4,36 M€)",
+    "https://www.reportaziende.it/concetti_spa_pg_00402270540"
+   ],
+   "mrg": [
+    11.7,
+    "ver",
+    "utile netto diviso ricavi 2025",
+    "https://www.reportaziende.it/concetti_spa_pg_00402270540"
+   ]
+  },
+  "v1": {
+   "sub": "Bastia Umbra (PG) · IT",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    3,
+    3,
+    4,
+    0,
+    2,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4
+   ],
+   "est": [
+    9,
+    11
+   ],
+   "tier": "s",
+   "dig": {
+    "last": "2026-10-13",
+    "nl": 1,
+    "yt": 1
+   },
+   "notes": [
+    "Linee chiavi in mano di pesatura, riempimento, palletizzazione e fine linea per pet food e sfusi; sacchi da 0,1 a 20 kg e big bag fino a 2.000 kg.",
+    "Concorrente diretto di MF TECNO, anche lui italiano e a conduzione familiare."
+   ],
+   "src": [
+    {
+     "t": "Bilanci depositati (registro imprese, via www.reportaziende.it)",
+     "u": "https://www.reportaziende.it/concetti_spa_pg_00402270540"
+    },
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://www.concetti.com/the-company"
+    }
+   ],
+   "it": true,
+   "mv": [
+    "Competitor locale",
+    "dato",
+    "62,9 M€ nel 2025 (+20%) con utile di 7,35 M€ (11,7%). Sede a Bastia Umbra, a pochi chilometri: stesso bacino di tecnici e fornitori."
+   ]
+  }
+ },
+ {
+  "id": "statec",
+  "nome": "Statec Binder",
+  "sito": "https://www.statec-binder.com/en/company",
+  "tipo": "fabbrica",
+  "f": {
+   "cty": [
+    85,
+    "dic",
+    "oltre 85 paesi, 1.800 impianti",
+    "https://www.statec-binder.com/en/company"
+   ],
+   "emp": [
+    100,
+    "dic",
+    "sito ufficiale (altra fonte: 50–100)",
+    "https://rs.kompass.com/c/statec-binder-gmbh/at252272"
+   ],
+   "agt": [
+    40,
+    "dic",
+    "oltre 40 agenzie",
+    "https://www.statec-binder.com/en/company"
+   ],
+   "inst": [
+    2000,
+    "dic",
+    "oltre 2.000 macchine installate",
+    "https://www.statec-binder.com/en/company"
+   ],
+   "prd": [
+    4,
+    "dic",
+    "voci nel menù prodotti del sito",
+    "https://www.statec-binder.com/en/company"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.statec-binder.com/en/company"
+   ],
+   "ptl": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.statec-binder.com/en/company"
+   ],
+   "rev": [
+    55.2,
+    "ver",
+    "2024, bilancio Binder+Co (azionista al 50,7%); 2023: 41,9 M€",
+    "https://rs.kompass.com/c/statec-binder-gmbh/at252272"
+   ],
+   "gro": [
+    31.7,
+    "ver",
+    "2024 su 2023",
+    "https://rs.kompass.com/c/statec-binder-gmbh/at252272"
+   ]
+  },
+  "v1": {
+   "sub": "Austria",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    3,
+    2,
+    3,
+    0,
+    2,
+    5,
+    2,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4
+   ],
+   "est": [
+    11
+   ],
+   "tier": "s",
+   "dig": {
+    "yt": 1
+   },
+   "notes": [
+    "Insaccatrici a bocca aperta e verticali, da 600 sacchi/h a carousel ad alta velocità; citate per pet food e mangimi."
+   ],
+   "src": [
+    {
+     "t": "All Pet Food 2023",
+     "u": "https://issuu.com/allextruded/docs/octubre_2023_eng_edicion_17/22"
+    },
+    {
+     "t": "Kompass",
+     "u": "https://rs.kompass.com/c/statec-binder-gmbh/at252272"
+    },
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://www.statec-binder.com/en/company"
+    },
+    {
+     "t": "Bilancio Binder+Co 2024",
+     "u": "https://www.binder-co.com/fileadmin-binder/user_upload/Unternehmen/Geschaeftsberichte/Binder_Co_Geschaeftsbericht_2024.pdf"
+    }
+   ],
+   "it": false,
+   "mv": [
+    "Molto bravi nelle macchine veloci, non lavorano polveri",
+    "confermato",
+    "55,2 M€ nel 2024 (+32%), controllata al 50,7% da Binder+Co. Si presenta come specialista del confezionamento di prodotti sfusi a scorrimento libero, coerente con \"non lavorano polveri\". Oltre 2.000 macchine installate in 85 paesi."
+   ]
+  }
+ },
+ {
+  "id": "premiertech",
+  "nome": "Premier Tech",
+  "sito": "https://www.ptchronos.com/products",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    705,
+    "ver",
+    "1.069 M$ CAD esercizio 2025 (1.100 nel 2024), convertiti a ~0,66 €/CAD · intero gruppo, include acqua e orticoltura · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ],
+   "emp": [
+    5901,
+    "dic",
+    "2025, stima Revelio Labs (gruppo) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ],
+   "cty": [
+    27,
+    "dic",
+    "27–28",
+    "https://www.clodura.ai/directory/company/premier-tech"
+   ],
+   "prd": [
+    6,
+    "dic",
+    "voci nel menù prodotti del sito (Chronos: insacco, pallettizzazione, pesatura, case packing…)",
+    "https://www.clodura.ai/directory/company/premier-tech"
+   ],
+   "fb": [
+    23787,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ],
+   "li": [
+    18116,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ],
+   "lng": [
+    8,
+    "dic",
+    "lingue rilevate sul sito (da riverificare)",
+    "https://www.clodura.ai/directory/company/premier-tech"
+   ],
+   "cs": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.clodura.ai/directory/company/premier-tech"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.clodura.ai/directory/company/premier-tech"
+   ],
+   "ptl": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.clodura.ai/directory/company/premier-tech"
+   ],
+   "ig": [
+    4839,
+    "dic",
+    "profilo Instagram letto il 14/11/2026 · ultimo post 01/06/2026 · account dell'intero gruppo · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ],
+   "igp": [
+    0,
+    "dic",
+    "nessun post negli ultimi 90 giorni (ultimo 01/06/2026) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ],
+   "gro": [
+    -2.8,
+    "ver",
+    "esercizio 2025 su 2024, in dollari canadesi · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.potatopro.com/es/companies/premier-tech"
+   ]
+  },
+  "v1": {
+   "sub": "Canada",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    4,
+    3,
+    4,
+    0,
+    3,
+    5,
+    2,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4
+   ],
+   "est": [
+    11
+   ],
+   "tier": "g",
+   "dig": {
+    "last": "2026-10-18",
+    "nl": 1,
+    "yt": 1,
+    "ig": 1
+   },
+   "notes": [
+    "Insaccatrici a bocca aperta e palletizzatori robotici per mangimi, con presenza globale."
+   ],
+   "src": [
+    {
+     "t": "PotatoPro",
+     "u": "https://www.potatopro.com/es/companies/premier-tech"
+    },
+    {
+     "t": "Clodura",
+     "u": "https://www.clodura.ai/directory/company/premier-tech"
+    },
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://www.ptchronos.com/products"
+    },
+    {
+     "t": "Premier Tech, messaggio 2025",
+     "u": "https://www.premiertech.com/fr/articles/message-de-lequipe-leadership-2025"
+    }
+   ],
+   "it": false,
+   "mv": [
+    "1 miliardo di fatturato, molto bravi nel marketing",
+    "parziale",
+    "Il gruppo ha fatturato 1.069 M$ canadesi nel 2025 (circa 0,7 Md€, −2,8%), ma include acqua e orticoltura: il packaging Chronos è solo una parte. Il marketing invece è confermato: sito in 8 lingue, portale clienti, newsletter, blog aggiornato, oltre 18.000 follower LinkedIn sulla pagina Systems & Automation."
+   ]
+  }
+ },
+ {
+  "id": "payper",
+  "nome": "Payper",
+  "sito": "https://www.payper.com/products/",
+  "tipo": "fabbrica",
+  "f": {
+   "prd": [
+    4,
+    "dic",
+    "voci nel menù prodotti del sito",
+    "https://www.payper.com/products/"
+   ],
+   "tk": [
+    1,
+    "dic",
+    "dichiara linee complete di fine linea",
+    "https://www.payper.com/products/"
+   ],
+   "lng": [
+    5,
+    "dic",
+    "lingue rilevate sul sito (da riverificare)",
+    "https://www.payper.com/products/"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.payper.com/products/"
+   ],
+   "ig": [
+    677,
+    "dic",
+    "profilo Instagram letto il 14/11/2026 · ultimo post 12/11/2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.payper.com/products/"
+   ],
+   "gro": [
+    18.6,
+    "dic",
+    "2024 su 2023 (Informa D&B); ricavi esatti non pubblici, fascia 30–60 M€ · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.payper.com/products/"
+   ],
+   "emp": [
+    160,
+    "dic",
+    "2026, einforma (Revelio stima 335) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.payper.com/products/"
+   ]
+  },
+  "v1": {
+   "sub": "Spagna",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    3,
+    3,
+    4,
+    0,
+    2,
+    5,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3
+   ],
+   "est": [
+    9,
+    11
+   ],
+   "tier": "s",
+   "dig": {
+    "last": "2026-09-25",
+    "yt": 1,
+    "ig": 1
+   },
+   "notes": [
+    "Linee di insaccamento complete per pet food e acquafeed, sacchi da 5 a 25 kg, con avvolgitori e hood a fine linea."
+   ],
+   "src": [
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://www.payper.com/products/"
+    },
+    {
+     "t": "Ranking empresas (Informa D&B)",
+     "u": "https://ranking-empresas.eleconomista.es/PAYPER.html"
+    },
+    {
+     "t": "einforma",
+     "u": "https://www.einforma.com/informacion-empresa/payper"
+    }
+   ],
+   "it": false,
+   "mv": [
+    "Ottima qualità/prezzo",
+    "non misurabile",
+    "Ricavi esatti non pubblici (fascia 30–60 M€), +18,6% nel 2024, circa 160 dipendenti, 15° del suo settore in Spagna. Il rapporto qualità/prezzo non si ricava da fonti pubbliche: va verificato sulle gare vinte e perse."
+   ]
+  }
+ },
+ {
+  "id": "fragola",
+  "nome": "Fragola",
+  "paese": "IT",
+  "sito": "https://www.fragolaspa.com/en/",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    19.27,
+    "ver",
+    "bilancio 2025 (2024: 20,70 M€)",
+    "https://www.reportaziende.it/flli_fragola_spa_pg_00146570544"
+   ],
+   "emp": [
+    102,
+    "ver",
+    "",
+    "https://www.reportaziende.it/flli_fragola_spa_pg_00146570544"
+   ],
+   "tk": [
+    1,
+    "dic",
+    "dichiara impianti completi per mangimifici",
+    "https://www.fragolaspa.com/en/"
+   ],
+   "fb": [
+    2244,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.reportaziende.it/flli_fragola_spa_pg_00146570544"
+   ],
+   "li": [
+    3288,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.reportaziende.it/flli_fragola_spa_pg_00146570544"
+   ],
+   "yt": [
+    95,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.reportaziende.it/flli_fragola_spa_pg_00146570544"
+   ],
+   "lng": [
+    5,
+    "dic",
+    "lingue rilevate sul sito (da riverificare)",
+    "https://www.fragolaspa.com/en/"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.fragolaspa.com/en/"
+   ],
+   "fair": [
+    1,
+    "dic",
+    "fiere elencate sul sito, periodo 2025-26 (non confrontabile al 100%)",
+    "https://www.fragolaspa.com/en/"
+   ],
+   "ig": [
+    1002,
+    "dic",
+    "profilo Instagram letto il 14/11/2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.reportaziende.it/flli_fragola_spa_pg_00146570544"
+   ],
+   "igp": [
+    10,
+    "dic",
+    "post pubblicati negli ultimi 90 giorni · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.reportaziende.it/flli_fragola_spa_pg_00146570544"
+   ],
+   "iglk": [
+    15,
+    "dic",
+    "mediana dei like sugli ultimi 12 post · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.reportaziende.it/flli_fragola_spa_pg_00146570544"
+   ],
+   "iger": [
+    1.5,
+    "dic",
+    "like medi diviso follower · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.reportaziende.it/flli_fragola_spa_pg_00146570544"
+   ],
+   "gro": [
+    -6.9,
+    "ver",
+    "2025 su 2024, calcolato da 19,27 e 20,70 M€",
+    "https://www.reportaziende.it/flli_fragola_spa_pg_00146570544"
+   ],
+   "prof": [
+    0.885,
+    "ver",
+    "utile netto 2025 (2024: 0,145 M€)",
+    "https://www.reportaziende.it/flli_fragola_spa_pg_00146570544"
+   ],
+   "mrg": [
+    4.6,
+    "ver",
+    "utile netto diviso ricavi 2025",
+    "https://www.reportaziende.it/flli_fragola_spa_pg_00146570544"
+   ]
+  },
+  "v1": {
+   "sub": "Assisi (PG) · IT",
+   "seg": [
+    "impianti"
+   ],
+   "s": [
+    4,
+    5,
+    3,
+    1,
+    3,
+    1,
+    3,
+    4,
+    4,
+    3,
+    2,
+    3,
+    3
+   ],
+   "est": [
+    9,
+    11
+   ],
+   "tier": "s",
+   "dig": {
+    "ig": 1,
+    "yt": 1
+   },
+   "notes": [
+    "Ha sede ad Assisi, come Massini: è il concorrente più vicino per territorio e per profilo (mangimifici chiavi in mano).",
+    "Terza generazione familiare, 60 anni di esperienza, impianti 100% made in Italy; si è allargata a pet food, fish food e rendering.",
+    "Produce mulini a martelli e miscelatori sottovuoto con coating (fino al 25% di grassi) per pet food e acquafeed.",
+    "Nessun fine linea nel profilo trovato: su packaging è un potenziale partner, non un rivale."
+   ],
+   "src": [
+    {
+     "t": "Bilanci depositati (registro imprese, via www.reportaziende.it)",
+     "u": "https://www.reportaziende.it/flli_fragola_spa_pg_00146570544"
+    },
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://www.fragolaspa.com/en/"
+    }
+   ],
+   "it": true,
+   "mv": [
+    "Competitor locale",
+    "dato",
+    "19,3 M€ nel 2025 (−7%), margine 4,6%. Ad Assisi, più orientata agli impianti mangimi che al packaging."
+   ]
+  }
+ },
+ {
+  "id": "paglierani",
+  "nome": "Paglierani",
+  "paese": "IT",
+  "sito": "https://www.paglierani.com/en/products/",
+  "tipo": "fabbrica",
+  "f": {
+   "emp": [
+    500,
+    "dic",
+    "circa 500 tra dipendenti e collaboratori, dichiarato · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.paglierani.com/en/products/"
+   ],
+   "prd": [
+    11,
+    "dic",
+    "voci nel menù prodotti del sito",
+    "https://www.paglierani.com/en/products/"
+   ],
+   "tk": [
+    1,
+    "dic",
+    "dichiara linea completa pesatura, insacco, pallettizzazione",
+    "https://www.paglierani.com/en/products/"
+   ],
+   "li": [
+    1634,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.paglierani.com/en/products/"
+   ],
+   "yt": [
+    461,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.paglierani.com/en/products/"
+   ],
+   "lng": [
+    5,
+    "dic",
+    "lingue rilevate sul sito (da riverificare)",
+    "https://www.paglierani.com/en/products/"
+   ]
+  },
+  "v1": {
+   "sub": "Torriana (RN) · IT",
+   "seg": [
+    "packaging",
+    "trasporto"
+   ],
+   "s": [
+    3,
+    2,
+    2,
+    0,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3
+   ],
+   "est": [
+    9,
+    11
+   ],
+   "tier": "s",
+   "dig": {
+    "yt": 1
+   },
+   "notes": [
+    "Si definisce leader mondiale in pesatura, insaccamento, palletizzazione, avvolgimento e carico camion (dato autodichiarato).",
+    "Insaccatrici a carosello e a bocca aperta, ensacatrici VFFS, palletizzatori antropomorfi e nastri telescopici per caricare camion e container.",
+    "Clienti anche nel pet food secco, premix e mangimi: concorrente diretto di MF TECNO."
+   ],
+   "src": [
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://www.paglierani.com/en/products/"
+    }
+   ],
+   "it": true
+  }
+ },
+ {
+  "id": "duravant",
+  "nome": "Duravant (nVenia, Hamer, Fischbein)",
+  "sito": "https://www.duravant.com/company/about/",
+  "tipo": "fabbrica",
+  "f": {
+   "net": [
+    54,
+    "dic",
+    "54 stabilimenti e sedi commerciali",
+    "https://www.duravant.com/company/about/"
+   ],
+   "emp": [
+    4250,
+    "dic",
+    "sito ufficiale (stima terzi: 3.300) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.reveliolabs.com/companies/duravant/employees"
+   ],
+   "cty": [
+    190,
+    "dic",
+    "clienti in oltre 190, dichiarato",
+    "https://www.duravant.com/company/about/"
+   ],
+   "inst": [
+    500000,
+    "dic",
+    "oltre 500.000 sistemi installati, tutto il gruppo",
+    "https://www.duravant.com/company/about/"
+   ],
+   "prd": [
+    4,
+    "dic",
+    "voci nel menù prodotti del sito (solo fine linea e insacco, nVenia)",
+    "https://www.duravant.com/company/about/"
+   ],
+   "tk": [
+    1,
+    "dic",
+    "dichiara linee complete",
+    "https://www.duravant.com/company/about/"
+   ],
+   "li": [
+    21295,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · profili del gruppo · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.reveliolabs.com/companies/duravant/employees"
+   ],
+   "yt": [
+    249,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · profili del gruppo · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.reveliolabs.com/companies/duravant/employees"
+   ],
+   "lng": [
+    6,
+    "dic",
+    "lingue rilevate sul sito (da riverificare)",
+    "https://www.duravant.com/company/about/"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.duravant.com/company/about/"
+   ],
+   "ptl": [
+    0,
+    "dic",
+    "non trovato sul sito ufficiale",
+    "https://www.duravant.com/company/about/"
+   ]
+  },
+  "v1": {
+   "sub": "USA",
+   "seg": [
+    "packaging",
+    "trasporto"
+   ],
+   "s": [
+    4,
+    2,
+    3,
+    0,
+    3,
+    5,
+    2,
+    3,
+    3,
+    5,
+    4,
+    4,
+    4
+   ],
+   "est": [
+    11
+   ],
+   "tier": "g",
+   "dig": {
+    "last": "2026-03-03",
+    "yt": 1
+   },
+   "notes": [
+    "Gruppo statunitense, non italiano: l'ho incluso perché lo hai citato. Clienti in oltre 190 paesi.",
+    "Il fine linea passa dai marchi Hamer, Fischbein, Arpac e Wulftec; ci sono anche trasportatori (FMH) e, tramite Marlen, lavorazione per pet food.",
+    "Insaccaggio di mangimi e pet food, palletizzazione robotica, avvolgimento."
+   ],
+   "src": [
+    {
+     "t": "Revelio Labs",
+     "u": "https://www.reveliolabs.com/companies/duravant/employees"
+    },
+    {
+     "t": "Business Wire",
+     "u": "https://www.businesswire.com/news/home/20230410005111/en/"
+    },
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://www.duravant.com/company/about/"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "coesia",
+  "nome": "Coesia",
+  "paese": "IT",
+  "sito": "https://www.coesia.com/en",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    2121,
+    "ver",
+    "2025",
+    "https://www.coesia.com/sites/default/files/2026-08/Coesia_SustainabilityReport2025_EN_low.pdf"
+   ],
+   "cty": [
+    34,
+    "ver",
+    "",
+    "https://www.coesia.com/sites/default/files/2026-08/Coesia_SustainabilityReport2025_EN_low.pdf"
+   ],
+   "rnd": [
+    10.8,
+    "ver",
+    "ingegneria e R&D, 2025",
+    "https://www.coesia.com/sites/default/files/2026-08/Coesia_SustainabilityReport2025_EN_low.pdf"
+   ],
+   "pat": [
+    1919,
+    "ver",
+    "famiglie di brevetti, 2024",
+    "https://www.coesia.com/sites/default/files/2026-08/Coesia_SustainabilityReport2025_EN_low.pdf"
+   ],
+   "emp": [
+    8374,
+    "dic",
+    "sito ufficiale; altre fonti: 11.500 (stima Revelio Labs)",
+    "https://www.coesia.com/sites/default/files/2026-08/Coesia_SustainabilityReport2025_EN_low.pdf"
+   ],
+   "net": [
+    20,
+    "dic",
+    "uffici indicati sul sito, perimetro non chiaro",
+    "https://www.coesia.com/sites/default/files/2026-08/Coesia_SustainabilityReport2025_EN_low.pdf"
+   ],
+   "li": [
+    97456,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · profilo del gruppo · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.coesia.com/sites/default/files/2026-08/Coesia_SustainabilityReport2025_EN_low.pdf"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.coesia.com/sites/default/files/2026-08/Coesia_SustainabilityReport2025_EN_low.pdf"
+   ],
+   "fair": [
+    7,
+    "dic",
+    "fiere elencate sul sito, periodo 2025-26 (non confrontabile al 100%)",
+    "https://www.coesia.com/sites/default/files/2026-08/Coesia_SustainabilityReport2025_EN_low.pdf"
+   ],
+   "gro": [
+    0.7,
+    "ver",
+    "2.107 M€ (2024) → 2.121 M€ (2025), bilanci Coesia",
+    "https://www.coesia.com/sites/default/files/2026-08/Coesia_SustainabilityReport2025_EN_low.pdf"
+   ]
+  },
+  "v1": {
+   "sub": "Bologna · IT",
+   "seg": [
+    "generalisti"
+   ],
+   "s": [
+    2,
+    0,
+    1,
+    0,
+    2,
+    3,
+    1,
+    4,
+    3,
+    5,
+    5,
+    5,
+    4
+   ],
+   "est": [],
+   "tier": "g",
+   "dig": {
+    "last": "2026-02-02",
+    "nl": 1,
+    "yt": 1
+   },
+   "notes": [
+    "Gruppo privato con 2.107 milioni di ricavi nel 2024, 34 paesi e l'11,6% dei ricavi investito in ingegneria e R&D.",
+    "Ha un'offerta pet care, ma di cartoning e case packing a fine linea, non di insaccaggio di sfusi.",
+    "Fuori scala rispetto a Massini: si incontra più come riferimento di brand e di cultura R&D che come rivale su commessa."
+   ],
+   "src": [
+    {
+     "t": "Rapporto di sostenibilità 2025",
+     "u": "https://www.coesia.com/sites/default/files/2026-08/Coesia_SustainabilityReport2025_EN_low.pdf"
+    },
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://www.coesia.com/en"
+    }
+   ],
+   "it": true
+  }
+ },
+ {
+  "id": "ima",
+  "nome": "IMA",
+  "paese": "IT",
+  "sito": "https://imagroup.com/corporate/",
+  "tipo": "fabbrica",
+  "f": {
+   "net": [
+    56,
+    "ver",
+    "circa 56 siti produttivi",
+    "https://imagroup.com/corporate/"
+   ],
+   "rev": [
+    2474.8,
+    "ver",
+    "2025",
+    "https://imagroup.com/documents/AR0000S01-1446982320-109.pdf"
+   ],
+   "exp": [
+    88,
+    "ver",
+    "",
+    "https://imagroup.com/documents/AR0000S01-1446982320-109.pdf"
+   ],
+   "cty": [
+    80,
+    "ver",
+    "oltre 80",
+    "https://imagroup.com/corporate/"
+   ],
+   "emp": [
+    7400,
+    "ver",
+    "oltre 7.400",
+    "https://imagroup.com/documents/AR0000S01-1446982320-109.pdf"
+   ],
+   "fb": [
+    18214,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://imagroup.com/documents/AR0000S01-1446982320-109.pdf"
+   ],
+   "li": [
+    187803,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://imagroup.com/documents/AR0000S01-1446982320-109.pdf"
+   ],
+   "cs": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://imagroup.com/corporate/"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://imagroup.com/corporate/"
+   ],
+   "ptl": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://imagroup.com/corporate/"
+   ],
+   "ig": [
+    7730,
+    "dic",
+    "profilo Instagram letto il 14/11/2026 · ultimo post 13/11/2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://imagroup.com/documents/AR0000S01-1446982320-109.pdf"
+   ]
+  },
+  "v1": {
+   "sub": "Bologna · IT",
+   "seg": [
+    "generalisti"
+   ],
+   "s": [
+    2,
+    0,
+    1,
+    0,
+    2,
+    3,
+    2,
+    3,
+    3,
+    5,
+    5,
+    4,
+    4
+   ],
+   "est": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    11
+   ],
+   "tier": "g",
+   "dig": {
+    "last": "2026-11-05",
+    "yt": 1,
+    "ig": 1
+   },
+   "notes": [
+    "Gruppo bolognese di macchine automatiche per confezionamento e processo, forte in farmaceutico, tè e caffè, cosmetico e alimentare.",
+    "Non tratta mangimi né impianti per sfusi pesanti: punteggi da conoscenza generale del settore, senza fonte puntuale."
+   ],
+   "src": [
+    {
+     "t": "Bilancio di sostenibilità 2025",
+     "u": "https://imagroup.com/documents/AR0000S01-1446982320-109.pdf"
+    },
+    {
+     "t": "Sito del gruppo",
+     "u": "https://imagroup.com/corporate/"
+    }
+   ],
+   "it": true
+  }
+ },
+ {
+  "id": "marchesini",
+  "nome": "Marchesini Group",
+  "paese": "IT",
+  "sito": "https://www.marchesini.com/en/worldwide-network",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    591,
+    "ver",
+    "gruppo 2023 · capogruppo 2024: 369 M€ · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://forbes.it/2024/09/16/cosi-marchesini-group-e-diventata-un-punto-di-riferimento-nella-packaging-valley-emiliano-romagnola"
+   ],
+   "gro": [
+    15,
+    "ver",
+    "2023 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://forbes.it/2024/09/16/cosi-marchesini-group-e-diventata-un-punto-di-riferimento-nella-packaging-valley-emiliano-romagnola"
+   ],
+   "exp": [
+    87,
+    "ver",
+    "link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://forbes.it/2024/09/16/cosi-marchesini-group-e-diventata-un-punto-di-riferimento-nella-packaging-valley-emiliano-romagnola"
+   ],
+   "cty": [
+    116,
+    "dic",
+    "vende in 116 paesi, presente fisicamente in 68",
+    "https://www.marchesini.com/en/worldwide-network"
+   ],
+   "net": [
+    16,
+    "dic",
+    "16 filiali nei mercati principali",
+    "https://www.marchesini.com/en/worldwide-network"
+   ],
+   "agt": [
+    35,
+    "dic",
+    "35 agenzie",
+    "https://www.marchesini.com/en/worldwide-network"
+   ],
+   "emp": [
+    2690,
+    "dic",
+    "dato dal sito, perimetro non chiaro · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://forbes.it/2024/09/16/cosi-marchesini-group-e-diventata-un-punto-di-riferimento-nella-packaging-valley-emiliano-romagnola"
+   ],
+   "li": [
+    93252,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://forbes.it/2024/09/16/cosi-marchesini-group-e-diventata-un-punto-di-riferimento-nella-packaging-valley-emiliano-romagnola"
+   ],
+   "cs": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.marchesini.com/en/worldwide-network"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.marchesini.com/en/worldwide-network"
+   ],
+   "ptl": [
+    1,
+    "dic",
+    "presente sul sito ufficiale",
+    "https://www.marchesini.com/en/worldwide-network"
+   ],
+   "fair": [
+    4,
+    "dic",
+    "fiere elencate sul sito, periodo 2025-26 (non confrontabile al 100%)",
+    "https://www.marchesini.com/en/worldwide-network"
+   ],
+   "ig": [
+    4715,
+    "dic",
+    "profilo Instagram letto il 14/11/2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://forbes.it/2024/09/16/cosi-marchesini-group-e-diventata-un-punto-di-riferimento-nella-packaging-valley-emiliano-romagnola"
+   ],
+   "igp": [
+    5,
+    "dic",
+    "post pubblicati negli ultimi 90 giorni · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://forbes.it/2024/09/16/cosi-marchesini-group-e-diventata-un-punto-di-riferimento-nella-packaging-valley-emiliano-romagnola"
+   ],
+   "iglk": [
+    160.5,
+    "dic",
+    "mediana dei like sugli ultimi 12 post · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://forbes.it/2024/09/16/cosi-marchesini-group-e-diventata-un-punto-di-riferimento-nella-packaging-valley-emiliano-romagnola"
+   ],
+   "iger": [
+    3.4,
+    "dic",
+    "like medi diviso follower · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://forbes.it/2024/09/16/cosi-marchesini-group-e-diventata-un-punto-di-riferimento-nella-packaging-valley-emiliano-romagnola"
+   ]
+  },
+  "v1": {
+   "sub": "Pianoro (BO) · IT",
+   "seg": [
+    "generalisti"
+   ],
+   "s": [
+    2,
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3
+   ],
+   "est": [
+    9,
+    11
+   ],
+   "tier": "g",
+   "dig": {
+    "last": "2026-11-02",
+    "nl": 1,
+    "ig": 1,
+    "yt": 1
+   },
+   "notes": [
+    "Macchine di confezionamento, soprattutto farmaceutico e cosmetico; ricavi di 314 milioni nel 2021.",
+    "Non presidia sacchi e sfusi del pet food: utile come benchmark di brand e di immagine, non come concorrente su commessa."
+   ],
+   "src": [
+    {
+     "t": "Forbes Italia",
+     "u": "https://forbes.it/2024/09/16/cosi-marchesini-group-e-diventata-un-punto-di-riferimento-nella-packaging-valley-emiliano-romagnola"
+    },
+    {
+     "t": "Top Aziende",
+     "u": "https://topaziende.quotidiano.net/?p=104240"
+    },
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://www.marchesini.com/en/worldwide-network"
+    }
+   ],
+   "it": true
+  }
+ },
+ {
+  "id": "umbra",
+  "nome": "Umbra Packaging",
+  "paese": "IT",
+  "sito": "https://www.umbrapackaging.it/en/",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    18.03,
+    "ver",
+    "bilancio 2025",
+    "https://atoka.io/public/it/azienda/umbra-packaging-srl/1d8146be710b"
+   ],
+   "gro": [
+    84,
+    "ver",
+    "2025 su 2024",
+    "https://atoka.io/public/it/azienda/umbra-packaging-srl/1d8146be710b"
+   ],
+   "emp": [
+    60,
+    "ver",
+    "",
+    "https://atoka.io/public/it/azienda/umbra-packaging-srl/1d8146be710b"
+   ],
+   "cty": [
+    20,
+    "dic",
+    "serve oltre 20 paesi · sito ufficiale",
+    "https://www.umbrapackaging.it/en/"
+   ],
+   "prd": [
+    4,
+    "dic",
+    "voci nel menù prodotti del sito",
+    "https://www.umbrapackaging.it/en/"
+   ],
+   "li": [
+    4880,
+    "dic",
+    "numero mostrato sulla pagina pubblica, nov 2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://atoka.io/public/it/azienda/umbra-packaging-srl/1d8146be710b"
+   ],
+   "lng": [
+    2,
+    "dic",
+    "lingue rilevate sul sito (da riverificare)",
+    "https://www.umbrapackaging.it/en/"
+   ],
+   "fair": [
+    3,
+    "dic",
+    "fiere elencate sul sito, periodo 2025-26 (non confrontabile al 100%)",
+    "https://www.umbrapackaging.it/en/"
+   ],
+   "ig": [
+    170,
+    "dic",
+    "profilo Instagram letto il 14/11/2026 · ultimo post 01/05/2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://atoka.io/public/it/azienda/umbra-packaging-srl/1d8146be710b"
+   ],
+   "igp": [
+    0,
+    "dic",
+    "nessun post negli ultimi 90 giorni (ultimo 01/05/2026) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://atoka.io/public/it/azienda/umbra-packaging-srl/1d8146be710b"
+   ],
+   "prof": [
+    1.26,
+    "ver",
+    "utile netto 2025",
+    "https://atoka.io/public/it/azienda/umbra-packaging-srl/1d8146be710b"
+   ],
+   "mrg": [
+    7,
+    "ver",
+    "utile netto diviso ricavi 2025",
+    "https://atoka.io/public/it/azienda/umbra-packaging-srl/1d8146be710b"
+   ]
+  },
+  "v1": {
+   "sub": "Petrignano di Assisi (PG) · IT",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    3,
+    0,
+    3,
+    0,
+    2,
+    5,
+    3,
+    4,
+    3,
+    2,
+    2,
+    3,
+    3
+   ],
+   "est": [
+    9,
+    11
+   ],
+   "tier": "s",
+   "dig": {
+    "nl": 1,
+    "ig": 1
+   },
+   "notes": [
+    "Costruisce linee automatiche di confezionamento e palletizzazione, con riferimenti nel pet food. Ha sede a Petrignano di Assisi, a pochi chilometri da Massini e MF TECNO.",
+    "Concorrente diretto di MF TECNO sul fine linea e sullo stesso mercato del lavoro.",
+    "Fonte unica e breve (scheda di riferimento di un fornitore di automazione): i punteggi su presenza globale, prezzo e assistenza sono stime prudenti da verificare."
+   ],
+   "src": [
+    {
+     "t": "Atoka",
+     "u": "https://atoka.io/public/it/azienda/umbra-packaging-srl/1d8146be710b"
+    },
+    {
+     "t": "Quotidiano.net",
+     "u": "https://www.quotidiano.net/economia/made-in-italy/umbra-packaging-tecnologia-e-ia-d63f02ad"
+    },
+    {
+     "t": "ZoomInfo",
+     "u": "https://www.zoominfo.com/c/umbra-packaging-srl/403700408"
+    },
+    {
+     "t": "Bilanci depositati (registro imprese, via www.reportaziende.it)",
+     "u": "https://www.reportaziende.it/umbra_packaging_srl_pg_02117560546"
+    },
+    {
+     "t": "Sito ufficiale (letto con Firecrawl)",
+     "u": "https://www.umbrapackaging.it/en/"
+    }
+   ],
+   "it": true,
+   "mv": [
+    "Competitor locale",
+    "dato",
+    "18,0 M€ nel 2025 (+84%), margine 7%. A Petrignano di Assisi: la crescita più rapida di tutto il campione."
+   ]
+  }
+ },
+ {
+  "id": "haver",
+  "nome": "Haver & Boecker",
+  "paese": "DE",
+  "sito": "https://www.haverboecker.com/en/company/haver-boecker-ohg/about-us/",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    598,
+    "ver",
+    "2025, Haver & Boecker OHG (2024: 572 M€) · registro tedesco · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.haverboecker.com/en/company/haver-boecker-ohg/about-us/"
+   ],
+   "gro": [
+    4.6,
+    "ver",
+    "2025 su 2024 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.haverboecker.com/en/company/haver-boecker-ohg/about-us/"
+   ],
+   "emp": [
+    3302,
+    "ver",
+    "media 2025 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.haverboecker.com/en/company/haver-boecker-ohg/about-us/"
+   ],
+   "exp": [
+    87.2,
+    "ver",
+    "2024 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.haverboecker.com/en/company/haver-boecker-ohg/about-us/"
+   ],
+   "net": [
+    50,
+    "dic",
+    "50 filiali dichiarate sul sito",
+    "https://www.haverboecker.com/en/company/haver-boecker-ohg/about-us/"
+   ],
+   "agt": [
+    150,
+    "dic",
+    "oltre 150 rappresentanze",
+    "https://www.haverboecker.com/en/company/haver-boecker-ohg/about-us/"
+   ],
+   "li": [
+    9132,
+    "dic",
+    "pagina LinkedIn Machinery Division (la pagina OHG ne ha 8.497) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.haverboecker.com/en/company/haver-boecker-ohg/about-us/"
+   ],
+   "ig": [
+    3297,
+    "dic",
+    "@haverboecker letto il 18/11/2026",
+    "https://www.instagram.com/haverboecker/"
+   ],
+   "igp": [
+    12,
+    "dic",
+    "almeno 12 post negli ultimi 90 giorni (tutti quelli visibili)",
+    "https://www.instagram.com/haverboecker/"
+   ],
+   "iglk": [
+    57,
+    "dic",
+    "mediana like ultimi 12 post",
+    "https://www.instagram.com/haverboecker/"
+   ],
+   "iger": [
+    1.7,
+    "dic",
+    "like medi diviso follower",
+    "https://www.instagram.com/haverboecker/"
+   ],
+   "tk": [
+    1,
+    "dic",
+    "dichiara linee complete di insacco e pallettizzazione",
+    "https://www.haverboecker.com/en/company/haver-boecker-ohg/about-us/"
+   ]
+  },
+  "v1": {
+   "sub": "Oelde · DE",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    4,
+    1,
+    2,
+    0,
+    2,
+    5,
+    2,
+    4,
+    3,
+    5,
+    5,
+    5,
+    5
+   ],
+   "est": [],
+   "tier": "g",
+   "dig": {
+    "last": "2026-11-16",
+    "ig": 1
+   },
+   "notes": [
+    "Gruppo familiare dal 1887: divisione macchine (pesatura, insacco, pallettizzazione, trattamento minerali) e divisione tele metalliche. Nel packaging opera anche con i marchi Behn+Bates e FEIGE."
+   ],
+   "src": [
+    {
+     "t": "Haver & Boecker, chi siamo",
+     "u": "https://www.haverboecker.com/en/company/haver-boecker-ohg/about-us/"
+    },
+    {
+     "t": "Ricavi e dipendenti (Bundesanzeiger via validatis)",
+     "u": "https://www.validatis.de/unternehmen/haver-und-boecker-ohg-29e16544-b3e7-5a0f-b3f6-6e6166d47bb1/"
+    },
+    {
+     "t": "Weltmarktführer Index",
+     "u": "https://www.weltmarktfuehrerindex.de/profil/haver-boecker"
+    },
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/haverboecker/"
+    }
+   ],
+   "it": false,
+   "mv": [
+    "1 miliardo, migliori macchine a livello qualitativo e soluzioni innovative",
+    "parziale",
+    "Nei bilanci depositati Haver & Boecker OHG fa 598 M€ nel 2025 (+4,6%), con 3.302 dipendenti e l'87% di export: grande, ma non 1 miliardo. Innovazione coerente: a novembre 2026 ha lanciato la nuova ROTO-PACKER e comunica molto (podcast, Instagram con 12 post in 90 giorni)."
+   ]
+  }
+ },
+ {
+  "id": "technipes",
+  "nome": "Technipes",
+  "paese": "IT",
+  "sito": "https://technipes.com/en/",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    30.4,
+    "ver",
+    "2025 (2024: 30,8 M€) · registro imprese",
+    "https://www.reportaziende.it/technipes_srl_rn_01942510403"
+   ],
+   "gro": [
+    -1.2,
+    "ver",
+    "2025 su 2024",
+    "https://www.reportaziende.it/technipes_srl_rn_01942510403"
+   ],
+   "prof": [
+    5.22,
+    "ver",
+    "utile netto 2025",
+    "https://www.reportaziende.it/technipes_srl_rn_01942510403"
+   ],
+   "mrg": [
+    17.2,
+    "ver",
+    "utile netto diviso ricavi 2025",
+    "https://www.reportaziende.it/technipes_srl_rn_01942510403"
+   ],
+   "emp": [
+    57,
+    "ver",
+    "2026, registro imprese",
+    "https://www.reportaziende.it/technipes_srl_rn_01942510403"
+   ],
+   "li": [
+    2159,
+    "dic",
+    "pagina LinkedIn TECHNIPES S.r.l. · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://technipes.com/en/"
+   ]
+  },
+  "v1": {
+   "sub": "Santarcangelo di Romagna (RN) · IT",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    3,
+    1,
+    2,
+    0,
+    1,
+    4,
+    4,
+    3,
+    3,
+    2,
+    1,
+    2,
+    2
+   ],
+   "est": [],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Insaccatrici a bocca aperta, big bag e pallettizzatori; negli Stati Uniti vende tramite Cordano Packaging."
+   ],
+   "src": [
+    {
+     "t": "Sito ufficiale",
+     "u": "https://technipes.com/en/"
+    },
+    {
+     "t": "Bilancio (reportaziende)",
+     "u": "https://www.reportaziende.it/technipes_srl_rn_01942510403"
+    },
+    {
+     "t": "Dati registro (ufficiocamerale)",
+     "u": "https://www.ufficiocamerale.it/1060/technipes-srl"
+    }
+   ],
+   "it": true,
+   "mv": [
+    "Solo assemblatori",
+    "confermato",
+    "30,4 M€ nel 2025 con soli 57 dipendenti: 533 mila € di ricavi per dipendente contro i 129 mila di Massini, tipico di chi assembla e compra fuori la componentistica. E rende: margine netto 17,2% contro il 4,2% di Massini."
+   ]
+  }
+ },
+ {
+  "id": "tavil",
+  "nome": "Tavil",
+  "paese": "ES",
+  "sito": "https://www.tavil.com/",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    141.81,
+    "dic",
+    "vendite 2024 secondo Alimarket (10/09/2026); 2023: 124,8 M€. Appena sotto la soglia dei grandi gruppi",
+    "https://www.alimarket.es/envase/noticia_amp/430810/tavil-ind-desarrolla-una-fuerte-inversion-para-ampliar-sus-instalaciones"
+   ],
+   "gro": [
+    13.6,
+    "dic",
+    "2024 su 2023 (Alimarket)",
+    "https://www.alimarket.es/envase/noticia_amp/430810/tavil-ind-desarrolla-una-fuerte-inversion-para-ampliar-sus-instalaciones"
+   ],
+   "emp": [
+    600,
+    "dic",
+    "dipendenti citati da Alimarket (settembre 2026)",
+    "https://www.alimarket.es/envase/noticia_amp/430810/tavil-ind-desarrolla-una-fuerte-inversion-para-ampliar-sus-instalaciones"
+   ],
+   "net": [
+    14,
+    "dic",
+    "14 filiali tra USA, America Latina, EMEA, Australia, Canada ed Europa",
+    "https://www.tavil.com/"
+   ],
+   "prd": [
+    6,
+    "dic",
+    "famiglie nel menù del sito",
+    "https://www.tavil.com/"
+   ],
+   "lng": [
+    5,
+    "dic",
+    "catalano, spagnolo, francese, inglese, italiano",
+    "https://www.tavil.com/"
+   ]
+  },
+  "v1": {
+   "sub": "Sant Jaume de Llierca (Girona) · ES",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    4,
+    0,
+    2,
+    0,
+    0,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3
+   ],
+   "est": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Costruttore catalano di sistemi multiformato di confezionamento secondario, pallettizzazione, movimentazione e AMR, attivo dal 1952 (origini 1925).",
+    "Concorrente sul fine linea (pallettizzazione e movimentazione), con un'offerta 'master plan' chiavi in mano; nel 2024 il 68% circa delle vendite era export (96,4 M€ su 141,8).",
+    "Il sito non cita mangimi, pet food né insacco: la sovrapposizione con Massini è sul pallettizzatore e sui progetti di fine linea completi."
+   ],
+   "src": [
+    {
+     "t": "Alimarket: Tavil Ind, investimento da 60 M€ e vendite 2024",
+     "u": "https://www.alimarket.es/envase/noticia_amp/430810/tavil-ind-desarrolla-una-fuerte-inversion-para-ampliar-sus-instalaciones"
+    },
+    {
+     "t": "Sito Tavil",
+     "u": "https://www.tavil.com/"
+    },
+    {
+     "t": "Tavil, storia aziendale",
+     "u": "https://www.tavil.com/en/company/"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "ulma",
+  "nome": "ULMA Packaging",
+  "paese": "ES",
+  "sito": "https://www.ulmapackaging.com/en",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    350,
+    "dic",
+    "oltre 350 M€ nel 2022, ultimo dato pubblico della sola divisione packaging (Alimarket); il gruppo cooperativo ULMA nel 2025 ha fatturato 1.238,9 M€",
+    "https://www.alimarket.es/envase/noticia_amp/367726/ulma-packaging-supera-la-barrera-de-los-350-m-de-facturacion"
+   ],
+   "cty": [
+    130,
+    "dic",
+    "presenza in oltre 130 paesi (memoria di sostenibilità 2022)",
+    "https://www.ulmapackaging.com/en"
+   ],
+   "net": [
+    25,
+    "dic",
+    "presenza diretta (filiali) in 25 paesi",
+    "https://www.ulmapackaging.com/en"
+   ],
+   "prd": [
+    6,
+    "dic",
+    "famiglie macchine: flow pack, termoformatrici, termosaldatrici, verticali VFFS, film estensibile, shrink",
+    "https://www.ulmapackaging.com/en"
+   ],
+   "lng": [
+    12,
+    "dic",
+    "12 lingue distinte nel selettore del sito",
+    "https://www.ulmapackaging.com/en"
+   ],
+   "li": [
+    45125,
+    "dic",
+    "numero mostrato sulla pagina pubblica LinkedIn ulma-packaging, 20/11/2026 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.alimarket.es/envase/noticia_amp/367726/ulma-packaging-supera-la-barrera-de-los-350-m-de-facturacion"
+   ]
+  },
+  "v1": {
+   "sub": "Oñati (Gipuzkoa) · ES",
+   "seg": [
+    "packaging",
+    "generalisti"
+   ],
+   "s": [
+    4,
+    0,
+    1,
+    0,
+    0,
+    3,
+    2,
+    3,
+    3,
+    5,
+    5,
+    5,
+    4
+   ],
+   "est": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10
+   ],
+   "tier": "g",
+   "dig": {},
+   "notes": [
+    "Divisione packaging del gruppo cooperativo basco ULMA: confezionatrici flow pack, termoformatrici, VFFS, più incassettamento, pallettizzazione e soluzioni di automazione complete.",
+    "È il primo costruttore spagnolo di macchine per il confezionamento alimentare: oltre 60.000 macchine installate, 8,5 M€ in innovazione nel 2022 e oltre 250 brevetti.",
+    "Concorrente indiretto: lavora su confezioni primarie alimentari (carne, ortofrutta, formaggi), non su sacchi di mangime; si sovrappone a Massini solo su fine linea e pallettizzazione."
+   ],
+   "src": [
+    {
+     "t": "Alimarket: Ulma Packaging supera i 350 M€",
+     "u": "https://www.alimarket.es/envase/noticia_amp/367726/ulma-packaging-supera-la-barrera-de-los-350-m-de-facturacion"
+    },
+    {
+     "t": "Memoria di sostenibilità ULMA Packaging 2022",
+     "u": "https://ulmapackaging.com/es/responsabilidad-social-empresarial/memoria-de-sostenibilidad/memoria_ulma_-ulmawecare_es_2022_v02"
+    },
+    {
+     "t": "Sito ULMA Packaging",
+     "u": "https://www.ulmapackaging.com/en"
+    },
+    {
+     "t": "Forbes: Grupo ULMA ventas 2025",
+     "u": "https://forbes.es/?p=954581"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "bpa",
+  "nome": "BPA (BluePrint Automation)",
+  "paese": "NL",
+  "sito": "https://www.blueprintautomation.com/",
+  "tipo": "fabbrica",
+  "f": {
+   "cty": [
+    60,
+    "dic",
+    "oltre 60 paesi (testata del sito; nel testo 'oltre 57')",
+    "https://www.blueprintautomation.com/"
+   ],
+   "net": [
+    4,
+    "dic",
+    "sedi a South Chesterfield e Longmont (USA), Woerden (NL), Hangzhou (CN)",
+    "https://www.blueprintautomation.com/"
+   ],
+   "prd": [
+    4,
+    "dic",
+    "Primary, Secondary, End-of-line, Retail Ready packaging",
+    "https://www.blueprintautomation.com/"
+   ],
+   "lng": [
+    8,
+    "dic",
+    "8 lingue sul sito",
+    "https://www.blueprintautomation.com/"
+   ]
+  },
+  "v1": {
+   "sub": "Woerden · NL",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    3,
+    0,
+    3,
+    0,
+    0,
+    4,
+    2,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3
+   ],
+   "est": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Gruppo olandese-americano di automazione del confezionamento: incartonatrici, case packer robotizzati con visione, wrap-around (ex Racupack) e sistemi di fine linea.",
+    "Tra i settori serviti dichiara il pet food; ha 3 stabilimenti produttivi tra USA ed Europa e 6 filiali commerciali.",
+    "Sovrapposizione con Massini limitata al fine linea (incassettamento e pallettizzazione), non fa insacco né impianti."
+   ],
+   "src": [
+    {
+     "t": "Sito BluePrint Automation",
+     "u": "https://www.blueprintautomation.com/"
+    },
+    {
+     "t": "BPA, contatti e sedi",
+     "u": "https://www.blueprintautomation.com/contact-us"
+    },
+    {
+     "t": "Packaging Strategies: BPA acquisisce Racupack",
+     "u": "https://www.packagingstrategies.com/articles/86367-bpa-group-acquires-racupack-bv"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "schrage",
+  "nome": "Schrage",
+  "paese": "DE",
+  "sito": "https://www.schrage.de/en/",
+  "tipo": "fabbrica",
+  "f": {
+   "prd": [
+    4,
+    "dic",
+    "linee Classic, Mobile, Custom ed Equipment",
+    "https://www.schrage.de/en/"
+   ],
+   "lng": [
+    9,
+    "dic",
+    "DE, EN, ES, PL, FR, RU, IT, NL, CS",
+    "https://www.schrage.de/en/"
+   ]
+  },
+  "v1": {
+   "sub": "Friedeburg · DE",
+   "seg": [
+    "trasporto"
+   ],
+   "s": [
+    2,
+    2,
+    1,
+    0,
+    5,
+    0,
+    3,
+    4,
+    3,
+    3,
+    2,
+    3,
+    2
+   ],
+   "est": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Azienda familiare della Frisia orientale specializzata in trasportatori a catena tubolare (Rohrkettenförderer), fondata nel 1987 da Remmer Schrage; unico stabilimento a Friedeburg.",
+    "La linea Classic standard è in oltre 4.000 impianti nel mondo (fino a 60 m di lunghezza, 40 m di altezza, 80 m³/h); offre anche impianti mobili, su misura e accessori per sfusi (svuota-sacchi, rotovalvole).",
+    "Concorrente diretto di Massini sul trasporto di sfusi: tra i settori serviti c'è 'Feed & Agriculture'. Non fa packaging né impianti completi."
+   ],
+   "src": [
+    {
+     "t": "Sito Schrage Conveying Systems",
+     "u": "https://www.schrage.de/en/"
+    },
+    {
+     "t": "Verfahrenstechnik 2023/09, profilo aziendale (PDF)",
+     "u": "https://www.schrage.de/fileadmin/user_upload/pdf/VTK_FB_Schrage_Firmenvorstellung_2023_09_012_WEB.pdf"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "cama",
+  "nome": "CAMA Group",
+  "paese": "IT",
+  "sito": "https://camagroup.com/",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    91.69,
+    "ver",
+    "CAMA 1 SpA, fatturato 2024 (91.685.705 €); 2023: 92,43 M€ · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://topaziende.quotidiano.net/lombardia/milano/fatturato-cama-1-spa"
+   ],
+   "gro": [
+    -0.8,
+    "ver",
+    "2024 su 2023 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://topaziende.quotidiano.net/lombardia/milano/fatturato-cama-1-spa"
+   ],
+   "prof": [
+    8.05,
+    "ver",
+    "utile netto 2024 (8.051.729 €) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://topaziende.quotidiano.net/lombardia/milano/fatturato-cama-1-spa"
+   ],
+   "emp": [
+    198,
+    "ver",
+    "addetti CAMA 1 SpA · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://topaziende.quotidiano.net/lombardia/milano/fatturato-cama-1-spa"
+   ],
+   "net": [
+    7,
+    "dic",
+    "sedi in Italia, Francia, Regno Unito, Cina, USA, Australia, Paesi Bassi",
+    "https://camagroup.com/"
+   ],
+   "prd": [
+    7,
+    "dic",
+    "famiglie nel menù macchine del sito",
+    "https://camagroup.com/"
+   ]
+  },
+  "v1": {
+   "sub": "Molteno (LC) · IT",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    4,
+    0,
+    2,
+    0,
+    0,
+    4,
+    2,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3
+   ],
+   "est": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Costruttore lombardo (dal 1981) di macchine per il confezionamento secondario: formatrici e chiuditrici di scatole, astucciatrici, wrap-around, incartonatrici e carico robotizzato.",
+    "Lavora soprattutto per food, dolciario e pet food in confezioni rigide; utile 2024 in crescita a 8,05 M€ con ricavi stabili sui 92 M€.",
+    "Concorrente indiretto: si sovrappone a Massini sul fine linea, non su insacco, trasporto sfusi o impianti mangimi.",
+    "Sui dati: I dati economici sono di CAMA 1 SpA (P.IVA 06097510157, sede legale a Milano, stabilimento a Molteno), la società operativa del gruppo. Il sito dichiara '2.500+ dipendenti di gruppo', cifra incoerente con i 198 addetti a bilancio: non usata."
+   ],
+   "src": [
+    {
+     "t": "Topaziende: fatturato CAMA 1 SpA 2019-2024",
+     "u": "https://topaziende.quotidiano.net/lombardia/milano/fatturato-cama-1-spa"
+    },
+    {
+     "t": "Sito CAMA Group",
+     "u": "https://camagroup.com/"
+    },
+    {
+     "t": "CAMA Group, filiali",
+     "u": "https://camagroup.com/Subsidiaries/"
+    }
+   ],
+   "it": true
+  }
+ },
+ {
+  "id": "mad",
+  "nome": "MAD Automation",
+  "paese": "IT",
+  "sito": "https://www.madautomation.it/",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    10.84,
+    "ver",
+    "fatturato 2024 (10.841.121 €); Atoka indica 13,7 M€ per il 2025, non verificato · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://topaziende.quotidiano.net/?p=73266"
+   ],
+   "gro": [
+    40.6,
+    "ver",
+    "2024 su 2023 (7,71 M€) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://topaziende.quotidiano.net/?p=73266"
+   ],
+   "prof": [
+    1.34,
+    "ver",
+    "utile netto 2024 (1.343.469 €) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://topaziende.quotidiano.net/?p=73266"
+   ],
+   "emp": [
+    59,
+    "ver",
+    "dipendenti (Topaziende; Atoka indica 58) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://topaziende.quotidiano.net/?p=73266"
+   ],
+   "net": [
+    2,
+    "dic",
+    "Sansepolcro e Mad Automation America (New Jersey)",
+    "https://www.madautomation.it/"
+   ],
+   "prd": [
+    6,
+    "dic",
+    "astucciatrici, incartonatrici, isole di pallettizzazione, navette LGV, software, accessori",
+    "https://www.madautomation.it/"
+   ],
+   "lng": [
+    2,
+    "dic",
+    "italiano e inglese",
+    "https://www.madautomation.it/"
+   ]
+  },
+  "v1": {
+   "sub": "Sansepolcro (AR) · IT",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    3,
+    0,
+    1,
+    0,
+    0,
+    4,
+    4,
+    4,
+    3,
+    2,
+    1,
+    2,
+    2
+   ],
+   "est": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "PMI toscana (oltre 15 anni di attività, 350+ progetti) che costruisce astucciatrici per capsule, incartonatrici, isole di pallettizzazione robotizzate o a portale e navette LGV.",
+    "Le sue stazioni di pallettizzazione gestiscono anche sacchi: qui si sovrappone a Massini sul fine linea, con taglia economica simile a quella di MF TECNO.",
+    "Non fa insaccatrici, trasporto sfusi né impianti mangimi; nel 2024 i ricavi sono cresciuti del 41%."
+   ],
+   "src": [
+    {
+     "t": "Topaziende: fatturato MAD Automation 2019-2024",
+     "u": "https://topaziende.quotidiano.net/?p=73266"
+    },
+    {
+     "t": "Sito MAD Automation",
+     "u": "https://www.madautomation.it/"
+    },
+    {
+     "t": "Fiera Milano Ipack-Ima: stazioni di pallettizzazione MAD",
+     "u": "https://expoplaza-ipackima.fieramilano.it/en/exhibitor/mad-automation-srl/products/10812-palletizing-stations"
+    }
+   ],
+   "it": true
+  }
+ },
+ {
+  "id": "mespack",
+  "nome": "Mespack",
+  "paese": "ES",
+  "sito": "https://www.mespack.com/",
+  "tipo": "fabbrica",
+  "f": {
+   "cty": [
+    90,
+    "dic",
+    "rete vendita e assistenza in oltre 90 paesi",
+    "https://www.mespack.com/"
+   ],
+   "net": [
+    9,
+    "dic",
+    "2 stabilimenti (Santa Perpètua e Des Plaines, Chicago) e 7 uffici commerciali (India, Cina, Malaysia, Argentina, Brasile, Colombia, Guatemala)",
+    "https://www.mespack.com/"
+   ],
+   "prd": [
+    4,
+    "dic",
+    "Flexible Packaging, Case Packing, Palletizing, Turnkey Solutions",
+    "https://www.mespack.com/"
+   ],
+   "lng": [
+    4,
+    "dic",
+    "inglese, spagnolo, francese, portoghese",
+    "https://www.mespack.com/"
+   ]
+  },
+  "v1": {
+   "sub": "Santa Perpètua de Mogoda (Barcelona) · ES",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    4,
+    0,
+    4,
+    0,
+    0,
+    4,
+    2,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+   ],
+   "est": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Costruttore barcellonese di confezionatrici per imballo flessibile (buste stand-up, sachet, stick pack, pods), incartonatrici, pallettizzatori e linee chiavi in mano; dal 2015 fa parte del gruppo americano Duravant.",
+    "Oltre 5.000 macchine vendute; tra i settori serviti c'è il pet food, ed è il terzo costruttore spagnolo di macchine per il confezionamento alimentare per fatturato (Alimarket 2025, dopo ULMA e Volpak).",
+    "Si sovrappone a Massini su pet food confezionato e fine linea, ma con buste preformate di piccolo formato anziché sacchi industriali.",
+    "Sui dati: Ricavi di Mespack SL non pubblici gratuitamente (Infonif li oscura). Alimarket la mette al 3° posto per fatturato tra i costruttori spagnoli di macchine per il confezionamento alimentare, dopo ULMA e Volpak: tier 's' come società, ma appartiene al gruppo americano Duravant."
+   ],
+   "src": [
+    {
+     "t": "Sito Mespack",
+     "u": "https://www.mespack.com/"
+    },
+    {
+     "t": "Mespack, chi siamo",
+     "u": "https://www.mespack.com/about-us/"
+    },
+    {
+     "t": "Alimarket: classifica maquinaria de envasado alimentario 2025",
+     "u": "https://www.alimarket.es/envase/informe_amp/411828/informe-2025-sobre-el-sector-de-maquinaria-de-envasado-alimentario"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "meurer",
+  "nome": "Meurer",
+  "paese": "DE",
+  "sito": "https://itwmeurer.com/en/",
+  "tipo": "fabbrica",
+  "f": {
+   "emp": [
+    550,
+    "dic",
+    "oltre 550 dipendenti (profilo aziendale aubi-plus) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://itwmeurer.com/en/"
+   ],
+   "net": [
+    2,
+    "dic",
+    "stabilimenti Fürstenau e Freren",
+    "https://itwmeurer.com/en/"
+   ],
+   "prd": [
+    4,
+    "dic",
+    "menù Soluzioni: cartone, carta, film, accumulo e trasporto",
+    "https://itwmeurer.com/en/"
+   ],
+   "lng": [
+    3,
+    "dic",
+    "DE, EN, FR",
+    "https://itwmeurer.com/en/"
+   ]
+  },
+  "v1": {
+   "sub": "Fürstenau · DE",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    3,
+    0,
+    1,
+    0,
+    0,
+    4,
+    2,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+   ],
+   "est": [
+    0,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "tier": "g",
+   "dig": {},
+   "notes": [
+    "Costruttore tedesco di macchine per imballaggio secondario e fine linea (cartone, carta, film, accumulo, trasporto e pallettizzazione), clienti soprattutto bevande, food, farmaceutico e cosmetico.",
+    "Dal 2013 fa parte di Illinois Tool Works (ITW Global Packaging Solutions): per questo è classificata come grande gruppo.",
+    "Si sovrappone a Massini solo nel fine linea (incartonamento, pallettizzazione); non fa insacco di sfusi né impianti mangimi.",
+    "Sui dati: Ricavi recenti non trovati: Meurer è controllata ITW e non pubblica dati propri; tier g per appartenenza al gruppo ITW (Meurer da sola ~70 M€ nel 2013 secondo stampa, non verificato su pagina letta)."
+   ],
+   "src": [
+    {
+     "t": "ITW Meurer - sito",
+     "u": "https://itwmeurer.com/en/"
+    },
+    {
+     "t": "aubi-plus profilo meurer",
+     "u": "https://www.aubi-plus.de/unternehmen/meurer-verpackungssysteme-gmbh-fuerstenau/"
+    },
+    {
+     "t": "CMS: vendita Meurer a ITW (2013)",
+     "u": "https://cms.law/en/deu/news-information/cms-hasche-sigle-advises-on-sale-of-meurer-group-to-itw"
+    },
+    {
+     "t": "Control Design: ITW acquisisce Meurer",
+     "u": "https://www.controldesign.com/industrynews/2013/itw-acquires-meurer-group"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "miele",
+  "nome": "Miele Packaging",
+  "paese": "IT",
+  "sito": "https://www.selematicgroup.com/",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    13.24,
+    "ver",
+    "fatturato 2024 (topaziende, dati di bilancio) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.selematicgroup.com/"
+   ],
+   "gro": [
+    13.6,
+    "dic",
+    "2024 su 2023 (13,24 vs 11,65 M€) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.selematicgroup.com/"
+   ],
+   "prof": [
+    1.81,
+    "dic",
+    "utile 2024 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.selematicgroup.com/"
+   ],
+   "emp": [
+    42,
+    "ver",
+    "addetti, anno non indicato (topaziende) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.selematicgroup.com/"
+   ],
+   "lng": [
+    4,
+    "dic",
+    "sito Selematic Group: IT, EN, FR, ES",
+    "https://www.selematicgroup.com/"
+   ]
+  },
+  "v1": {
+   "sub": "Foiano della Chiana (AR) · IT",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    2,
+    0,
+    1,
+    0,
+    0,
+    3,
+    3,
+    3,
+    3,
+    2,
+    1,
+    2,
+    2
+   ],
+   "est": [
+    0,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Miele S.p.A. (Foiano della Chiana) costruisce confezionatrici verticali VFFS e dosatori per food e chimica; dal settembre 2024 è nel Selematic Group (Eboli) che aggiunge incartonamento, fardellaggio e pallettizzazione.",
+    "Sovrapposizione con Massini limitata al confezionamento di sacchetti e al fine linea; non risultano insaccatrici a bocca aperta/valvola, big bag, mangimi o pet food.",
+    "Concorrente marginale, di taglia simile a MF Tecno."
+   ],
+   "src": [
+    {
+     "t": "Selematic Group - sito (ex mielepackaging.it)",
+     "u": "https://www.selematicgroup.com/"
+    },
+    {
+     "t": "Topaziende: fatturato Miele SpA 2019-2024",
+     "u": "https://topaziende.quotidiano.net/?p=73128"
+    },
+    {
+     "t": "PotatoPro: Miele Packaging SpA",
+     "u": "https://www.potatopro.com/es/companies/miele-packaging-spa"
+    }
+   ],
+   "it": true
+  }
+ },
+ {
+  "id": "mpe",
+  "nome": "Modern Process Equipment",
+  "paese": "US",
+  "sito": "https://www.mpechicago.com/s/about-modern-process-equipment-corporation/",
+  "tipo": "fabbrica",
+  "f": {},
+  "v1": {
+   "sub": "Chicago · US",
+   "seg": [
+    "trasporto",
+    "impianti"
+   ],
+   "s": [
+    3,
+    1,
+    2,
+    0,
+    4,
+    0,
+    2,
+    4,
+    3,
+    3,
+    2,
+    3,
+    3
+   ],
+   "est": [
+    0,
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Azienda familiare di Chicago fondata nel 1957: macinatori a rulli (nata nel caffè), trasportatori tubolari a catena Chain-Vey e integrazione di impianti chiavi in mano (stoccaggio, trasporto, miscelazione, macinazione).",
+    "Tra le applicazioni cita pet food, cereali e polveri sfuse: si sovrappone a Massini nel trasporto di prodotti sfusi a catena e nella macinazione.",
+    "Non fa packaging di fine linea né impianti mangimi completi.",
+    "Sui dati: Ricavi e dipendenti solo da aggregatori (ZoomInfo/LeadIQ, stime discordanti 14-18 M$, 50-200 addetti) non leggibili direttamente: omessi."
+   ],
+   "src": [
+    {
+     "t": "MPE - About",
+     "u": "https://www.mpechicago.com/s/about-modern-process-equipment-corporation/"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "newtecbag",
+  "nome": "Newtec Bag Palletizing",
+  "paese": "FR",
+  "sito": "https://www.newtecbag.com/",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    24.79,
+    "ver",
+    "fatturato 2024 (Xerfi, dati di bilancio) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.newtecbag.com/"
+   ],
+   "gro": [
+    19.7,
+    "dic",
+    "2024 su 2023 (24,79 vs 20,71 M€) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.newtecbag.com/"
+   ],
+   "prof": [
+    0.56,
+    "dic",
+    "risultato netto 2024 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.newtecbag.com/"
+   ],
+   "lng": [
+    3,
+    "dic",
+    "DE, EN, FR",
+    "https://www.newtecbag.com/"
+   ]
+  },
+  "v1": {
+   "sub": "Illzach · FR",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    4,
+    1,
+    3,
+    0,
+    0,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4
+   ],
+   "est": [
+    0,
+    1,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Costruttore alsaziano (dal 1972) di pallettizzatori per sacchi, insaccatrici FFS, VFFS, bocca aperta e valvola, avvolgitori e incappucciatrici: linee di fine linea complete.",
+    "Mangimi e pet food sono i primi settori citati sul sito: concorrente diretto di Massini/MF Tecno su insacco e pallettizzazione.",
+    "Controllata dal gruppo Haver & Boecker, che ne usa la rete commerciale mondiale."
+   ],
+   "src": [
+    {
+     "t": "Newtec BAG - sito",
+     "u": "https://www.newtecbag.com/"
+    },
+    {
+     "t": "Xerfi: Newtec Bag Palletizing",
+     "u": "https://www.xerfi.com/etudes-par-entreprise/newtec-bag-palletizing_947252391"
+    },
+    {
+     "t": "DryCargo: Newtec BAG nel gruppo Haver",
+     "u": "https://www.drycargomag.com/haver-palletizers-made-by-newtec-bag-palletizing"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "pfm",
+  "nome": "PFM",
+  "paese": "IT",
+  "sito": "https://www.pfm.it/en/",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    95.77,
+    "ver",
+    "fatturato 2025 P.F.M. SpA (aziende.it, dati di bilancio)",
+    "https://www.aziende.it/p-f-m-s-p-a"
+   ],
+   "gro": [
+    4.4,
+    "dic",
+    "2025 su 2024 (95,77 vs 91,76 M€)",
+    "https://www.aziende.it/p-f-m-s-p-a"
+   ],
+   "prof": [
+    14.48,
+    "dic",
+    "utile 2025",
+    "https://www.aziende.it/p-f-m-s-p-a"
+   ],
+   "emp": [
+    275,
+    "dic",
+    "dipendenti 2025",
+    "https://www.aziende.it/p-f-m-s-p-a"
+   ],
+   "prd": [
+    9,
+    "dic",
+    "famiglie nel menù: doypack, fondo quadro, VFFS, multiteste, linee verticali, flowpack, linee automatiche, bakery, saldatura",
+    "https://www.pfm.it/en/"
+   ],
+   "lng": [
+    2,
+    "dic",
+    "EN, IT",
+    "https://www.pfm.it/en/"
+   ]
+  },
+  "v1": {
+   "sub": "Torrebelvicino (VI) · IT",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    3,
+    0,
+    3,
+    0,
+    0,
+    4,
+    2,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4
+   ],
+   "est": [
+    0,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Gruppo vicentino di confezionatrici verticali e orizzontali (VFFS, doypack, flowpack), pesatrici multiteste (MBP) e macchine per bakery (Gasparin).",
+    "Il pet food è tra i 18+ settori serviti: si sovrappone a Massini nel confezionamento di pet food e prodotti granulari in sacchetti e buste, non nell'insacco industriale né negli impianti.",
+    "Sui dati: Dati riferiti alla sola P.F.M. SpA, non al gruppo consolidato (MBP, Gasparin, filiali estere)."
+   ],
+   "src": [
+    {
+     "t": "PFM - sito",
+     "u": "https://www.pfm.it/en/"
+    },
+    {
+     "t": "aziende.it: P.F.M. SpA",
+     "u": "https://www.aziende.it/p-f-m-s-p-a"
+    }
+   ],
+   "it": true
+  }
+ },
+ {
+  "id": "ricciarelli",
+  "nome": "Ricciarelli",
+  "paese": "IT",
+  "sito": "https://www.ricciarellispa.it/en/",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    42.5,
+    "dic",
+    "ricavi 2025 (Atoka)",
+    "https://atoka.io/public/it/azienda/ricciarelli-spa/562c6c6a8b30"
+   ],
+   "gro": [
+    23.1,
+    "dic",
+    "2025 su 2024 (Atoka)",
+    "https://atoka.io/public/it/azienda/ricciarelli-spa/562c6c6a8b30"
+   ],
+   "prof": [
+    3.91,
+    "ver",
+    "utile 2024 (topaziende)",
+    "https://atoka.io/public/it/azienda/ricciarelli-spa/562c6c6a8b30"
+   ],
+   "emp": [
+    114,
+    "dic",
+    "dipendenti, anno non indicato (Atoka)",
+    "https://atoka.io/public/it/azienda/ricciarelli-spa/562c6c6a8b30"
+   ],
+   "cty": [
+    70,
+    "dic",
+    "clienti in oltre 70 paesi (La Nazione 2023)",
+    "https://www.ricciarellispa.it/en/"
+   ],
+   "prd": [
+    6,
+    "dic",
+    "menù prodotti: pasta, snack e dolciario, granulari, fresco e surgelato, pet food, non food",
+    "https://www.ricciarellispa.it/en/"
+   ],
+   "lng": [
+    5,
+    "dic",
+    "EN, IT, ES, FR, RU",
+    "https://www.ricciarellispa.it/en/"
+   ]
+  },
+  "v1": {
+   "sub": "Pistoia (PT) · IT",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    4,
+    0,
+    2,
+    0,
+    0,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3
+   ],
+   "est": [
+    0,
+    2,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Storica azienda di Pistoia (1843) che progetta e installa linee di confezionamento complete, soprattutto per pastifici: pesatrici, confezionatrici verticali e orizzontali, astucciatrici, incartonatrici e pallettizzazione.",
+    "Oltre 6.000 linee installate in più di 70 paesi; tra i settori c'è il pet food: si sovrappone a Massini nel confezionamento in sacchetti e nel fine linea, non nell'insacco pesante né negli impianti."
+   ],
+   "src": [
+    {
+     "t": "Ricciarelli - sito",
+     "u": "https://www.ricciarellispa.it/en/"
+    },
+    {
+     "t": "Topaziende: fatturato Ricciarelli 2019-2024",
+     "u": "https://topaziende.quotidiano.net/toscana/pistoia/fatturato-ricciarelli-spa"
+    },
+    {
+     "t": "Atoka: Ricciarelli SpA",
+     "u": "https://atoka.io/public/it/azienda/ricciarelli-spa/562c6c6a8b30"
+    },
+    {
+     "t": "La Nazione: 180 anni di Ricciarelli",
+     "u": "https://www.lanazione.it/pistoia/cronaca/ricciarelli-un-simbolo-storia-imprenditoriale-lunga-quasi-due-secoli-ancora-nuove-sfide-d7e0653a"
+    },
+    {
+     "t": "ICE: scheda Ricciarelli",
+     "u": "https://www.ice.it/en/my-home/find-your-italian-partner/company-details/1088/Ricciarelli-SpA"
+    }
+   ],
+   "it": true
+  }
+ },
+ {
+  "id": "rovema",
+  "nome": "Rovema",
+  "paese": "DE",
+  "sito": "https://www.rovema.com/en/",
+  "tipo": "fabbrica",
+  "f": {
+   "emp": [
+    789,
+    "dic",
+    "stima Revelio Labs 2026 (pagina incoerente, altrove 709) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.rovema.com/en/"
+   ],
+   "lng": [
+    4,
+    "dic",
+    "DE, EN, ES, FR",
+    "https://www.rovema.com/en/"
+   ]
+  },
+  "v1": {
+   "sub": "Fernwald · DE",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    4,
+    0,
+    2,
+    0,
+    0,
+    4,
+    2,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4
+   ],
+   "est": [
+    0,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Costruttore tedesco di dosatori, confezionatrici verticali form-fill-seal, astucciatrici, macchine di fine linea e linee automatiche complete, con servizio remoto e retrofit.",
+    "Applicazioni citate: zucchero, pasta, farine e fiocchi; si sovrappone a Massini nel confezionamento in sacchetti di prodotti granulari e polveri e nel fine linea, non nell'insacco industriale pesante né negli impianti.",
+    "Sui dati: Ricavi recenti non trovati (bilanci su Bundesanzeiger/North Data non accessibili). Con quasi 800 addetti potrebbe superare i 150 M€: tier s provvisorio. Proprietà Haniel dal 2017 secondo Mergr (non verificato)."
+   ],
+   "src": [
+    {
+     "t": "Rovema - sito",
+     "u": "https://www.rovema.com/en/"
+    },
+    {
+     "t": "Revelio Labs: dipendenti Rovema",
+     "u": "https://www.reveliolabs.com/companies/rovema/employees"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "schubert",
+  "nome": "Schubert",
+  "paese": "DE",
+  "sito": "https://schubert.group/en/magazin/growth,-innovations-and-major-investements",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    320,
+    "dic",
+    "Gesamtleistung 2023 di Gerhard Schubert GmbH; gruppo stimato 400 M€",
+    "https://packaginginsights.com/news/gerhard-schubert-reports-business-growth-despite-challenging-market-conditions.html"
+   ],
+   "gro": [
+    9,
+    "dic",
+    "crescita 2023 oltre il 9%, tredicesimo anno di crescita consecutivo",
+    "https://packaginginsights.com/news/gerhard-schubert-reports-business-growth-despite-challenging-market-conditions.html"
+   ],
+   "emp": [
+    1700,
+    "dic",
+    "gruppo, giugno 2024 (circa 1.200 a Crailsheim); IHK cita circa 1.900 in un articolo successivo",
+    "https://packaginginsights.com/news/gerhard-schubert-reports-business-growth-despite-challenging-market-conditions.html"
+   ],
+   "net": [
+    7,
+    "dic",
+    "società del gruppo elencate nel sito (DE, USA, UK) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://schubert.group/en/magazin/growth,-innovations-and-major-investements"
+   ]
+  },
+  "v1": {
+   "sub": "Crailsheim · DE",
+   "seg": [
+    "packaging",
+    "generalisti"
+   ],
+   "s": [
+    4,
+    0,
+    1,
+    0,
+    0,
+    4,
+    1,
+    5,
+    2,
+    5,
+    5,
+    5,
+    5
+   ],
+   "est": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12
+   ],
+   "tier": "g",
+   "dig": {},
+   "notes": [
+    "Costruttore tedesco di macchine robotizzate per il confezionamento primario e secondario (pick & place, astucciatrici, incartonatrici TLM), export all'83%.",
+    "Il pet food vale il 17% delle macchine vendute: si incrocia con Massini sui clienti pet food, ma sul confezionamento in astucci, buste e cartoni, non su insacco, pallettizzazione o trasporto sfusi.",
+    "Concorrente indiretto di fascia alta: marchio forte, 9% della produzione in R&D, nessuna offerta di impianti mangimi o estrusione."
+   ],
+   "src": [
+    {
+     "t": "Schubert: growth, innovations and major investments",
+     "u": "https://schubert.group/en/magazin/growth,-innovations-and-major-investements"
+    },
+    {
+     "t": "Packaging Insights, 25/06/2024",
+     "u": "https://packaginginsights.com/news/gerhard-schubert-reports-business-growth-despite-challenging-market-conditions.html"
+    },
+    {
+     "t": "IHK Heilbronn-Franken: 60 Jahre Schubert",
+     "u": "https://www.ihk.de/heilbronn-franken/produktmarken/wnews/firmen-und-leute/firmen-und-leute-2024-juli/fl-2026-07-14-60-jahre-schubert-7116360"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "theegarten",
+  "nome": "Theegarten-Pactec",
+  "paese": "DE",
+  "sito": "https://www.theegarten-pactec.de/en/",
+  "tipo": "fabbrica",
+  "f": {
+   "emp": [
+    400,
+    "dic",
+    "dato 2018 (Wikipedia); stampa di settore 2014: circa 350 · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.theegarten-pactec.de/en/"
+   ],
+   "lng": [
+    2,
+    "dic",
+    "sito in inglese e tedesco",
+    "https://www.theegarten-pactec.de/en/"
+   ]
+  },
+  "v1": {
+   "sub": "Dresda · DE",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    4,
+    2,
+    4,
+    3,
+    4,
+    4
+   ],
+   "est": [
+    0,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Costruttore di Dresda (dal 1934) di incartatrici e linee di confezionamento per caramelle, cioccolatini, dadi da brodo e pastiglie lavastoviglie, prodotte solo in Germania.",
+    "Sovrapposizione con Massini quasi nulla: confeziona singoli pezzi piccoli ad alta velocità, non prodotti sfusi in sacchi, e non lavora nei mangimi o nel pet food.",
+    "Va tenuto come riferimento di confezionamento, non come concorrente diretto."
+   ],
+   "src": [
+    {
+     "t": "Theegarten-Pactec, sito",
+     "u": "https://www.theegarten-pactec.de/en/"
+    },
+    {
+     "t": "Wikipedia: Theegarten-Pactec",
+     "u": "https://en.wikipedia.org/wiki/Theegarten-Pactec"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "somic",
+  "nome": "SOMIC",
+  "paese": "DE",
+  "sito": "https://www.somic-packaging.com/en/company/somic-amerang/",
+  "tipo": "fabbrica",
+  "f": {
+   "emp": [
+    600,
+    "dic",
+    "oltre 600 dipendenti nel mondo, dal sito aziendale · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.somic-packaging.com/en/company/somic-amerang/"
+   ],
+   "net": [
+    4,
+    "dic",
+    "Amerang (sede), Haag i. OB., Minnesota (USA), Bangkok (TH)",
+    "https://www.somic-packaging.com/en/company/somic-amerang/"
+   ]
+  },
+  "v1": {
+   "sub": "Amerang · DE",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    3,
+    0,
+    1,
+    0,
+    0,
+    4,
+    2,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+   ],
+   "est": [
+    0,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Costruttore bavarese di incartonatrici e macchine per l'imballaggio secondario (vassoi, wraparound, scatole RSC, tray/cover) per alimentare, pet food, non-food e cosmetica.",
+    "Si sovrappone a Massini nel fine linea per il pet food, quando il prodotto in buste va in cartoni o vassoi, ma non fa insacco di sfusi, big bag o impianti.",
+    "Presenza in USA e Thailandia, forte su modularità e robotica (CoboLoad)."
+   ],
+   "src": [
+    {
+     "t": "SOMIC Amerang, sito",
+     "u": "https://www.somic-packaging.com/en/company/somic-amerang/"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "tecnopack",
+  "nome": "Tecno Pack",
+  "paese": "IT",
+  "sito": "https://www.tecnopackspa.it",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    71.1,
+    "ver",
+    "ricavi ultimo bilancio (2025) secondo Atoka/Cerved",
+    "https://atoka.io/public/it/azienda/tecno-pack-spa/bd24aa107b7d"
+   ],
+   "gro": [
+    7.6,
+    "dic",
+    "trend ricavi secondo Atoka",
+    "https://atoka.io/public/it/azienda/tecno-pack-spa/bd24aa107b7d"
+   ],
+   "emp": [
+    187,
+    "dic",
+    "Atoka",
+    "https://atoka.io/public/it/azienda/tecno-pack-spa/bd24aa107b7d"
+   ],
+   "prd": [
+    5,
+    "dic",
+    "orizzontali, verticali, formatrici cartoni, linee, soluzioni inox",
+    "https://www.tecnopackspa.it"
+   ],
+   "lng": [
+    4,
+    "dic",
+    "IT, EN, FR, ES",
+    "https://www.tecnopackspa.it"
+   ]
+  },
+  "v1": {
+   "sub": "Schio (VI) · IT",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    3,
+    0,
+    1,
+    0,
+    0,
+    3,
+    3,
+    4,
+    3,
+    3,
+    2,
+    3,
+    3
+   ],
+   "est": [
+    0,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Costruttore di Schio di confezionatrici orizzontali flow-pack e verticali VFFS, formatrici di cartoni e linee complete per alimentare e non-food; controllata da Dualci S.p.A.",
+    "Si incrocia con Massini sulle confezionatrici verticali e sulle linee di fine linea, ma per piccoli formati (buste), non per sacchi industriali, big bag o impianti di mangimi.",
+    "Taglia (circa 71 M€) superiore a quella di Massini, presenza soprattutto nel food confezionato."
+   ],
+   "src": [
+    {
+     "t": "Tecno Pack, sito",
+     "u": "https://www.tecnopackspa.it"
+    },
+    {
+     "t": "Atoka: Tecno Pack Spa",
+     "u": "https://atoka.io/public/it/azienda/tecno-pack-spa/bd24aa107b7d"
+    }
+   ],
+   "it": true
+  }
+ },
+ {
+  "id": "tiberpack",
+  "nome": "Tiber Pack",
+  "paese": "IT",
+  "sito": "https://topaziende.quotidiano.net/?p=73076",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    23.4,
+    "ver",
+    "ricavi ultimo bilancio (2025) secondo Atoka/Cerved",
+    "https://atoka.io/public/it/azienda/tiber-pack-spa/ecab7b30ba61"
+   ],
+   "gro": [
+    33.1,
+    "dic",
+    "Atoka; coerente con 17,6 M€ nel 2024",
+    "https://atoka.io/public/it/azienda/tiber-pack-spa/ecab7b30ba61"
+   ],
+   "prof": [
+    0.56,
+    "ver",
+    "utile 2024 (topaziende)",
+    "https://atoka.io/public/it/azienda/tiber-pack-spa/ecab7b30ba61"
+   ],
+   "emp": [
+    120,
+    "ver",
+    "Atoka; topaziende indica 114",
+    "https://atoka.io/public/it/azienda/tiber-pack-spa/ecab7b30ba61"
+   ]
+  },
+  "v1": {
+   "sub": "Sansepolcro (AR) · IT",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    3,
+    0,
+    1,
+    0,
+    0,
+    4,
+    3,
+    4,
+    3,
+    2,
+    2,
+    3,
+    3
+   ],
+   "est": [
+    0,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Costruttore di Sansepolcro (Alta Valle del Tevere, dal 1968) di linee di fine linea: incartonatrici top-loading e wraparound, multiwrap, e la incartonatrice senza colla brevettata Nicetuck.",
+    "Lavora per alimentare, tissue e pet: si sovrappone a Massini nel fine linea per il pet food confezionato, non nell'insacco di sfusi né negli impianti.",
+    "Concorrente di taglia simile e geograficamente vicino ad Assisi, in forte crescita nel 2025.",
+    "Sui dati: sito tiberpack.com con certificato non valido, menu prodotti e lingue non letti."
+   ],
+   "src": [
+    {
+     "t": "TopAziende: fatturato Tiber Pack 2019-2024",
+     "u": "https://topaziende.quotidiano.net/?p=73076"
+    },
+    {
+     "t": "Atoka: Tiber Pack Spa",
+     "u": "https://atoka.io/public/it/azienda/tiber-pack-spa/ecab7b30ba61"
+    },
+    {
+     "t": "Packmedia: Nicetuck",
+     "u": "https://packmedia.net/node/11431"
+    }
+   ],
+   "it": true
+  }
+ },
+ {
+  "id": "tmg",
+  "nome": "TMG Impianti",
+  "paese": "IT",
+  "sito": "https://www.tmgimpianti.com",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    46.5,
+    "ver",
+    "ricavi ultimo bilancio (2025) secondo Atoka/Cerved",
+    "https://atoka.io/public/it/azienda/tmg-impianti-spa/9c403d039e78"
+   ],
+   "gro": [
+    43.8,
+    "dic",
+    "Atoka",
+    "https://atoka.io/public/it/azienda/tmg-impianti-spa/9c403d039e78"
+   ],
+   "emp": [
+    142,
+    "dic",
+    "Atoka",
+    "https://atoka.io/public/it/azienda/tmg-impianti-spa/9c403d039e78"
+   ],
+   "net": [
+    3,
+    "dic",
+    "Italia (sede), Atlanta (USA), Blumenau (BR)",
+    "https://www.tmgimpianti.com"
+   ],
+   "prd": [
+    7,
+    "dic",
+    "depallettizzatori, pallettizzatori, monoblocchi, incartonatrici, formatrici, chiudicartoni, divisione sacchi",
+    "https://www.tmgimpianti.com"
+   ],
+   "lng": [
+    6,
+    "dic",
+    "IT, EN, PT-BR, ES, FR, DE",
+    "https://www.tmgimpianti.com"
+   ]
+  },
+  "v1": {
+   "sub": "San Martino di Lupari (PD) · IT",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    4,
+    1,
+    1,
+    0,
+    0,
+    4,
+    3,
+    4,
+    3,
+    3,
+    2,
+    3,
+    3
+   ],
+   "est": [
+    0,
+    1,
+    2,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Costruttore padovano (circa 45 anni di attività) di pallettizzatori a strati e robotizzati, depallettizzatori, incartonatrici e monoblocchi, con una divisione dedicata alla pallettizzazione dei sacchi.",
+    "La divisione sacchi serve farine, riso e cereali, pellet, zucchero, polimeri e substrati, e il sito cita anche il pet care: è il concorrente più diretto di Massini sui pallettizzatori di fine linea.",
+    "Non costruisce insaccatrici né impianti di mangimi; filiali in USA e Brasile."
+   ],
+   "src": [
+    {
+     "t": "TMG Impianti, sito",
+     "u": "https://www.tmgimpianti.com"
+    },
+    {
+     "t": "Atoka: TMG Impianti Spa",
+     "u": "https://atoka.io/public/it/azienda/tmg-impianti-spa/9c403d039e78"
+    }
+   ],
+   "it": true
+  }
+ },
+ {
+  "id": "zhengchang",
+  "nome": "Zhengchang (ZCME)",
+  "paese": "CN",
+  "sito": "https://en.zcme.com/",
+  "tipo": "fabbrica",
+  "f": {
+   "emp": [
+    3000,
+    "dic",
+    "Sito en.zhengchang.com/about.html: 'più di 3000 dipendenti' (gruppo; una pagina più vecchia indicava 1500) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://en.zcme.com/"
+   ],
+   "net": [
+    30,
+    "dic",
+    "en.zhengchang.com/about.html: più di 30 filiali e più di 80 sedi di servizio",
+    "https://en.zhengchang.com/about.html"
+   ],
+   "cty": [
+    120,
+    "dic",
+    "en.zcme.com home: attività in più di 120 paesi (en.zhengchang.com dice 80+ per i punti di servizio)",
+    "https://en.zhengchang.com/about.html"
+   ],
+   "prd": [
+    4,
+    "dic",
+    "en.zcme.com home: 4 famiglie nel menù prodotti (pellettatrice, mulino a martelli, estrusore, essiccatore)",
+    "https://en.zhengchang.com/about.html"
+   ],
+   "lng": [
+    4,
+    "dic",
+    "en.zhengchang.com: sito in cinese, inglese, russo, spagnolo",
+    "https://en.zhengchang.com/about.html"
+   ],
+   "tk": [
+    1,
+    "dic",
+    "en.zcme.com e en.zhengchang.com: dichiara progetti completi e chiavi in mano (mangimi, stoccaggio, pet food)",
+    "https://en.zhengchang.com/about.html"
+   ],
+   "rnd": [
+    8,
+    "dic",
+    "en.zhengchang.com/strength.html: circa 8% delle vendite annue in R&S · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://en.zcme.com/"
+   ],
+   "pat": [
+    509,
+    "dic",
+    "en.zhengchang.com/strength.html: 509 brevetti (modelli di utilità e design); la stessa pagina cita oltre 800 al 2020",
+    "https://en.zhengchang.com/about.html"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "en.zcme.com/news.html: news aggiornate a novembre 2026",
+    "https://en.zhengchang.com/about.html"
+   ]
+  },
+  "v1": {
+   "sub": "Liyang (Jiangsu) · CN",
+   "seg": [
+    "impianti"
+   ],
+   "s": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    2,
+    5,
+    3,
+    3,
+    4,
+    2,
+    4,
+    3
+   ],
+   "est": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "tier": "g",
+   "dig": {},
+   "notes": [
+    "Gruppo di Liyang (Jiangsu), fondato nel 1918. Costruisce pellettatrici, mulini a martelli, estrusori, essiccatori, mixer e impianti mangimi completi, più silos e trasporto cereali.",
+    "Si sovrappone a MIAL su impianti mangimi, pet food (linea dedicata, presente a Pet Fair South East Asia 2026) e trasporto sfusi (trasportatori a catena, stoccaggio). Sul fine linea ha solo ensacco a tramoggia e bilance di confezionamento, nessuna palletizzazione visibile: poca sovrapposizione con MF TECNO.",
+    "Leva: ricerca forte sulla pellettatura (dichiara la più grande pellettatrice d'Asia, 75 t/h), tecnologia estrusione, presenza globale con filiale in Brasile e prezzi cinesi. Ricavi non pubblicati: nessun dato in M€."
+   ],
+   "src": [
+    {
+     "t": "ZCME - home",
+     "u": "https://en.zcme.com/"
+    },
+    {
+     "t": "ZCME - Global service",
+     "u": "https://en.zcme.com/global.html"
+    },
+    {
+     "t": "Zhengchang Group - Company profile",
+     "u": "https://en.zhengchang.com/about.html"
+    },
+    {
+     "t": "Zhengchang Group - R&D strength",
+     "u": "https://en.zhengchang.com/strength.html"
+    },
+    {
+     "t": "Zhengchang Group - home",
+     "u": "https://en.zhengchang.com/"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "boshi",
+  "nome": "Harbin Boshi",
+  "paese": "CN",
+  "sito": "http://en.boshi.cn/",
+  "tipo": "fabbrica",
+  "f": {
+   "rev": [
+    348.3,
+    "dic",
+    "Bilancio annuale 2025 (società quotata 002698): CNY 2.828 mld (StockAnalysis: 2,83 mld, -1,21% sul 2024). Convertito a 8,1185 CNY per 1 EUR (media annua 2025 BCE). Letto da aggregatori di dati di borsa, non dal bilancio originale.",
+    "https://pdf.dfcfw.com/pdf/H2_AN202404261631397042_1.pdf"
+   ],
+   "gro": [
+    -1.21,
+    "dic",
+    "Ricavi 2025 su 2024 (da CNY 2,86 mld a 2,83 mld), StockAnalysis, dati di bilancio.",
+    "https://pdf.dfcfw.com/pdf/H2_AN202404261631397042_1.pdf"
+   ],
+   "emp": [
+    4919,
+    "dic",
+    "Dipendenti riportati da StockAnalysis e Tracenable; anno di riferimento non indicato.",
+    "https://pdf.dfcfw.com/pdf/H2_AN202404261631397042_1.pdf"
+   ],
+   "prd": [
+    9,
+    "dic",
+    "Nove famiglie nel menu Products del sito en.boshi.cn (robot industriali, robot fusione, pesatura, insacco, pallettizzazione, trasporto e controllo, logistica, post-trattamento gomma, risparmio energetico/ambiente).",
+    "http://en.boshi.cn/"
+   ],
+   "lng": [
+    2,
+    "dic",
+    "Il sito offre CN ed EN.",
+    "http://en.boshi.cn/"
+   ],
+   "tk": [
+    1,
+    "dic",
+    "Il sito parla di soluzioni complessive per fabbriche intelligenti e di sistemi completi di post-trattamento.",
+    "http://en.boshi.cn/"
+   ],
+   "nws": [
+    0,
+    "dic",
+    "Nessuna voce News nel menu del sito inglese (visto a novembre 2026).",
+    "http://en.boshi.cn/"
+   ],
+   "rnd": [
+    5.2,
+    "dic",
+    "Primo semestre 2025: spese R&S CNY 70,19 mln su ricavi CNY 1.361,9 mln (calcolo nostro dalla relazione semestrale). Non e il dato annuale.",
+    "https://pdf.dfcfw.com/pdf/H2_AN202404261631397042_1.pdf"
+   ],
+   "pat": [
+    26,
+    "dic",
+    "Brevetti ottenuti nel solo primo semestre 2025 (13 invenzione, 13 modello di utilita), relazione semestrale 2025.",
+    "http://en.boshi.cn/"
+   ]
+  },
+  "v1": {
+   "sub": "Harbin · CN",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    3,
+    2,
+    1,
+    0,
+    4,
+    5,
+    4,
+    4,
+    3,
+    2,
+    2,
+    4,
+    3
+   ],
+   "est": [
+    0,
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "tier": "g",
+   "dig": {},
+   "notes": [
+    "Quotata a Shenzhen (002698), fondata nel 1997. Costruisce sistemi di pesatura, insacco, pallettizzazione, trasporto e carico di materiali sfusi, oltre a robot e post-trattamento della gomma. Serve soprattutto chimica e gomma, ma il sito elenca anche mangimi e alimentare.",
+    "Si sovrappone a MF TECNO su insacco e pallettizzazione di fine linea, e a MIAL sul trasporto di sfusi e sul settore mangimi. Non risulta attiva su estrusione o impianti pet food.",
+    "Leva: grande scala e filiera interna (circa 4.900 dipendenti, 6 centri vendita e 23 filiali di servizio, tutti in Cina), prezzo basso. Debole fuori Cina: nel primo semestre 2025 l'estero e l'1,35% dei ricavi."
+   ],
+   "src": [
+    {
+     "t": "Harbin Boshi - sito ufficiale inglese",
+     "u": "http://en.boshi.cn/"
+    },
+    {
+     "t": "Boshi - Introduzione (sito ufficiale)",
+     "u": "http://en.boshi.cn/intro/3.html"
+    },
+    {
+     "t": "Boshi - Rete di assistenza (sito ufficiale)",
+     "u": "http://en.boshi.cn/blank1101.html"
+    },
+    {
+     "t": "StockAnalysis - Harbin Boshi (002698)",
+     "u": "https://stockanalysis.com/quote/she/002698/"
+    },
+    {
+     "t": "Tracenable - ricavi per anno fiscale",
+     "u": "https://tracenable.com/company/harbin-boshi-automation/revenues"
+    },
+    {
+     "t": "Relazione semestrale 2025 Boshi (PDF)",
+     "u": "http://xinpi.zqrb.cn/pdf/SZ/002698/2025/0828/309656b8384da314cc3e24818f2cf6ee.pdf"
+    },
+    {
+     "t": "Relazione annuale 2023 Boshi, sintesi (PDF)",
+     "u": "https://pdf.dfcfw.com/pdf/H2_AN202404261631397042_1.pdf"
+    },
+    {
+     "t": "BCE - cambio CNY annuale 2025",
+     "u": "https://data.ecb.europa.eu/data/concepts/chinese-yuan-renminbi?tags_array%5B0%5D=Chinese%20yuan%20renminbi"
+    }
+   ],
+   "it": false
+  }
+ },
+ {
+  "id": "huida",
+  "nome": "Hefei Huida",
+  "paese": "CN",
+  "sito": "https://www.huidapacking.com/",
+  "tipo": "fabbrica",
+  "f": {
+   "emp": [
+    66,
+    "dic",
+    "Made-in-China, scheda Huida, dichiarato (il sito ufficiale parla di 42+ addetti di fabbrica) · link preso dall'elenco fonti della scheda v1, da ricontrollare",
+    "https://www.huidapacking.com/"
+   ],
+   "net": [
+    0,
+    "dic",
+    "Made-in-China: 'Overseas Agent/Branch: No'",
+    "https://www.huidapacking.com/"
+   ],
+   "cty": [
+    80,
+    "dic",
+    "Made-in-China: esporta in oltre 80 paesi (la home del sito dice 60+)",
+    "https://www.huidapacking.com/"
+   ],
+   "prd": [
+    11,
+    "dic",
+    "Voci famiglia prodotto nel menu di huidapacking.com, lette sul sito",
+    "https://www.huidapacking.com/"
+   ],
+   "tk": [
+    1,
+    "dic",
+    "Il sito propone linee complete insacco + pallettizzazione (FFS e bocca aperta); non impianti completi di processo",
+    "https://www.huidapacking.com/"
+   ],
+   "nws": [
+    1,
+    "dic",
+    "Il sito ha la sezione News (16 pagine)",
+    "https://www.huidapacking.com/"
+   ],
+   "bph": [
+    1800,
+    "dic",
+    "Fino a 1800 sacchi/ora, linea FFS 25-50 kg, titolo prodotto sul sito",
+    "https://www.huidapacking.com/"
+   ]
+  },
+  "v1": {
+   "sub": "Hefei · CN",
+   "seg": [
+    "packaging"
+   ],
+   "s": [
+    2,
+    1,
+    1,
+    0,
+    0,
+    4,
+    5,
+    4,
+    4,
+    3,
+    2,
+    2,
+    3
+   ],
+   "est": [
+    0,
+    1,
+    2,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "tier": "s",
+   "dig": {},
+   "notes": [
+    "Costruttore di Hefei (Anhui) di insaccatrici: FFS tubolari, bocca aperta per sacchi 25-50 kg, sottovuoto, rotative, confezionatrici secondarie e linee di pallettizzazione. Applicazioni dichiarate: fertilizzanti, mangimi, cereali, zucchero, sale, farine, pet food, lettiera.",
+    "Si sovrappone a MF TECNO su insacco e pallettizzatori di fine linea (FFS e bocca aperta 25-50 kg). Citato un caso di insacco mangime in pellet 45 kg per il Kazakistan a 12 sacchi/min. Non fa impianti di processo mangimi o pet food ne trasporto sfusi, quindi MIAL non e toccata direttamente.",
+    "Leva: prezzo. Il sito dichiara un investimento ridotto del 50% rispetto ai marchi europei (dato dichiarato). Piccola struttura, forte su personalizzazione OEM/ODM, consegna dichiarata di circa un mese, pagamenti aperti anche verso Russia e Asia centrale. Dati aziendali incoerenti tra sito (dal 1990, 60+ paesi) e Made-in-China (2022, 80 paesi): da verificare."
+   ],
+   "src": [
+    {
+     "t": "Huida Packing - sito ufficiale (home)",
+     "u": "https://www.huidapacking.com/"
+    },
+    {
+     "t": "Huida Packing - Chi siamo / storia",
+     "u": "https://www.huidapacking.com/aboutus.html"
+    },
+    {
+     "t": "Huida Packing - News",
+     "u": "https://www.huidapacking.com/news.html"
+    },
+    {
+     "t": "Made-in-China - Hefei Huida Packing Machine, profilo",
+     "u": "https://www.madeinchina.com/supplier/huidapackaging/introduce/"
+    }
+   ],
+   "it": false
+  }
+ }
+]

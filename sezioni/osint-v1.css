@@ -1,0 +1,12 @@
+/* OSINT ed export della v1 (sezioni/osint-v1.js) */
+.osk{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0;font-size:12px;color:var(--mut)}.osk b{font:700 20px var(--mono);margin-right:6px;color:var(--tx)}
+.ost td{white-space:normal;text-align:left;vertical-align:top}.ost th{text-align:left}.ost td:nth-child(2){min-width:220px}
+.osc{display:inline-block;border:1px solid var(--c);color:var(--c);border-radius:999px;padding:1px 8px;font-size:11px;white-space:nowrap;margin:0 4px 4px 0}
+.osch{margin-top:6px}.osd{border-bottom:1px solid var(--ln);padding:8px 0}.osd summary{cursor:pointer}
+.osdl{display:grid;gap:4px;margin:8px 0 4px;font-size:12px;word-break:break-all}.osdl a{color:var(--tx);text-decoration:none}
+.osab{border-style:dashed;display:flex;flex-direction:column;gap:6px}.osab2{color:var(--me)}
+.cxl{display:grid;gap:2px}.cxr{display:grid;grid-template-columns:minmax(80px,1fr) 90px 80px 48px;gap:8px;align-items:center;font-size:12.5px;padding:3px 4px;border-radius:6px}
+.cxr.me{background:color-mix(in srgb,var(--me) 14%,var(--p2))}.cxr svg{width:90px;height:20px}.cxr b{font-weight:500;text-align:right}.cxr em{font-style:normal;text-align:right}
+.cxr u{display:block;height:10px;background:var(--p2);border-radius:3px;overflow:hidden}.cxr u i{display:block;height:100%}.cxa{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px}
+@media (max-width:700px){.cxr{grid-template-columns:minmax(70px,1fr) 60px 64px 40px;font-size:12px}.cxr svg{width:60px}}
+.cxs{max-width:100%}
