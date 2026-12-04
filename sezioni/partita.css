@@ -200,3 +200,10 @@ html[data-tema=scuro] .pcframe .tr a.pcnv,html[data-tema=scuro] .p3zm button,htm
 .pcexc{flex:1;min-height:0;overflow:auto;padding:18px max(24px,calc((100% - 1180px)/2)) 32px;scrollbar-width:thin}.pcexc>.lead{margin-top:0}
 html[data-tema=scuro] .pcex{border-color:rgba(255,255,255,.1)}
 @media (max-width:899px){.pcex{position:fixed;inset:0;z-index:60;border-radius:0;border:0}.pcexh{flex-wrap:wrap;gap:8px 10px;padding:10px 12px}.pcext{order:3;flex:1 1 100%}.pcexa{margin-left:auto}.pcexf{display:none}.pcexc{padding:14px 12px 28px}}
+
+/* 3D affollato (04/12/2026): i vessilli diventano piccoli (solo il livello) e semitrasparenti; il nome compare passando il mouse sulla torre o sul vessillo,
+   cliccando, per Massini e per i primi 3 della lente. Il pulsante «Aa» li mostra tutti */
+.pbd.p3d:not(.p3n) .pb:not(:hover):not(:focus-visible):not(.on):not(.hov):not(.me):not(.top){opacity:.72;padding-right:2px;gap:0}
+.pbd.p3d:not(.p3n) .pb:not(:hover):not(:focus-visible):not(.on):not(.hov):not(.me):not(.top) :is(b,u){display:none}
+.pbd.p3d .pb.hov{z-index:6;transform:translate(-50%,calc(-100% - 6px)) scale(1.08)}
+.p3zm .p3nm{font-size:12px;font-weight:700}.p3zm .p3nm[aria-pressed=true]{background:var(--ink);color:var(--gl,#fff)}

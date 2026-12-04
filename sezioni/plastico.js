@@ -28,7 +28,10 @@ function p3(){
     r.domElement.addEventListener('pointerdown',e=>dn=[e.clientX,e.clientY]);
     r.domElement.addEventListener('pointerup',e=>{if(!dn||Math.hypot(e.clientX-dn[0],e.clientY-dn[1])>5)return;const b=r.domElement.getBoundingClientRect();pt.set((e.clientX-b.left)/b.width*2-1,-(e.clientY-b.top)/b.height*2+1);rc.setFromCamera(pt,cam);
       const h=rc.intersectObjects(P3.tw.children,true)[0];let o=h&&h.object;while(o&&!o.userData.id)o=o.parent;if(o){ST.foc=o.userData.id;ST.giro='0';show()}});
-    r.domElement.addEventListener('pointermove',e=>{const b=r.domElement.getBoundingClientRect();pt.set((e.clientX-b.left)/b.width*2-1,-(e.clientY-b.top)/b.height*2+1);rc.setFromCamera(pt,cam);r.domElement.style.cursor=rc.intersectObjects(P3.tw.children,true).length?'pointer':'grab'});
+    r.domElement.addEventListener('pointermove',e=>{const b=r.domElement.getBoundingClientRect();pt.set((e.clientX-b.left)/b.width*2-1,-(e.clientY-b.top)/b.height*2+1);rc.setFromCamera(pt,cam);const hh=rc.intersectObjects(P3.tw.children,true)[0];let ho=hh&&hh.object;while(ho&&!ho.userData.id)ho=ho.parent;r.domElement.style.cursor=ho?'pointer':'grab';
+      // nome della torre sotto il mouse
+      const hid=ho&&ho.userData.id,pr=P3.host&&P3.host.parentNode;if(pr&&hid!==P3.hov){P3.hov=hid;pr.querySelectorAll('.pb.hov').forEach(x=>x.classList.remove('hov'));if(hid){const x=pr.querySelector(`.pb[data-id="${CSS.escape(hid)}"]`);if(x)x.classList.add('hov')}}});
+    r.domElement.addEventListener('pointerleave',()=>{P3.hov=null;const pr=P3.host&&P3.host.parentNode;if(pr)pr.querySelectorAll('.pb.hov').forEach(x=>x.classList.remove('hov'))});
   }
   const r=P3.r;host.appendChild(r.domElement);P3.host=host;
   if(P3.seaM)P3.seaM.color.set(document.documentElement.dataset.tema==='scuro'?0x2b3a4a:0xbfd0d4);
@@ -82,9 +85,12 @@ function p3(){
         const k=o.me?1+.25*Math.sin(t/300):1;o.ring.scale.set(o.fw*.9*k,o.fw*.9*k,1);o.ring.material.opacity=o.me?.75:.45;
         // il vessillo HTML segue la cima della torre
         const e=hs.parentNode&&hs.parentNode.querySelector(`.pb[data-id="${CSS.escape(id)}"]`);if(!e)return;v.set(o.g.position.x,o.h+1.2,o.g.position.z).project(P3.cam);
-        put.push([e,(v.x+1)/2*box.width,(1-v.y)/2*box.height,v.z>1])});
-      put.sort((a,b)=>a[2]-b[2]).forEach((p,i)=>{let y=p[2];for(let k=0;k<i;k++){const q=put[k];if(Math.abs(q[1]-p[1])<110&&Math.abs(q[4]-y)<24)y=q[4]+24}p[4]=y;
-        p[0].style.left=(p[1]/box.width*100).toFixed(2)+'%';p[0].style.top=(y/box.height*100).toFixed(2)+'%';p[0].style.visibility=p[3]?'hidden':''});
+        put.push([e,(v.x+1)/2*box.width,(1-v.y)/2*box.height,v.z>1,0,e.offsetWidth||110,e.offsetHeight||22])});
+      // vessilli che si toccano: il primo posto libero in un blocco attorno al punto (prima sopra, poi ai lati), non più in colonna
+      const pl=[],hit=(x,y,w,h)=>pl.some(q=>Math.abs(q[0]-x)<(q[2]+w)/2+3&&Math.abs(q[1]-y)<(q[3]+h)/2+2);
+      const pri=e=>e.matches('.hov,.on,:hover')?2:e.matches('.me,.top')?1:0;put.sort((a,b)=>pri(b[0])-pri(a[0])||a[2]-b[2]).forEach(p=>{const w=p[5],h=p[6]+2;let x=p[1],y=p[2];
+        search:for(let r=0;r<9;r++)for(let j=-r;j<=r;j++)for(const i of r?[-r,r]:[0]){for(const[dx,dy]of[[j,i],[i,j]]){const cx=p[1]+dx*(w+4),cy=p[2]-dy*h;if(!hit(cx,cy,w,h)){x=cx;y=cy;break search}}}
+        pl.push([x,y,w,h]);p[1]=x;p[4]=y;p[0].style.left=(x/box.width*100).toFixed(2)+'%';p[0].style.top=(y/box.height*100).toFixed(2)+'%';p[0].style.visibility=p[3]?'hidden':''});
       (P3.labs||[]).forEach(([e,x,y,z])=>{v.set(x,y,z).project(P3.cam);e.style.left=((v.x+1)/2*100).toFixed(2)+'%';e.style.top=((1-v.y)/2*100).toFixed(2)+'%'});
       r.render(P3.sc,P3.cam)};requestAnimationFrame(loop)}
 }
